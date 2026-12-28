@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from typing import Sequence
+from collections.abc import Sequence
 
 from packages.search.indexing.indexer import tokenize
 from packages.search.models import Email, SearchResult
@@ -12,7 +12,11 @@ class TokenOverlapReranker:
     name = "token_overlap"
 
     def rerank(
-        self, query: str, candidates: Sequence[SearchResult], documents: dict[str, Email], limit: int
+        self,
+        query: str,
+        candidates: Sequence[SearchResult],
+        documents: dict[str, Email],
+        limit: int,
     ) -> list[SearchResult]:
         query_tokens = set(tokenize(query))
         rescored: list[tuple[str, float]] = []

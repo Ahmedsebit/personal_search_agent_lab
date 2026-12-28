@@ -233,17 +233,10 @@ def saturated_term_frequency(
     if average_document_length <= 0:
         return 0.0
 
-    length_adjustment = (
-        1
-        - b
-        + b * document_length / average_document_length
-    )
+    length_adjustment = 1 - b + b * document_length / average_document_length
 
     numerator = term_frequency * (k1 + 1)
-    denominator = (
-        term_frequency
-        + k1 * length_adjustment
-    )
+    denominator = term_frequency + k1 * length_adjustment
 
     return numerator / denominator
 ```
@@ -346,11 +339,14 @@ import math
 
 
 def test_zero_frequency_has_zero_score():
-    assert saturated_term_frequency(
-        term_frequency=0,
-        document_length=100,
-        average_document_length=100,
-    ) == 0.0
+    assert (
+        saturated_term_frequency(
+            term_frequency=0,
+            document_length=100,
+            average_document_length=100,
+        )
+        == 0.0
+    )
 
 
 def test_tf_increases_with_diminishing_returns():

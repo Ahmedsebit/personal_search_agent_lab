@@ -4,13 +4,16 @@ Closed lexicon only: latest, newest, most recent, recent.
 Range/relative expressions (last week, yesterday, today, dates) are OUT OF SCOPE
 and are deliberately not detected.
 """
+
 from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
 
 TEMPORAL_LEXICON = ("most recent", "latest", "newest", "recent")  # longest first
-_PATTERN = re.compile(r"\b(" + "|".join(re.escape(t) for t in TEMPORAL_LEXICON) + r")\b", re.IGNORECASE)
+_PATTERN = re.compile(
+    r"\b(" + "|".join(re.escape(t) for t in TEMPORAL_LEXICON) + r")\b", re.IGNORECASE
+)
 
 
 @dataclass(frozen=True)
@@ -21,8 +24,11 @@ class TemporalIntent:
     operators: tuple = field(default_factory=tuple)
 
     def to_metadata(self) -> dict:
-        return {"temporal_fired": self.fired, "temporal_operators": list(self.operators),
-                "stripped_query": self.stripped_query}
+        return {
+            "temporal_fired": self.fired,
+            "temporal_operators": list(self.operators),
+            "stripped_query": self.stripped_query,
+        }
 
 
 def detect_temporal_intent(query: str) -> TemporalIntent:

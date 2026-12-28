@@ -64,16 +64,18 @@ def compare_reports(control: ExperimentReport, treatment: ExperimentReport) -> d
             outcome = "regressed"
         else:
             outcome = "unchanged"
-        rows.append({
-            "query_id": query_id,
-            "query": before.query,
-            "scenario": before.scenario,
-            "cohorts": list(_cohort_labels(before.query)),
-            "control_metrics": before.metrics,
-            "treatment_metrics": after.metrics,
-            "deltas": deltas,
-            "outcome": outcome,
-        })
+        rows.append(
+            {
+                "query_id": query_id,
+                "query": before.query,
+                "scenario": before.scenario,
+                "cohorts": list(_cohort_labels(before.query)),
+                "control_metrics": before.metrics,
+                "treatment_metrics": after.metrics,
+                "deltas": deltas,
+                "outcome": outcome,
+            }
+        )
 
     cohort_rows: dict[str, list[dict[str, object]]] = defaultdict(list)
     for row in rows:

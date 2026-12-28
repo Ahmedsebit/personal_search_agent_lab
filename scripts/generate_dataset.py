@@ -14,4 +14,6 @@ parser.add_argument("--output", type=Path, default=Path("datasets"))
 args = parser.parse_args()
 emails, queries, judgments = build_dataset(args.emails, args.queries, args.seed)
 save_dataset(args.output, emails, queries, judgments)
-print(f"Wrote {len(emails)} emails, {len(queries)} queries, and {len(judgments)} judgments to {args.output}")
+print(
+    f"Wrote {len(emails)} emails, {len(queries)} queries, and {len(judgments)} judgments to {args.output}"  # noqa: E501
+)

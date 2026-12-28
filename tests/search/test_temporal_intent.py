@@ -1,7 +1,17 @@
-import csv, os
+import csv
+import os
+
 from packages.search.query.temporal_intent import detect_temporal_intent
 
-ANN = os.path.join(os.path.dirname(__file__), "..", "..", "docs", "experiments", "e003", "e003-query-annotations.csv")
+ANN = os.path.join(
+    os.path.dirname(__file__),
+    "..",
+    "..",
+    "docs",
+    "experiments",
+    "e003",
+    "e003-query-annotations.csv",
+)
 
 
 def test_latest_detected_and_stripped():

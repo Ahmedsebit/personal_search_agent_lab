@@ -1,7 +1,9 @@
+from datetime import UTC, datetime
+
 import pytest
 
-from packages.search.retrieval.bm25 import bm25_term_score, term_frequency_component
-
+from packages.search.models import Email
+from packages.search.retrieval.bm25 import BM25Retriever, bm25_term_score, term_frequency_component
 
 BASE = dict(document_length=100, document_count=2000, average_document_length=100.0)
 
@@ -14,8 +16,7 @@ def test_rare_terms_score_higher_than_common_terms():
 
 def test_repetition_helps_with_diminishing_returns():
     scores = [
-        bm25_term_score(term_frequency=tf, document_frequency=100, **BASE)
-        for tf in (1, 2, 3)
+        bm25_term_score(term_frequency=tf, document_frequency=100, **BASE) for tf in (1, 2, 3)
     ]
     assert scores[0] < scores[1] < scores[2]
     assert scores[1] - scores[0] > scores[2] - scores[1]
@@ -46,13 +47,9 @@ def test_larger_k1_allows_repetition_to_matter_longer():
 def test_absent_term_contributes_zero():
     assert bm25_term_score(term_frequency=0, document_frequency=10, **BASE) == 0.0
 
-from datetime import datetime, timezone
-from packages.search.models import Email
-from packages.search.retrieval.bm25 import BM25Retriever
-
 
 def _search_corpus(count: int = 80):
-    now = datetime.now(timezone.utc)
+    now = datetime.now(UTC)
     return [
         Email(
             id=f"doc-{i:03d}",

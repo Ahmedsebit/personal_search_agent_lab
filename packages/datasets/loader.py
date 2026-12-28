@@ -15,12 +15,25 @@ def write_jsonl(path: Path, records: list[dict[str, object]]) -> None:
             handle.write(json.dumps(record, sort_keys=True) + "\n")
 
 
-def save_dataset(root: Path, emails: list[Email], queries: list[SearchQuery], judgments: list[RelevanceJudgment]) -> None:
-    write_jsonl(root / "synthetic" / "emails.jsonl", [
-        {**email.__dict__, "sent_at": email.sent_at.isoformat(), "recipients": list(email.recipients), "attachment_names": list(email.attachment_names)} for email in emails
-    ])
+def save_dataset(
+    root: Path, emails: list[Email], queries: list[SearchQuery], judgments: list[RelevanceJudgment]
+) -> None:
+    write_jsonl(
+        root / "synthetic" / "emails.jsonl",
+        [
+            {
+                **email.__dict__,
+                "sent_at": email.sent_at.isoformat(),
+                "recipients": list(email.recipients),
+                "attachment_names": list(email.attachment_names),
+            }
+            for email in emails
+        ],
+    )
     write_jsonl(root / "benchmarks" / "queries.jsonl", [query.__dict__ for query in queries])
-    write_jsonl(root / "benchmarks" / "judgments.jsonl", [judgment.__dict__ for judgment in judgments])
+    write_jsonl(
+        root / "benchmarks" / "judgments.jsonl", [judgment.__dict__ for judgment in judgments]
+    )
 
 
 def load_dataset(root: Path) -> tuple[list[Email], list[SearchQuery], list[RelevanceJudgment]]:

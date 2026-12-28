@@ -29,6 +29,7 @@
 - [E008 cross-encoder reranking](experiments/e008/e008-preregistration.md)
 - [E009 grounded answers and layered judges](experiments/e009/e009-preregistration.md)
 - [E009 machine-readable gates](experiments/e009/e009-gates.yaml)
+- [E012 search rounds without a question (draft)](experiments/e012/e012-preregistration.md)
 - [Benchmark v3 preparation and freeze](experiments/benchmark-v3/benchmark-v3-plan.md)
 - [U1-U3 robustness, cost, and silver-label amendment](experiments/u1-u3-amendment-preregistration.md)
 - [Experiment methodology](experiment-methodology.md)

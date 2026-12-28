@@ -67,4 +67,6 @@ def normalize_query(query: str) -> NormalizedQuery:
 
     # Preserve order while avoiding accidental duplicate weighting.
     unique_terms = tuple(dict.fromkeys(terms))
-    return NormalizedQuery(raw=query, terms=unique_terms, cohorts=tuple(sorted(cohorts)) or ("none",))
+    return NormalizedQuery(
+        raw=query, terms=unique_terms, cohorts=tuple(sorted(cohorts)) or ("none",)
+    )

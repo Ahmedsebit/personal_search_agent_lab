@@ -109,9 +109,7 @@ For the toy corpus, `N = 3`. BM25 later combines `N` with document frequency to 
 Average document length is:
 
 ```python
-average_document_length = (
-    sum(document_lengths.values()) / num_documents
-)
+average_document_length = sum(document_lengths.values()) / num_documents
 ```
 
 For lengths 4, 3, and 3:
@@ -147,9 +145,7 @@ def build_statistics(documents: dict[str, list[str]]):
     num_documents = len(documents)
 
     average_document_length = (
-        sum(document_lengths.values()) / num_documents
-        if num_documents > 0
-        else 0.0
+        sum(document_lengths.values()) / num_documents if num_documents > 0 else 0.0
     )
 
     return (

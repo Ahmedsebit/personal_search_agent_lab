@@ -5,13 +5,24 @@ from packages.eval.models import ExperimentReport, QueryEvaluation
 
 
 def _q(qid, text, ndcg, recall):
-    metrics = {"precision@10": 0.1, "recall@10": 0.1, "recall@50": recall, "mrr": 0.2, "dcg@10": 1.0, "ndcg@10": ndcg}
+    metrics = {
+        "precision@10": 0.1,
+        "recall@10": 0.1,
+        "recall@50": recall,
+        "mrr": 0.2,
+        "dcg@10": 1.0,
+        "ndcg@10": ndcg,
+    }
     return QueryEvaluation(qid, text, "topic", [], metrics, 1.0)
 
 
 def _report(name, queries):
-    metrics = {key: sum(q.metrics[key] for q in queries) / len(queries) for key in queries[0].metrics}
-    return ExperimentReport(name, name, len(queries), metrics, {}, {"p50_ms": 1.0, "p95_ms": 2.0}, queries)
+    metrics = {
+        key: sum(q.metrics[key] for q in queries) / len(queries) for key in queries[0].metrics
+    }
+    return ExperimentReport(
+        name, name, len(queries), metrics, {}, {"p50_ms": 1.0, "p95_ms": 2.0}, queries
+    )
 
 
 def test_comparison_joins_by_query_id_not_position():
@@ -46,4 +57,6 @@ def test_acceptance_gates_use_preregistered_thresholds():
 
 def test_comparison_rejects_mismatched_query_sets():
     with pytest.raises(ValueError):
-        compare_reports(_report("a", [_q("q1", "x", 0.1, 0.1)]), _report("b", [_q("q2", "y", 0.1, 0.1)]))
+        compare_reports(
+            _report("a", [_q("q1", "x", 0.1, 0.1)]), _report("b", [_q("q2", "y", 0.1, 0.1)])
+        )

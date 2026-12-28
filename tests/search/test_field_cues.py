@@ -1,4 +1,9 @@
-from packages.search.query.field_cues import build_query_plan, SENDER_SPAN_WEIGHTS, ATTACHMENT_TOPIC_WEIGHTS, DEFAULT_FIELD_WEIGHTS
+from packages.search.query.field_cues import (
+    ATTACHMENT_TOPIC_WEIGHTS,
+    DEFAULT_FIELD_WEIGHTS,
+    SENDER_SPAN_WEIGHTS,
+    build_query_plan,
+)
 
 
 def terms(plan):
@@ -39,4 +44,6 @@ def test_no_cue_keeps_all_tokens():
 
 def test_routing_off_ablation():
     p = build_query_plan("rollout from Fatima Ali", routing=False)
-    assert p.cues == [] and all(w == DEFAULT_FIELD_WEIGHTS for _, w in p.terms) and "from" in terms(p)
+    assert (
+        p.cues == [] and all(w == DEFAULT_FIELD_WEIGHTS for _, w in p.terms) and "from" in terms(p)
+    )

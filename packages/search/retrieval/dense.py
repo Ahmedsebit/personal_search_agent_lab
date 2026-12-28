@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import hashlib
 import math
-from typing import Sequence
+from collections.abc import Sequence
 
 from packages.search.indexing.indexer import tokenize
 from packages.search.models import Email, SearchResult
@@ -21,7 +21,7 @@ class HashingDenseRetriever:
     def _vectorize(self, text: str) -> list[float]:
         vector = [0.0] * self.dimensions
         tokens = tokenize(text)
-        features = tokens + [f"{a}_{b}" for a, b in zip(tokens, tokens[1:])]
+        features = tokens + [f"{a}_{b}" for a, b in zip(tokens, tokens[1:], strict=False)]
         for feature in features:
             digest = hashlib.blake2b(feature.encode(), digest_size=8).digest()
             number = int.from_bytes(digest, "big")
@@ -38,8 +38,8 @@ class HashingDenseRetriever:
     def search(self, query: str, limit: int = 10) -> list[SearchResult]:
         query_vector = self._vectorize(query)
         scored = []
-        for document, vector in zip(self._documents, self._vectors):
-            score = sum(a * b for a, b in zip(query_vector, vector))
+        for document, vector in zip(self._documents, self._vectors, strict=True):
+            score = sum(a * b for a, b in zip(query_vector, vector, strict=True))
             if score > 0:
                 scored.append((document.id, score))
         scored.sort(key=lambda item: (-item[1], item[0]))

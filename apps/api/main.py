@@ -23,7 +23,8 @@ def startup() -> None:
     dataset_root = Path("datasets")
     if (dataset_root / "synthetic" / "emails.jsonl").exists():
         emails, _, _ = load_dataset(dataset_root)
-        _retriever = BM25Retriever(); _retriever.index(emails)
+        _retriever = BM25Retriever()
+        _retriever.index(emails)
 
 
 @app.get("/health")
@@ -33,5 +34,8 @@ def health() -> dict[str, object]:
 
 @app.post("/search")
 def search(request: SearchRequest) -> dict[str, object]:
-    if _retriever is None: return {"results": [], "message": "Generate the dataset and restart the API."}
-    return {"results": [result.__dict__ for result in _retriever.search(request.query, request.limit)]}
+    if _retriever is None:
+        return {"results": [], "message": "Generate the dataset and restart the API."}
+    return {
+        "results": [result.__dict__ for result in _retriever.search(request.query, request.limit)]
+    }

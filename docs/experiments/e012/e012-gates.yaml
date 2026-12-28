@@ -1,0 +1,18 @@
+experiment: E012
+status: DRAFT                 # not frozen; do not run a study from this file
+unit_of_analysis: place_date_pair
+arms:
+  searches_per_round: 6
+  deep_rounds: [1, 2, 3, 4]
+  wide_searches: [12, 18, 24] # wide at 6 is the same run as deep after round 1
+  findings_per_list: 3
+primary_comparison: {deep_rounds: 3, wide_searches: 18}
+pilot: {places: 2, contexts: 3, supports_verdict: false}
+study: {place_date_pairs: 10, contexts: 3}
+judges_per_finding: 2
+thresholds:                   # "proposed" values are undecided
+  judge_kappa: 0.60           # R-0, as in E009 J-H
+  min_useful_gain: 0.5        # R-A, proposed
+  alpha: 0.05                 # R-A, exact sign-flip test over pairs
+  max_extra_errors: 0.1       # R-B, proposed
+  next_round_gain: 0.25       # R-C, proposed

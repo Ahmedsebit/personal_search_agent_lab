@@ -7,9 +7,9 @@ span. It does not perform retrieval or modify BM25 scoring.
 
 from __future__ import annotations
 
-from dataclasses import dataclass
 import re
-from typing import Iterable, Mapping, Sequence
+from collections.abc import Iterable, Mapping, Sequence
+from dataclasses import dataclass
 
 _TOKEN_RE = re.compile(r"[a-z0-9]+")
 _DOTTED_INITIALS_RE = re.compile(r"\b(?:[A-Za-z]\.){2,}")
@@ -77,12 +77,9 @@ class ContextAwareQueryNormalizer:
             for name in known_full_names
             if len(tuple(name)) >= 2
         }
-        self.known_full_names = tuple(
-            sorted(normalized_names, key=lambda name: (-len(name), name))
-        )
+        self.known_full_names = tuple(sorted(normalized_names, key=lambda name: (-len(name), name)))
         self.misspellings = {
-            source.lower(): target.lower()
-            for source, target in (misspellings or {}).items()
+            source.lower(): target.lower() for source, target in (misspellings or {}).items()
         }
         self.hyphenations = {
             source.lower(): tuple(term.lower() for term in expansion)
@@ -135,9 +132,7 @@ class ContextAwareQueryNormalizer:
             suppressed_aliases=tuple(suppressed),
         )
 
-    def _protected_name_positions(
-        self, tokens: Sequence[str]
-    ) -> dict[int, tuple[str, ...]]:
+    def _protected_name_positions(self, tokens: Sequence[str]) -> dict[int, tuple[str, ...]]:
         """Map protected positions to the longest matching known full name."""
         protected: dict[int, tuple[str, ...]] = {}
         occupied: set[int] = set()

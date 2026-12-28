@@ -1,61 +1,75 @@
 # Personal Search & Agent Lab
 
-An evaluation-first research platform for retrieval, reranking, context engineering, agents,
-personalization, and LLM evaluation. Milestone 1 focuses only on reproducible search evaluation.
+Small, careful experiments on one question: **how do you know a search system got better?**
+Hypotheses and pass marks are written before each run, baselines are frozen, and results that
+fail are kept.
 
-## Milestone 1 capabilities
+## The research programme
 
-- Deterministic synthetic email corpus and labelled benchmark generation
-- BM25-style lexical retrieval
-- Deterministic hashing-based dense retrieval with no model download
-- Reciprocal Rank Fusion hybrid retrieval
-- Token-overlap second-stage reranker
-- Precision@K, Recall@K, MRR, DCG@K, and NDCG@K
-- YAML-driven experiments with per-query results and p50/p95 latency
-- JSON and Markdown reports
-- FastAPI search endpoint
-- Unit tests for metrics, retrieval, and deterministic generation
+| Part | What it is | Where | Status |
+| --- | --- | --- | --- |
+| 1. The lab | Nine experiments on searching synthetic email, from keyword search to checked answers | This repository | Run. Human labels still missing |
+| 2. Mini projects | Each technique rebuilt small enough to copy into another application | [search_agent_mini_projects](https://github.com/Ahmedsebit/search_agent_mini_projects) | Working |
+| 3. Proactive search | What should a system find for someone who has not asked anything? | [E012 draft](docs/experiments/e012/e012-preregistration.md) | Draft. Not frozen, not run |
 
-The hashing retriever and overlap reranker are intentionally dependency-light reference implementations.
-They preserve stable interfaces so public embedding models, vector databases, cross-encoders, or
-late-interaction models can be added in later experiments.
+Parts 1 and 2 ask how well a system answers a question. Part 3 removes the question: the system
+gets a place, a date and a person's context, and people who live there judge what it finds.
+
+## Results so far
+
+Ranking quality on 200 synthetic queries over 2,000 emails:
+
+| Experiment | NDCG@10 | Recall@50 | MRR |
+| --- | --- | --- | --- |
+| E001 Keyword baseline (BM25) | 0.5956 | 0.6876 | 0.6837 |
+| E002 Query normalization | 0.6066 | 0.7003 | 0.7072 |
+| **E002b Context-aware normalization (retained)** | **0.6116** | **0.7031** | **0.7095** |
+
+Later stages were compared with E002b. None has been adopted:
+
+| Experiment | Recorded verdict |
+| --- | --- |
+| E003 Fields and recency | Not adopted: guardrails failed |
+| E004 Synonyms | Quality passed; held because timing was not verified on an idle machine |
+| E005 Structured search | Not evaluable: no human labels yet |
+| E006 Semantic search | Not adopted: guardrail failure |
+| E007 Hybrid search | Not adopted: guardrail failure |
+| E008 Reranking | Not adopted: guardrail failure |
+| E009 Answers checked by judges | Judges not validated: 30 of 155 clean answers were held back |
+
+**Limits.** All emails are synthetic. The 324 relevance labels and 40 answer ratings that need a
+person are still blank. The verdicts come from the 27 November 2026 evidence run, stored in the
+mini-projects repository under `updated/artifacts`.
 
 ## Setup
 
+Python 3.11 or later.
+
 ```bash
 python -m venv .venv
-source .venv/bin/activate
-pip install -e '.[dev]'
-```
-
-## Generate the Milestone 1 dataset
-
-```bash
+source .venv/bin/activate          # Windows: .\.venv\Scripts\Activate.ps1
+python -m pip install -e ".[dev]"
 python scripts/generate_dataset.py --emails 2000 --queries 200 --seed 42
+python scripts/run_experiment.py --config experiments/configs/001_bm25.yaml
 ```
 
-## Run E001-E009 step by step
+The last command writes the E001 report to `experiments/results/`. To run everything in order,
+follow the [E001-E009 step-by-step guide](docs/experiments/step-by-step-e001-e008.md). Its commands
+use Windows paths; on Mac or Linux, change `\` to `/` and the line-ending backtick to `\`.
 
-Follow the [E001-E009 step-by-step guide](docs/experiments/step-by-step-e001-e008.md)
-for setup, dataset generation, every experiment command, expected artifacts,
-and the decision checkpoints between experiments. The sequence includes E002b
-and keeps earlier baselines frozen. It covers the U1-U3 robustness, latency/cost,
-and silver-label checks, then benchmark v3 and E009 grounded answers with
-citations and layered judges.
+Configs `002_dense`, `003_hybrid` and `004_hybrid_reranker` are early demos. Their numbers are not
+experiment IDs.
 
-The original Milestone 1 configs `002_dense.yaml`, `003_hybrid.yaml`, and
-`004_hybrid_reranker.yaml` remain available as dependency-light demos; their
-numbers are not the research experiment IDs.
-
-## Tests and quality checks
+## Checks
 
 ```bash
-pytest
+python -m pytest
 ruff check .
-mypy packages
 ```
 
-## API
+`mypy packages` still reports 113 errors, mostly missing type annotations in the E003 modules.
+
+## Search API
 
 ```bash
 uvicorn apps.api.main:app --reload
@@ -63,33 +77,13 @@ uvicorn apps.api.main:app --reload
 
 Then call `GET /health` or `POST /search`.
 
-## Milestone 1 definition of done
+## Find your way around
 
-1. A fixed seed regenerates the same corpus and benchmark.
-2. At least 200 labelled queries cover multiple scenarios.
-3. Search metrics pass edge-case tests.
-4. BM25, dense, hybrid, and reranked systems share stable contracts.
-5. Every experiment retains configuration, per-query rankings, metrics, and latency.
-6. Reports include aggregate, scenario-level, and worst-query analysis.
-7. No example metric is represented as measured until the experiment runs.
+| I want to | Start here |
+| --- | --- |
+| Understand the rules | [Experiment methodology](docs/experiment-methodology.md) |
+| Learn BM25 by building it | [Learning path](docs/learning/README.md) |
+| Read the code | [Code walkthrough](docs/implementation/code-walkthrough.md) |
+| See all documents | [Documentation index](docs/index.md) |
 
-See the complete [documentation index](docs/index.md), including the project charter, requirements, design notes, experiment plans, runbook, security guidance, and contribution workflow.
-
-## Understanding the code
-
-Read [`docs/implementation/code-walkthrough.md`](docs/implementation/code-walkthrough.md) for the architecture and [`docs/implementation/e001-bm25-code-guide.md`](docs/implementation/e001-bm25-code-guide.md) for the E001 execution path.
-
-## Implement E001 yourself
-
-Use [`docs/learning/README.md`](docs/learning/README.md) as the guided learning path. It covers tokenization, inverted statistics, IDF, term-frequency saturation, document-length normalization, and full BM25 ranked search with behavioral tests and baseline boundaries.
-
-## Research implementation references
-
-The [E003 integration reference](E003_INTEGRATION.md) documents control wiring
-and parity. The [E004-E009 roadmap](docs/experiments/e004-e008-roadmap.md) and
-[pipeline learning guide](docs/learning/14-composable-pipeline-e004-e008.md)
-explain the later retrieval stages. The
-[E009 preregistration](docs/experiments/e009/e009-preregistration.md) defines
-the answer and judge evaluation, with
-[benchmark v3 preparation](docs/experiments/benchmark-v3/benchmark-v3-plan.md)
-as its prerequisite. Use the consolidated guide above for execution order.
+Licensed under [Apache 2.0](LICENSE).

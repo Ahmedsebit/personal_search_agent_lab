@@ -1,15 +1,41 @@
-from datetime import datetime, timezone
+from datetime import UTC, datetime
+
 import pytest
+
 from packages.search.retrieval.e003_retrievers import E003Retriever
 from packages.search.retrieval.field_aware_bm25 import FieldAwareBM25
 
 DOCS = [
-    {"doc_id": "a", "sender": "Fatima Ali", "subject": "Atlas ranking", "body": "atlas ranking review", "attachment_names": "", "recipients": ""},
-    {"doc_id": "b", "sender": "Leo Martin", "subject": "Atlas ranking", "body": "atlas ranking update", "attachment_names": "", "recipients": ""},
-    {"doc_id": "c", "sender": "Leo Martin", "subject": "Cedar", "body": "cedar notes", "attachment_names": "cedar-move-over.xlsx", "recipients": ""},
+    {
+        "doc_id": "a",
+        "sender": "Fatima Ali",
+        "subject": "Atlas ranking",
+        "body": "atlas ranking review",
+        "attachment_names": "",
+        "recipients": "",
+    },
+    {
+        "doc_id": "b",
+        "sender": "Leo Martin",
+        "subject": "Atlas ranking",
+        "body": "atlas ranking update",
+        "attachment_names": "",
+        "recipients": "",
+    },
+    {
+        "doc_id": "c",
+        "sender": "Leo Martin",
+        "subject": "Cedar",
+        "body": "cedar notes",
+        "attachment_names": "cedar-move-over.xlsx",
+        "recipients": "",
+    },
 ]
-TS = {"a": datetime(2026, 1, 1, tzinfo=timezone.utc), "b": datetime(2026, 3, 1, tzinfo=timezone.utc),
-      "c": datetime(2026, 2, 1, tzinfo=timezone.utc)}
+TS = {
+    "a": datetime(2026, 1, 1, tzinfo=UTC),
+    "b": datetime(2026, 3, 1, tzinfo=UTC),
+    "c": datetime(2026, 2, 1, tzinfo=UTC),
+}
 CALLS = []
 
 
@@ -35,7 +61,9 @@ def test_t_arm_strips_and_reranks_temporal():
 
 def test_f_arm_uses_normalizer_and_routing():
     idx = FieldAwareBM25(DOCS)
-    r = E003Retriever("e003_f", control_search=control, field_index=idx, normalize=lambda q: q + " alice")
+    r = E003Retriever(
+        "e003_f", control_search=control, field_index=idx, normalize=lambda q: q + " alice"
+    )
     ranked, meta = r.search("emails from Fatima Ali", 50)
     assert ranked[0][0] == "a" and meta["sender_span"] == ["fatima", "ali", "alice"]
 

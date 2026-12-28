@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from collections import defaultdict
-from typing import Sequence
+from collections.abc import Sequence
 
 from packages.search.interfaces import Retriever
 from packages.search.models import Email, SearchResult
@@ -10,7 +10,9 @@ from packages.search.models import Email, SearchResult
 class ReciprocalRankFusionRetriever:
     name = "hybrid_rrf"
 
-    def __init__(self, retrievers: Sequence[Retriever], rrf_k: int = 60, candidate_multiplier: int = 5) -> None:
+    def __init__(
+        self, retrievers: Sequence[Retriever], rrf_k: int = 60, candidate_multiplier: int = 5
+    ) -> None:
         self.retrievers = list(retrievers)
         self.rrf_k = rrf_k
         self.candidate_multiplier = candidate_multiplier

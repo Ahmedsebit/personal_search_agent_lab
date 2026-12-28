@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from typing import Sequence
+from collections.abc import Sequence
 
 from packages.search.models import Email, SearchResult
 from packages.search.query.normalization import NormalizedQuery, normalize_query

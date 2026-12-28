@@ -46,8 +46,7 @@ def ndcg_at_k(ranked_ids: Sequence[str], grades: dict[str, int], k: int) -> floa
     actual = dcg_at_k(ranked_ids, grades, k)
     ideal_grades = sorted(grades.values(), reverse=True)[:k]
     ideal = sum(
-        (2 ** grade - 1) / math.log2(rank + 1)
-        for rank, grade in enumerate(ideal_grades, start=1)
+        (2**grade - 1) / math.log2(rank + 1) for rank, grade in enumerate(ideal_grades, start=1)
     )
     return actual / ideal if ideal else 0.0
 

@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import math
 from collections import Counter, defaultdict
-from typing import Sequence
+from collections.abc import Sequence
 
 from packages.search.indexing.indexer import document_frequency, tokenize
 from packages.search.models import Email, SearchResult
@@ -14,9 +14,7 @@ def inverse_document_frequency(document_count: int, document_frequency: int) -> 
         return 0.0
     if document_frequency < 0 or document_frequency > document_count:
         raise ValueError("document_frequency must be between 0 and document_count")
-    return math.log(
-        1.0 + (document_count - document_frequency + 0.5) / (document_frequency + 0.5)
-    )
+    return math.log(1.0 + (document_count - document_frequency + 0.5) / (document_frequency + 0.5))
 
 
 def term_frequency_component(
@@ -55,7 +53,9 @@ def bm25_term_score(
     """Return one query term's contribution to a document's BM25 score."""
     if term_frequency <= 0:
         return 0.0
-    return inverse_document_frequency(document_count, document_frequency) * term_frequency_component(
+    return inverse_document_frequency(
+        document_count, document_frequency
+    ) * term_frequency_component(
         term_frequency,
         document_length,
         average_document_length,

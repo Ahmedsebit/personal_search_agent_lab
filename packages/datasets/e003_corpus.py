@@ -1,10 +1,10 @@
 """Corpus / qrels / annotation loading for E003 (format-tolerant)."""
+
 from __future__ import annotations
 
 import csv
 import json
-from datetime import datetime, timezone
-from typing import Dict, List, Optional
+from datetime import UTC, datetime
 
 CANDIDATES = {
     "doc_id": ["doc_id", "id", "email_id", "message_id", "docid"],
@@ -14,11 +14,19 @@ CANDIDATES = {
     "subject": ["subject", "title"],
     "body": ["body", "text", "content", "body_text"],
     "attachment_names": ["attachment_names", "attachments", "attachment_filenames", "files"],
-    "timestamp": ["timestamp", "sent_at", "date", "received_at", "datetime", "sent_date_time", "created_at"],
+    "timestamp": [
+        "timestamp",
+        "sent_at",
+        "date",
+        "received_at",
+        "datetime",
+        "sent_date_time",
+        "created_at",
+    ],
 }
 
 
-def load_records(path: str) -> List[dict]:
+def load_records(path: str) -> list[dict]:
     with open(path, encoding="utf-8") as f:
         txt = f.read().strip()
     if not txt:
@@ -34,16 +42,19 @@ def load_records(path: str) -> List[dict]:
             return [obj]
         except json.JSONDecodeError:
             pass
-    return [json.loads(l) for l in txt.splitlines() if l.strip()]
+    return [json.loads(line) for line in txt.splitlines() if line.strip()]
 
 
-def load_qrels(path: str) -> Dict[str, Dict[str, float]]:
+def load_qrels(path: str) -> dict[str, dict[str, float]]:
     with open(path, encoding="utf-8") as f:
         txt = f.read().strip()
-    q: Dict[str, Dict[str, float]] = {}
+    q: dict[str, dict[str, float]] = {}
+
     def add(r):
-        q.setdefault(str(r.get("query_id") or r.get("qid")), {})[str(r.get("doc_id") or r.get("docid"))] = \
-            float(r.get("grade", r.get("relevance", 1)))
+        q.setdefault(str(r.get("query_id") or r.get("qid")), {})[
+            str(r.get("doc_id") or r.get("docid"))
+        ] = float(r.get("grade", r.get("relevance", 1)))
+
     if txt[:1] in "{[":
         try:
             obj = json.loads(txt)
@@ -53,26 +64,29 @@ def load_qrels(path: str) -> Dict[str, Dict[str, float]]:
                 add(r)
             return q
         except json.JSONDecodeError:
-            for l in txt.splitlines():
-                if l.strip():
-                    add(json.loads(l))
+            for line in txt.splitlines():
+                if line.strip():
+                    add(json.loads(line))
             return q
-    for l in txt.splitlines():
-        p = l.split()
+    for line in txt.splitlines():
+        p = line.split()
         if len(p) >= 4:
             q.setdefault(p[0], {})[p[2]] = float(p[3])
     return q
 
 
-def load_annotations(path: str) -> List[dict]:
+def load_annotations(path: str) -> list[dict]:
     with open(path, encoding="utf-8") as f:
         return list(csv.DictReader(f))
 
 
-def resolve_fields(records: List[dict], override: Optional[dict] = None) -> Dict[str, Optional[str]]:
+def resolve_fields(records: list[dict], override: dict | None = None) -> dict[str, str | None]:
     override = override or {}
     keys = set().union(*[set(d.keys()) for d in records[:500]]) if records else set()
-    return {f: override.get(f) or next((c for c in cands if c in keys), None) for f, cands in CANDIDATES.items()}
+    return {
+        f: override.get(f) or next((c for c in cands if c in keys), None)
+        for f, cands in CANDIDATES.items()
+    }
 
 
 def as_text(v) -> str:
@@ -87,43 +101,55 @@ def as_text(v) -> str:
     return str(v)
 
 
-def parse_ts(v) -> Optional[datetime]:
+def parse_ts(v) -> datetime | None:
     if v is None or v == "":
         return None
     if isinstance(v, (int, float)):
         x = float(v)
-        return datetime.fromtimestamp(x / 1000 if x > 1e11 else x, tz=timezone.utc)
+        return datetime.fromtimestamp(x / 1000 if x > 1e11 else x, tz=UTC)
     s = str(v).strip().replace("Z", "+00:00")
     try:
         d = datetime.fromisoformat(s)
-        return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+        return d if d.tzinfo else d.replace(tzinfo=UTC)
     except ValueError:
         pass
-    for fmt in ("%Y-%m-%d %H:%M:%S", "%Y/%m/%d %H:%M", "%d/%m/%Y %H:%M", "%a, %d %b %Y %H:%M:%S %z"):
+    for fmt in (
+        "%Y-%m-%d %H:%M:%S",
+        "%Y/%m/%d %H:%M",
+        "%d/%m/%Y %H:%M",
+        "%a, %d %b %Y %H:%M:%S %z",
+    ):
         try:
             d = datetime.strptime(s, fmt)
-            return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+            return d if d.tzinfo else d.replace(tzinfo=UTC)
         except ValueError:
             pass
     return None
 
 
-def to_field_documents(records: List[dict], fm: Dict[str, Optional[str]]) -> List[dict]:
+def to_field_documents(records: list[dict], fm: dict[str, str | None]) -> list[dict]:
     """Project raw email records onto the five E003 fields (recipients = to + cc)."""
     out = []
     for r in records:
-        g = lambda f: r.get(fm[f]) if fm.get(f) else None
-        out.append({
-            "doc_id": str(g("doc_id")),
-            "sender": as_text(g("sender")),
-            "recipients": (as_text(g("recipients")) + " " + as_text(g("cc"))).strip(),
-            "subject": as_text(g("subject")),
-            "body": as_text(g("body")),
-            "attachment_names": as_text(g("attachment_names")),
-        })
+
+        def g(f: str, r: dict = r):
+            return r.get(fm[f]) if fm.get(f) else None
+
+        out.append(
+            {
+                "doc_id": str(g("doc_id")),
+                "sender": as_text(g("sender")),
+                "recipients": (as_text(g("recipients")) + " " + as_text(g("cc"))).strip(),
+                "subject": as_text(g("subject")),
+                "body": as_text(g("body")),
+                "attachment_names": as_text(g("attachment_names")),
+            }
+        )
     return out
 
 
-def timestamps_of(records: List[dict], fm) -> Dict[str, Optional[datetime]]:
-    return {str(r.get(fm["doc_id"])): parse_ts(r.get(fm["timestamp"]) if fm.get("timestamp") else None)
-            for r in records}
+def timestamps_of(records: list[dict], fm) -> dict[str, datetime | None]:
+    return {
+        str(r.get(fm["doc_id"])): parse_ts(r.get(fm["timestamp"]) if fm.get("timestamp") else None)
+        for r in records
+    }

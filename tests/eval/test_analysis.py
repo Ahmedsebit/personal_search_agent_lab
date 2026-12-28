@@ -4,11 +4,21 @@ from packages.eval.models import ExperimentReport, QueryEvaluation
 
 
 def _evaluation(query_id, scenario, ndcg, recall50):
-    return QueryEvaluation(query_id, query_id, scenario, [], {"ndcg@10": ndcg, "recall@50": recall50}, 1.0)
+    return QueryEvaluation(
+        query_id, query_id, scenario, [], {"ndcg@10": ndcg, "recall@50": recall50}, 1.0
+    )
 
 
 def test_metrics_by_difficulty_groups_queries():
-    report = ExperimentReport("x", "bm25", 2, {}, {}, {}, [_evaluation("q1", "topic", 0.2, 0.4), _evaluation("q2", "topic", 0.8, 1.0)])
+    report = ExperimentReport(
+        "x",
+        "bm25",
+        2,
+        {},
+        {},
+        {},
+        [_evaluation("q1", "topic", 0.2, 0.4), _evaluation("q2", "topic", 0.8, 1.0)],
+    )
     queries = [SearchQuery("q1", "one", "topic", "hard"), SearchQuery("q2", "two", "topic", "easy")]
     grouped = metrics_by_difficulty(report, queries)
     assert grouped["hard"]["ndcg@10"] == 0.2

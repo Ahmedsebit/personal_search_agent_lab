@@ -1,0 +1,3 @@
+# Hash-frozen inputs: check them out byte-for-byte the same on every system.
+# The recorded SHA-256 of this file was taken with Windows line endings.
+docs/experiments/e003/e003-query-annotations.csv text eol=crlf

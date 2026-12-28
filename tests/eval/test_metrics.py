@@ -1,5 +1,13 @@
 import pytest
-from packages.eval.metrics.ranking import dcg_at_k, ndcg_at_k, precision_at_k, recall_at_k, reciprocal_rank
+
+from packages.eval.metrics.ranking import (
+    dcg_at_k,
+    evaluate_ranking,
+    ndcg_at_k,
+    precision_at_k,
+    recall_at_k,
+    reciprocal_rank,
+)
 
 
 def test_perfect_ranking():
@@ -20,9 +28,8 @@ def test_empty_relevance():
 
 
 def test_invalid_k():
-    with pytest.raises(ValueError): precision_at_k([], set(), 0)
-
-from packages.eval.metrics.ranking import evaluate_ranking
+    with pytest.raises(ValueError):
+        precision_at_k([], set(), 0)
 
 
 def test_recall_toy_example():
@@ -33,7 +40,11 @@ def test_recall_toy_example():
 
 def test_recall_at_50_can_reveal_deeper_retrieval_headroom():
     relevant = {f"r{i}" for i in range(1, 9)}
-    ranked = ["r1", "x1", "r2", "x2", "r3"] + [f"x{i}" for i in range(3, 38)] + ["r4", "r5", "r6", "r7", "r8"]
+    ranked = (
+        ["r1", "x1", "r2", "x2", "r3"]
+        + [f"x{i}" for i in range(3, 38)]
+        + ["r4", "r5", "r6", "r7", "r8"]
+    )
     assert recall_at_k(ranked, relevant, 10) == pytest.approx(3 / 8)
     assert recall_at_k(ranked, relevant, 50) == pytest.approx(1.0)
 

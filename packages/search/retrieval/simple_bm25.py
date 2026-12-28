@@ -8,11 +8,11 @@ should wrap the existing frozen E001 BM25Retriever instead.
 
 from __future__ import annotations
 
-from collections import Counter, defaultdict
-from dataclasses import dataclass
 import math
 import re
-from typing import Iterable, Mapping, Sequence
+from collections import Counter, defaultdict
+from collections.abc import Iterable, Mapping, Sequence
+from dataclasses import dataclass
 
 _TOKEN_RE = re.compile(r"[a-z0-9]+")
 
@@ -89,20 +89,14 @@ class BM25Retriever:
                 continue
             document_frequency = self.document_frequency[term]
             inverse_document_frequency = math.log(
-                1
-                + (
-                    self.document_count - document_frequency + 0.5
-                )
-                / (document_frequency + 0.5)
+                1 + (self.document_count - document_frequency + 0.5) / (document_frequency + 0.5)
             )
             length_ratio = (
                 document_length / self.average_document_length
                 if self.average_document_length
                 else 0.0
             )
-            denominator = term_frequency + self.k1 * (
-                1 - self.b + self.b * length_ratio
-            )
+            denominator = term_frequency + self.k1 * (1 - self.b + self.b * length_ratio)
             term_component = term_frequency * (self.k1 + 1) / denominator
             score += inverse_document_frequency * term_component
 

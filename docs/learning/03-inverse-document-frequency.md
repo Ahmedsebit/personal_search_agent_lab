@@ -128,15 +128,7 @@ def inverse_document_frequency(
     if document_frequency <= 0:
         return 0.0
 
-    return math.log(
-        1
-        + (
-            num_documents
-            - document_frequency
-            + 0.5
-        )
-        / (document_frequency + 0.5)
-    )
+    return math.log(1 + (num_documents - document_frequency + 0.5) / (document_frequency + 0.5))
 ```
 
 Usage:

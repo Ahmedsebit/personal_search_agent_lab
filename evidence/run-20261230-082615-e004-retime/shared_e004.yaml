@@ -1,0 +1,16 @@
+data:
+  emails: <LAB>/evidence/run-20261230-082615-e004-retime/inputs/emails.jsonl
+  field_map: {}
+control:
+  factory: packages.search.retrieval.e003_repository:build_control
+  normalizer: control
+  tokenizer: packages.search.retrieval.bm25:tokenize
+  k1: 1.5
+  b: 0.75
+gain_mode: exponential
+frozen_control: <LAB>/evidence/run-20261127-115610/configs/frozen_before_e004.yaml
+cache_dir: <LAB>/evidence/run-20261230-082615-e004-retime/cache
+benchmarks:
+  v1:
+    annotations: <LAB>/evidence/run-20261230-082615-e004-retime/inputs/e003-query-annotations.csv
+    qrels: <LAB>/evidence/run-20261230-082615-e004-retime/inputs/judgments.jsonl

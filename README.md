@@ -6,14 +6,21 @@ Small, careful experiments on one question: **how do you know a search system go
 Hypotheses and pass marks are written before each run, baselines are frozen, and results that
 fail are kept.
 
-## Paper
+## Papers
 
-**[Gates Before Results: Machine-Checkable Adoption Verdicts for Preregistered Retrieval Experiments](papers/gates-before-results.pdf)**
-Ahmed Yusuf Sebit. Working paper, December 2026. Code and evidence: [doi:10.5281/zenodo.25783496](https://doi.org/10.5281/zenodo.25783496).
+Working papers, December 2026, by Ahmed Yusuf Sebit. Code and evidence: [doi:10.5281/zenodo.25783496](https://doi.org/10.5281/zenodo.25783496).
 
-The paper describes the method used here (hypotheses, cohorts and pass marks frozen as data before
-each run, and a small engine that returns one of seven verdicts) and reports E001 to E008 in full.
-The frozen evidence behind every number in it is in [`evidence/`](evidence/README.md).
+1. **[Gates Before Results: Machine-Checkable Adoption Verdicts for Preregistered Retrieval Experiments](papers/gates-before-results.pdf).**
+   The method used here (hypotheses, cohorts and pass marks frozen as data before each run, and an
+   engine that returns one of seven verdicts) and E001 to E008 in full.
+2. **[A Synthetic Personal-Search Benchmark That Publishes Its Own Audit](papers/synthetic-benchmark-audit.pdf).**
+   The benchmark's coverage audit, why the metadata-labelled extensions failed before any human
+   review, and the deduplicated, hash-frozen version 3.
+3. **[Paraphrase Twins: What Dense, Hybrid and Re-ranking Stages Trade for Wording Robustness](papers/paraphrase-twins.pdf).**
+   117 query pairs that differ only in wording; every neural stage narrows the gap but also lowers
+   the wording that already worked.
+
+The frozen evidence behind every number is in [`evidence/`](evidence/README.md).
 
 ## The research programme
 
@@ -41,7 +48,7 @@ Later stages were compared with E002b. None has been adopted:
 | Experiment | Recorded verdict |
 | --- | --- |
 | E003 Fields and recency | Not adopted: guardrails failed |
-| E004 Synonyms | Quality passed; held because timing was not verified on an idle machine |
+| E004 Synonyms | Quality and cost passed (re-timed on an idle machine, 30 Dec 2026); not adopted because the lexicon is an oracle ([decision](evidence/run-20261230-082615-e004-retime/DECISION.md)) |
 | E005 Structured search | Not evaluable: no human labels yet |
 | E006 Semantic search | Not adopted: guardrail failure |
 | E007 Hybrid search | Not adopted: guardrail failure |

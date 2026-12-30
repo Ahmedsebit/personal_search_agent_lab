@@ -1,0 +1,52 @@
+{
+ "outcome": "COST_VERIFIED",
+ "idle_established": true,
+ "rankings_reproduced": {
+  "control": {
+   "queries": 200,
+   "rankings_identical": true
+  },
+  "treatment": {
+   "queries": 200,
+   "rankings_identical": true
+  }
+ },
+ "quality_gates_all_pass": true,
+ "c1": {
+  "id": "C-1",
+  "hypothesis": "U2 latency within budget",
+  "cohort": "all",
+  "metric": "ndcg@10",
+  "kind": "latency_budget",
+  "n": 200,
+  "improvement_gate": false,
+  "control": "control",
+  "treatment": "treatment",
+  "component": null,
+  "informational": false,
+  "cost_gate": true,
+  "control_ms": 2.1701079967897385,
+  "treatment_ms": 2.5201535172527656,
+  "added_ms": 0.35004552046302706,
+  "checks": {
+   "max_added_ms": true
+  },
+  "passed": true,
+  "status": "PASS"
+ },
+ "inputs": {
+  "emails": {
+   "file": "emails.jsonl",
+   "sha256": "b13ed4d1f55ad0c4f5e39ec7bac5a0b1b021f01a14c10c5421eb5a113062f7ca"
+  },
+  "qrels": {
+   "file": "judgments.jsonl",
+   "sha256": "bce0678b66efc3c083135cf8513b2a8d4bdaefb2f7942c9dfcb8c5ba4d9c8b51"
+  },
+  "annotations": {
+   "file": "e003-query-annotations.csv",
+   "sha256": "ca0acd5db4dbed7a232f88ed664bce4cb9a5e5e6fb9cc7f26e3e29f5daff6d49"
+  }
+ },
+ "note": "A verified cost does not change the frozen control; see PLAN.md, 'Adoption is a separate decision'."
+}

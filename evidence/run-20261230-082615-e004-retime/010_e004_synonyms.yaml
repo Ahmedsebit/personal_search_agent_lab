@@ -1,0 +1,11 @@
+experiment: E004
+shared: <LAB>/evidence/run-20261230-082615-e004-retime/shared_e004.yaml
+output_dir: <LAB>/evidence/run-20261230-082615-e004-retime/runs
+depth: 50
+arms:
+  treatment:
+    base: frozen_control
+    stages:
+    - type: synonym_expansion
+      bidirectional: true
+      mode: append

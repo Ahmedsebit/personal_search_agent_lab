@@ -1,0 +1,2 @@
+E004 control [v1] -> <LAB>/evidence/run-20261230-082615-e004-retime/runs/v1/control.json (control = E002b)
+control parity vs frozen E002b: PASS (0 mismatches)

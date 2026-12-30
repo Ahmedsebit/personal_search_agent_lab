@@ -1,7 +1,12 @@
 # Evidence
 
-`run-20261127-115610/` is the frozen execution record behind the working paper
-[Gates Before Results](../papers/gates-before-results.pdf). It was produced on 27 November 2026
+| Folder | What it is |
+| --- | --- |
+| `run-20261127-115610/` | The frozen run behind all three working papers (described below) |
+| `run-20261230-082615-e004-retime/` | E004 re-timed on an idle machine under [`experiments/e004-retime/PLAN.md`](../experiments/e004-retime/PLAN.md): cost verified, then recorded as not adopted because the lexicon is an oracle (see its `DECISION.md`). Local paths are replaced with `<LAB>`. |
+
+`run-20261127-115610/` is the frozen execution record behind the three working papers in
+[`papers/`](../papers). It was produced on 27 November 2026
 from this repository at commit `cbb0bc0`, plus the small patch to `scripts/run_e009.py` and
 `tests/eval/test_e009.py` that is now commit `f377db5`. The patch itself is kept in
 `run-20261127-115610/source_changes.patch`.

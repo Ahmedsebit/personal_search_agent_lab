@@ -1,7 +1,7 @@
 {
-  "title": "Personal Search Agent Lab: code and frozen evidence for \"Gates Before Results\"",
+  "title": "Personal Search Agent Lab: code and frozen evidence for three working papers on preregistered retrieval evaluation",
   "upload_type": "software",
-  "description": "<p>Code, synthetic benchmark and the frozen evidence run (run-20261127-115610) behind the working paper <em>Gates Before Results: Machine-Checkable Adoption Verdicts for Preregistered Retrieval Experiments</em> (Ahmed Yusuf Sebit, 2026).</p><p>Each experiment's hypotheses, query cohorts and acceptance gates are frozen as data before it runs, and a small, tested engine returns one of seven verdicts. The release contains the nine experiments (BM25, query normalisation, field and recency scoring, a synonym lexicon, dense retrieval, rank fusion, cross-encoder re-ranking and layered answer judges), the paper PDF in <code>papers/</code>, and per-query outputs, gate reports, logs and hashes in <code>evidence/</code>. All data is synthetic; no real user data is included.</p>",
+  "description": "<p>Code, synthetic benchmark and frozen evidence behind three working papers by Ahmed Yusuf Sebit (2026): <em>Gates Before Results: Machine-Checkable Adoption Verdicts for Preregistered Retrieval Experiments</em>; <em>A Synthetic Personal-Search Benchmark That Publishes Its Own Audit: Coverage, Deduplication and the Limits of Metadata-Derived Labels</em>; and <em>Paraphrase Twins: What Dense, Hybrid and Re-ranking Stages Trade for Wording Robustness in Personal Search</em>.</p><p>Each experiment's hypotheses, query cohorts and acceptance gates are frozen as data before it runs, and a small, tested engine returns one of seven verdicts. The release contains the experiments, the paper PDFs in <code>papers/</code>, the frozen evidence run in <code>evidence/run-20261127-115610</code> and the idle-machine re-timing of E004 in <code>evidence/run-20261230-082615-e004-retime</code>. All data is synthetic; no real user data is included.</p>",
   "creators": [
     {
       "name": "Sebit, Ahmed Yusuf",
@@ -21,6 +21,16 @@
   "related_identifiers": [
     {
       "identifier": "https://ahmedsebit.github.io/research/gates-before-results/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://ahmedsebit.github.io/research/synthetic-benchmark-audit/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://ahmedsebit.github.io/research/paraphrase-twins/",
       "relation": "isSupplementTo",
       "resource_type": "publication-preprint"
     }

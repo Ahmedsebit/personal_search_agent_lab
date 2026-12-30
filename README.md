@@ -1,5 +1,7 @@
 # Personal Search & Agent Lab
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25783496.svg)](https://doi.org/10.5281/zenodo.25783496)
+
 Small, careful experiments on one question: **how do you know a search system got better?**
 Hypotheses and pass marks are written before each run, baselines are frozen, and results that
 fail are kept.
@@ -7,7 +9,7 @@ fail are kept.
 ## Paper
 
 **[Gates Before Results: Machine-Checkable Adoption Verdicts for Preregistered Retrieval Experiments](papers/gates-before-results.pdf)**
-Ahmed Yusuf Sebit. Working paper, December 2026.
+Ahmed Yusuf Sebit. Working paper, December 2026. Code and evidence: [doi:10.5281/zenodo.25783496](https://doi.org/10.5281/zenodo.25783496).
 
 The paper describes the method used here (hypotheses, cohorts and pass marks frozen as data before
 each run, and a small engine that returns one of seven verdicts) and reports E001 to E008 in full.

@@ -6,6 +6,7 @@ authors:
   - family-names: Sebit
     given-names: Ahmed Yusuf
     affiliation: Independent researcher, Nairobi, Kenya
+doi: 10.5281/zenodo.25783496
 repository-code: "https://github.com/Ahmedsebit/personal_search_agent_lab"
 url: "https://ahmedsebit.github.io/research/personal-search-lab/"
 license: Apache-2.0

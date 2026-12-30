@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code or evidence, please cite the working paper below."
+title: "Personal Search Agent Lab: code and frozen evidence for Gates Before Results"
+type: software
+authors:
+  - family-names: Sebit
+    given-names: Ahmed Yusuf
+    affiliation: Independent researcher, Nairobi, Kenya
+repository-code: "https://github.com/Ahmedsebit/personal_search_agent_lab"
+url: "https://ahmedsebit.github.io/research/personal-search-lab/"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-30"
+keywords:
+  - information retrieval
+  - evaluation methodology
+  - preregistration
+  - personal search
+  - email search
+  - reproducibility
+abstract: >-
+  Code, synthetic benchmark and the frozen evidence run (run-20261127-115610) behind
+  the working paper "Gates Before Results". Each experiment's hypotheses, cohorts and
+  acceptance gates are frozen as data before it runs, and a small engine returns one of
+  seven verdicts. Nine experiments on a synthetic personal-email benchmark, from BM25
+  to dense, hybrid and cross-encoder retrieval.
+preferred-citation:
+  type: report
+  title: "Gates Before Results: Machine-Checkable Adoption Verdicts for Preregistered Retrieval Experiments"
+  authors:
+    - family-names: Sebit
+      given-names: Ahmed Yusuf
+      affiliation: Independent researcher, Nairobi, Kenya
+  year: 2026
+  month: 12
+  notes: Working paper
+  url: "https://ahmedsebit.github.io/research/gates-before-results/"

@@ -1,0 +1,29 @@
+{
+  "title": "Personal Search Agent Lab: code and frozen evidence for \"Gates Before Results\"",
+  "upload_type": "software",
+  "description": "<p>Code, synthetic benchmark and the frozen evidence run (run-20261127-115610) behind the working paper <em>Gates Before Results: Machine-Checkable Adoption Verdicts for Preregistered Retrieval Experiments</em> (Ahmed Yusuf Sebit, 2026).</p><p>Each experiment's hypotheses, query cohorts and acceptance gates are frozen as data before it runs, and a small, tested engine returns one of seven verdicts. The release contains the nine experiments (BM25, query normalisation, field and recency scoring, a synonym lexicon, dense retrieval, rank fusion, cross-encoder re-ranking and layered answer judges), the paper PDF in <code>papers/</code>, and per-query outputs, gate reports, logs and hashes in <code>evidence/</code>. All data is synthetic; no real user data is included.</p>",
+  "creators": [
+    {
+      "name": "Sebit, Ahmed Yusuf",
+      "affiliation": "Independent researcher, Nairobi, Kenya"
+    }
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "keywords": [
+    "information retrieval",
+    "evaluation methodology",
+    "preregistration",
+    "personal search",
+    "email search",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://ahmedsebit.github.io/research/gates-before-results/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "language": "eng"
+}

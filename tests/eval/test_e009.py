@@ -169,9 +169,10 @@ def test_incomplete_retrieval_is_rejected():
 
 
 @pytest.mark.parametrize("invalid", [None, "parity", "benchmark", "hash", "incomplete"])
-def test_e009_cli_preserves_retrieval_safeguards(tmp_path, monkeypatch, invalid):
+@pytest.mark.parametrize("custom_shared", [False, True])
+def test_e009_cli_preserves_retrieval_safeguards(tmp_path, monkeypatch, invalid, custom_shared):
     monkeypatch.chdir(tmp_path)
-    config_dir = tmp_path / "experiments" / "configs"
+    config_dir = tmp_path / "isolated" if custom_shared else tmp_path / "experiments" / "configs"
     config_dir.mkdir(parents=True)
     emails = tmp_path / "emails.jsonl"
     emails.write_text(
@@ -243,7 +244,10 @@ def test_e009_cli_preserves_retrieval_safeguards(tmp_path, monkeypatch, invalid)
         encoding="utf-8",
     )
     output = tmp_path / "results"
-    monkeypatch.setattr(sys, "argv", ["run_e009.py", "--prereg", str(prereg), "--out", str(output)])
+    argv = ["run_e009.py", "--prereg", str(prereg), "--out", str(output)]
+    if custom_shared:
+        argv.extend(["--shared", str(config_dir / "shared_data.yaml")])
+    monkeypatch.setattr(sys, "argv", argv)
     if invalid == "incomplete":
         with pytest.raises(ValueError, match="query IDs"):
             main()
@@ -254,4 +258,7 @@ def test_e009_cli_preserves_retrieval_safeguards(tmp_path, monkeypatch, invalid)
         main()
         result = json.loads((output / "e009-results.json").read_text(encoding="utf-8"))
         assert len(result["real"]) == 1
+        assert len(result["clean"]) == 1
+        assert result["planted"]
+        assert all("stopped_at" in row for row in result["planted"])
         assert (tmp_path / "human" / "answer_sheet.csv").exists()

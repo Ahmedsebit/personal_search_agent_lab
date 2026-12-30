@@ -41,6 +41,7 @@ def fmt(x):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--prereg", default="docs/experiments/e009/e009-gates.yaml")
+    ap.add_argument("--shared", default="experiments/configs/shared_data.yaml")
     ap.add_argument("--benchmark")
     ap.add_argument(
         "--provider",
@@ -51,9 +52,7 @@ def main():
     ap.add_argument("--out", default="docs/experiments/e009/results")
     a = ap.parse_args()
     p = yaml.safe_load(Path(a.prereg).read_text(encoding="utf-8"))
-    shared = yaml.safe_load(
-        Path("experiments/configs/shared_data.yaml").read_text(encoding="utf-8")
-    )
+    shared = yaml.safe_load(Path(a.shared).read_text(encoding="utf-8"))
     bench = a.benchmark or p["benchmark"]
     b = shared["benchmarks"][bench]
     run_path = p["retrieval_run"].format(benchmark=bench)
@@ -198,6 +197,8 @@ def main():
             "answerer": answerer.name,
             **G,
             "real": res["real"],
+            "clean": res["clean"],
+            "planted": res["planted"],
         },
         open(os.path.join(a.out, "e009-results.json"), "w", encoding="utf-8"),
         indent=1,

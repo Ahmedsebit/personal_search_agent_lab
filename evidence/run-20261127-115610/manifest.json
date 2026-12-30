@@ -1,0 +1,43 @@
+{
+  "started_utc": "2026-11-27T09:01:22.659507+00:00",
+  "git_revision": "cbb0bc024776092066bd7a726e60cb328df0a265",
+  "inputs_sha256": {
+    "datasets\\synthetic\\emails.jsonl": "b13ed4d1f55ad0c4f5e39ec7bac5a0b1b021f01a14c10c5421eb5a113062f7ca",
+    "datasets\\benchmarks\\queries.jsonl": "1db2fd79b3986ab5c0155753cd62a25232d790fa3a5194918a5e174be6916e5e",
+    "datasets\\benchmarks\\judgments.jsonl": "bce0678b66efc3c083135cf8513b2a8d4bdaefb2f7942c9dfcb8c5ba4d9c8b51",
+    "docs\\experiments\\e003\\e003-query-annotations.csv": "ca0acd5db4dbed7a232f88ed664bce4cb9a5e5e6fb9cc7f26e3e29f5daff6d49",
+    "experiments\\frozen\\frozen_control.yaml": "4717256f240cbb457a296a322eb5808f9fb86759f02746445cf7b86a8a390f65",
+    "experiments\\configs\\000_e003_control.yaml": "d76ae90858fc8a60a21fd77014c08be6b795ea6254725f071ed51982c0c01cbe",
+    "experiments\\configs\\001_bm25.yaml": "32af647376cface8b5fa7901c9f4aa2e0ee9492d5c33559def8e426909b6e0cc",
+    "experiments\\configs\\002_dense.yaml": "af1fff74c2751abc2b7ce99e06590aaf6210a72d440e582ca20a629c9ff98d06",
+    "experiments\\configs\\003_hybrid.yaml": "21fb3c6c09eff3d35621876caeeb6f8e535143b5d3b44de32782f18cf11d8d56",
+    "experiments\\configs\\004_hybrid_reranker.yaml": "6ba46048fd44872cb8bf1e2ddd95bff3443a808b23a41ae4c576191382146f59",
+    "experiments\\configs\\005_query_normalized_bm25.yaml": "d9619507653d9949ac87355e4252ce4b5bb6f1c01d8e4feb169971394ae652ce",
+    "experiments\\configs\\006_context_aware_query_normalized_bm25.yaml": "7106b584319b681f5933a936bfa81ca62f198059c28d7317428b53c78021e981",
+    "experiments\\configs\\007_e003_f.yaml": "572ad512386b143c9893f906baeddb8937b5d70a7fd7d296e6140788503d0f7a",
+    "experiments\\configs\\008_e003_t.yaml": "871a2e13123143154dd7f18aeaad86385896a49979849c98d77f2434f56ec674",
+    "experiments\\configs\\009_e003_ft.yaml": "fb39396531d7b011348991df47ddf8cad7d3264392a1cb38c0214760c74fbe01",
+    "experiments\\configs\\010_e004_synonyms.yaml": "eafa2d9d1bc329c1d644af51c9d65c4e83546d5aba65dbe1acb86f5400f78a56",
+    "experiments\\configs\\011_e005_structure_ranges.yaml": "7d6b5df828b8db6f26767d930ee06071626aab6c4cf52a1f3e9ead5affa673ba",
+    "experiments\\configs\\012_e006_dense.yaml": "49c8138903dda14a25f326f6e48a8af9b925ffd161ecba0a8595060a202b96ce",
+    "experiments\\configs\\013_e007_hybrid.yaml": "b1cfc93f7875a480a840f43b44926a8824c9b201fa337c8131b92bca040c9378",
+    "experiments\\configs\\014_e008_rerank.yaml": "1a23f58390f2efb20545c44d7dfd73ad77700b74f248a8a7341938a5c0bea948",
+    "experiments\\configs\\015_e009_answers.yaml": "2764c2fdef64ce279d41bfa04c5d364a97b6a7d24d208ecf5adc4dbfaf6b4395",
+    "experiments\\configs\\shared_data.yaml": "0a50f638edb3819e4dbece331100a19955b5fb9c51fe2fcc4e887a7926c2bf78",
+    "docs\\experiments\\e004\\e004-gates.yaml": "c5d72e3aed985b8d2dc2a67cc2a8a9373ec0add742293c1c65bd9d0a82ec0008",
+    "docs\\experiments\\e005\\e005-gates.yaml": "e17d27c745bf559b781dc18dcf9b4b111c252bffa12b61a2b4ddd1480188264b",
+    "docs\\experiments\\e006\\e006-gates.yaml": "b83f74f1739a49be405fe45127525b915b348cdc3ddbca6a10cbdda1d843f5d5",
+    "docs\\experiments\\e007\\e007-gates.yaml": "793c5d3b293b561e8e959e6d28ddd52d814ab0c7d8e66df7dd0d5726678a2d6c",
+    "docs\\experiments\\e008\\e008-gates.yaml": "80e5af6efa8f268e24e517d1563f900af564d5097ddca0a5bcb240fab91bb8ca",
+    "docs\\experiments\\e009\\e009-gates.yaml": "07929a6987f381b457918327de5751f3f6ba2f4e5d7ffdc25c225aada35fc506",
+    "docs\\experiments\\u1-u3-amendment-preregistration.md": "d238dd9836a05a36dcbeb0209a28353d442acb9d5ebeff1f97f1591b158c8561"
+  },
+  "policy": {
+    "synthetic_dataset_only": true,
+    "regenerate_v1": false,
+    "human_labels": "Not supplied; never impute or generate human judgments.",
+    "cost": "Shared machine; timing is observational, not an idle-machine cost replication.",
+    "adoption": "Preserve repository control; record decisions in isolated run snapshot.",
+    "model_runs": "Real local models only; no fixture/mock research results."
+  }
+}

@@ -1,0 +1,7 @@
+Wrote <EVIDENCE>\lexical\e002b-context-aware-bm25.json and <EVIDENCE>\lexical\e002b-context-aware-bm25.md
+precision@10: 0.5055
+recall@10: 0.3438
+recall@50: 0.7031
+mrr: 0.7095
+dcg@10: 12.4208
+ndcg@10: 0.6116

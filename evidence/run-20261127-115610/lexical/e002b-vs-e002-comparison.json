@@ -1,0 +1,3148 @@
+{
+  "acceptance_gates": {
+    "alias_collision_ndcg_improves": true,
+    "alias_collision_recall50_non_regression": true,
+    "diagnostic_queries_corrected": true,
+    "none_ndcg_within_guardrail": true,
+    "none_recall50_within_guardrail": true,
+    "safe_alias_ndcg_retained": true,
+    "safe_alias_recall50_retained": true
+  },
+  "cohorts": {
+    "alias": {
+      "delta_dcg_at_10": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg_at_10": 0.0,
+      "delta_precision_at_10": 0.0,
+      "delta_recall_at_10": 0.0,
+      "delta_recall_at_50": 0.0,
+      "query_count": 7
+    },
+    "alias_collision": {
+      "delta_dcg_at_10": 6.253868999399578,
+      "delta_mrr": 0.15151515151515152,
+      "delta_ndcg_at_10": 0.33441651968482455,
+      "delta_precision_at_10": 0.3666666666666667,
+      "delta_recall_at_10": 0.16666666666666666,
+      "delta_recall_at_50": 0.1875,
+      "query_count": 3
+    },
+    "hyphenation": {
+      "delta_dcg_at_10": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg_at_10": 0.0,
+      "delta_precision_at_10": 0.0,
+      "delta_recall_at_10": 0.0,
+      "delta_recall_at_50": 0.0,
+      "query_count": 20
+    },
+    "initials": {
+      "delta_dcg_at_10": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg_at_10": 0.0,
+      "delta_precision_at_10": 0.0,
+      "delta_recall_at_10": 0.0,
+      "delta_recall_at_50": 0.0,
+      "query_count": 1
+    },
+    "none": {
+      "delta_dcg_at_10": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg_at_10": 0.0,
+      "delta_precision_at_10": 0.0,
+      "delta_recall_at_10": 0.0,
+      "delta_recall_at_50": 0.0,
+      "query_count": 171
+    },
+    "other_targeted": {
+      "delta_dcg_at_10": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg_at_10": 0.0,
+      "delta_precision_at_10": 0.0,
+      "delta_recall_at_10": 0.0,
+      "delta_recall_at_50": 0.0,
+      "query_count": 21
+    },
+    "safe_alias": {
+      "delta_dcg_at_10": 0.0,
+      "delta_mrr": 0.0,
+      "delta_ndcg_at_10": 0.0,
+      "delta_precision_at_10": 0.0,
+      "delta_recall_at_10": 0.0,
+      "delta_recall_at_50": 0.0,
+      "query_count": 7
+    },
+    "targeted": {
+      "delta_dcg_at_10": 0.6469519654551288,
+      "delta_mrr": 0.01567398119122257,
+      "delta_ndcg_at_10": 0.03459481238118875,
+      "delta_precision_at_10": 0.03793103448275862,
+      "delta_recall_at_10": 0.017241379310344827,
+      "delta_recall_at_50": 0.01939655172413793,
+      "query_count": 29
+    }
+  },
+  "comparison": "E002b-minus-E002",
+  "per_query": [
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Hana Okafor",
+      "query_id": "query-0000"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about incident",
+      "query_id": "query-0001"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "budget from Lina Chen",
+      "query_id": "query-0002"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Atlas ranking",
+      "query_id": "query-0003"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about OrionX ranking",
+      "query_id": "query-0004"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Cedar migration",
+      "query_id": "query-0005"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "decision on OrionX",
+      "query_id": "query-0006"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest proposal about Quartz authentication from Leo Martin",
+      "query_id": "query-0007"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Maya Patel",
+      "query_id": "query-0008"
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about move-over",
+      "query_id": "query-0009"
+    },
+    {
+      "cohorts": [
+        "initials",
+        "alias",
+        "safe_alias",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "architecture from O.H.",
+      "query_id": "query-0010"
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Atlas move-over",
+      "query_id": "query-0011"
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Orion move-over",
+      "query_id": "query-0012"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Cedar service disruption",
+      "query_id": "query-0013"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "review on OrionX",
+      "query_id": "query-0014"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest review about Cedar rollout from Maya Patel",
+      "query_id": "query-0015"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Hana Okafor",
+      "query_id": "query-0016"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about quality measurement",
+      "query_id": "query-0017"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "response time from Grace Lee",
+      "query_id": "query-0018"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Falcone service disruption",
+      "query_id": "query-0019"
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0020"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Falcon service disruption",
+      "query_id": "query-0021"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "postmortem on OrionX",
+      "query_id": "query-0022"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest review about Atlas spend plan from Lina Chen",
+      "query_id": "query-0023"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Aya Nasser",
+      "query_id": "query-0024"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about latency",
+      "query_id": "query-0025"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "design from Sam Reed",
+      "query_id": "query-0026"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Nimbus authentication",
+      "query_id": "query-0027"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar migration",
+      "query_id": "query-0028"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Atlas budget",
+      "query_id": "query-0029"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "proposal on Atlassian",
+      "query_id": "query-0030"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest review about Quartz incident from Mateo Silva",
+      "query_id": "query-0031"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Aya Nasser",
+      "query_id": "query-0032"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about architecture",
+      "query_id": "query-0033"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "rollout from Sam Reed",
+      "query_id": "query-0034"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Quartz service disruption",
+      "query_id": "query-0035"
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0036"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Nimbus architecture",
+      "query_id": "query-0037"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "decision on Cedar",
+      "query_id": "query-0038"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest proposal about Atlas response time from Lina Chen",
+      "query_id": "query-0039"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Grace Lee",
+      "query_id": "query-0040"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about rollout",
+      "query_id": "query-0041"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "data protection from Lina Chen",
+      "query_id": "query-0042"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Falcon service disruption",
+      "query_id": "query-0043"
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0044"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Quartz data protection",
+      "query_id": "query-0045"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "postmortem on Harbor",
+      "query_id": "query-0046"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest update about Harbor service disruption from Grace Lee",
+      "query_id": "query-0047"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Jon Bell",
+      "query_id": "query-0048"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about latency",
+      "query_id": "query-0049"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latency from Grace Lee",
+      "query_id": "query-0050"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Falcone privacy",
+      "query_id": "query-0051"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar authentication",
+      "query_id": "query-0052"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Falcon latency",
+      "query_id": "query-0053"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "review on Quartz",
+      "query_id": "query-0054"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest proposal about Atlassian deployment from Aya Nasser",
+      "query_id": "query-0055"
+    },
+    {
+      "cohorts": [
+        "alias_collision",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 8.737888753550664,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.6410457898283652,
+        "precision_at_10": 0.8,
+        "recall_at_10": 0.125,
+        "recall_at_50": 0.1875
+      },
+      "query": "emails from Fatima Ali",
+      "query_id": "query-0056"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about result ordering",
+      "query_id": "query-0057"
+    },
+    {
+      "cohorts": [
+        "alias",
+        "hyphenation",
+        "safe_alias",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "move-over from OH",
+      "query_id": "query-0058"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Falcone architecture",
+      "query_id": "query-0059"
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0060"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Orion spend plan",
+      "query_id": "query-0061"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "postmortem on Falcon",
+      "query_id": "query-0062"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest update about OrionX response time from Amina Yusuf",
+      "query_id": "query-0063"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Noah Williams",
+      "query_id": "query-0064"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about quality measurement",
+      "query_id": "query-0065"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "rollout from Zuri Kamau",
+      "query_id": "query-0066"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Falcon service disruption",
+      "query_id": "query-0067"
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0068"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Harbor spend plan",
+      "query_id": "query-0069"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "postmortem on Quartz",
+      "query_id": "query-0070"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest decision about Nimbus service disruption from Ibrahim Noor",
+      "query_id": "query-0071"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Priya Shah",
+      "query_id": "query-0072"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about deployment",
+      "query_id": "query-0073"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "deployment from Maya Patel",
+      "query_id": "query-0074"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Atlas ranking",
+      "query_id": "query-0075"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar migration",
+      "query_id": "query-0076"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Harbor ranking",
+      "query_id": "query-0077"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "update on Cedar",
+      "query_id": "query-0078"
+    },
+    {
+      "cohorts": [
+        "alias_collision",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest update about Falcone deployment from Fatima Ali",
+      "query_id": "query-0079"
+    },
+    {
+      "cohorts": [
+        "alias",
+        "safe_alias",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from OH",
+      "query_id": "query-0080"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about spend plan",
+      "query_id": "query-0081"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "response time from Amina Yusuf",
+      "query_id": "query-0082"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Nimbus quality measurement",
+      "query_id": "query-0083"
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0084"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Falcon response time",
+      "query_id": "query-0085"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "decision on Cedar",
+      "query_id": "query-0086"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest update about OrionX rollout from Chen Wei",
+      "query_id": "query-0087"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Priya Shah",
+      "query_id": "query-0088"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about result ordering",
+      "query_id": "query-0089"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "sign-in security from Chen Wei",
+      "query_id": "query-0090"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Falcon result ordering",
+      "query_id": "query-0091"
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0092"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Nimbus sign-in security",
+      "query_id": "query-0093"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "update on Atlas",
+      "query_id": "query-0094"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest decision about Quartz spend plan from Ben Clarke",
+      "query_id": "query-0095"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Alice Moreno",
+      "query_id": "query-0096"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about latency",
+      "query_id": "query-0097"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "budget from Daniel Kim",
+      "query_id": "query-0098"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Atlassian evaluation",
+      "query_id": "query-0099"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar migration",
+      "query_id": "query-0100"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Orion latency",
+      "query_id": "query-0101"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "review on Quartz",
+      "query_id": "query-0102"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest proposal about Atlassian incident from Hana Okafor",
+      "query_id": "query-0103"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Sam Reed",
+      "query_id": "query-0104"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about service disruption",
+      "query_id": "query-0105"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "architecture from Tariq Aziz",
+      "query_id": "query-0106"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Atlassian quality measurement",
+      "query_id": "query-0107"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Falcon rollout",
+      "query_id": "query-0108"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Quartz spend plan",
+      "query_id": "query-0109"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "review on Quartz",
+      "query_id": "query-0110"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest update about Cedar data protection from Aya Nasser",
+      "query_id": "query-0111"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Amina Yusuf",
+      "query_id": "query-0112"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about data protection",
+      "query_id": "query-0113"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "service disruption from Leo Martin",
+      "query_id": "query-0114"
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Orion move-over",
+      "query_id": "query-0115"
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0116"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Quartz response time",
+      "query_id": "query-0117"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "review on Nimbus",
+      "query_id": "query-0118"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest review about Atlas response time from Ethan Brown",
+      "query_id": "query-0119"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Amina Yusuf",
+      "query_id": "query-0120"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about incident",
+      "query_id": "query-0121"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "budget from Daniel Kim",
+      "query_id": "query-0122"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Orion incident",
+      "query_id": "query-0123"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar migration",
+      "query_id": "query-0124"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Quartz ranking",
+      "query_id": "query-0125"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "decision on Falcon",
+      "query_id": "query-0126"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest update about Atlassian design from Sofia Rossi",
+      "query_id": "query-0127"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Ben Clarke",
+      "query_id": "query-0128"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about result ordering",
+      "query_id": "query-0129"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "response time from Mateo Silva",
+      "query_id": "query-0130"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Atlassian response time",
+      "query_id": "query-0131"
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0132"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Falcone response time",
+      "query_id": "query-0133"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "proposal on Falcon",
+      "query_id": "query-0134"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest proposal about Cedar sign-in security from Grace Lee",
+      "query_id": "query-0135"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Lina Chen",
+      "query_id": "query-0136"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about quality measurement",
+      "query_id": "query-0137"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "rollout from Priya Shah",
+      "query_id": "query-0138"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Cedar result ordering",
+      "query_id": "query-0139"
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0140"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Nimbus response time",
+      "query_id": "query-0141"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "proposal on Nimbus",
+      "query_id": "query-0142"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest review about Falcon response time from Chen Wei",
+      "query_id": "query-0143"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Omar Hussein",
+      "query_id": "query-0144"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about authentication",
+      "query_id": "query-0145"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "budget from Mariam Musa",
+      "query_id": "query-0146"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Falcon evaluation",
+      "query_id": "query-0147"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar migration",
+      "query_id": "query-0148"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Falcone latency",
+      "query_id": "query-0149"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "review on OrionX",
+      "query_id": "query-0150"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest review about Atlas incident from Eva Novak",
+      "query_id": "query-0151"
+    },
+    {
+      "cohorts": [
+        "alias",
+        "safe_alias",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Ali",
+      "query_id": "query-0152"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about spend plan",
+      "query_id": "query-0153"
+    },
+    {
+      "cohorts": [
+        "alias",
+        "safe_alias",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "spend plan from Ally",
+      "query_id": "query-0154"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Falcon response time",
+      "query_id": "query-0155"
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0156"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Quartz sign-in security",
+      "query_id": "query-0157"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "postmortem on Atlassian",
+      "query_id": "query-0158"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest review about Cedar result ordering from Ethan Brown",
+      "query_id": "query-0159"
+    },
+    {
+      "cohorts": [
+        "alias",
+        "safe_alias",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from OH",
+      "query_id": "query-0160"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about spend plan",
+      "query_id": "query-0161"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "spend plan from Mariam Musa",
+      "query_id": "query-0162"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Falcone rollout",
+      "query_id": "query-0163"
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0164"
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Atlas move-over",
+      "query_id": "query-0165"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "proposal on Falcon",
+      "query_id": "query-0166"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest review about Nimbus response time from Zuri Kamau",
+      "query_id": "query-0167"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Alice Morgan",
+      "query_id": "query-0168"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about evaluation",
+      "query_id": "query-0169"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "budget from Sam Reed",
+      "query_id": "query-0170"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Falcon authentication",
+      "query_id": "query-0171"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar migration",
+      "query_id": "query-0172"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Atlassian deployment",
+      "query_id": "query-0173"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "decision on Falcone",
+      "query_id": "query-0174"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest proposal about Falcone design from Ethan Brown",
+      "query_id": "query-0175"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Eva Novak",
+      "query_id": "query-0176"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about sign-in security",
+      "query_id": "query-0177"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "sign-in security from Hana Okafor",
+      "query_id": "query-0178"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Falcon response time",
+      "query_id": "query-0179"
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0180"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Atlassian architecture",
+      "query_id": "query-0181"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "proposal on Cedar",
+      "query_id": "query-0182"
+    },
+    {
+      "cohorts": [
+        "alias",
+        "safe_alias",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest decision about Falcon rollout from Ally",
+      "query_id": "query-0183"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Nadia Said",
+      "query_id": "query-0184"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about rollout",
+      "query_id": "query-0185"
+    },
+    {
+      "cohorts": [
+        "alias_collision",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 10.023718244648071,
+        "mrr": 0.45454545454545453,
+        "ndcg_at_10": 0.3622037692261084,
+        "precision_at_10": 0.3,
+        "recall_at_10": 0.375,
+        "recall_at_50": 0.375
+      },
+      "query": "rollout from Fatima Ali",
+      "query_id": "query-0186"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest Harbor architecture",
+      "query_id": "query-0187"
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "other_targeted",
+        "targeted"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0188"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Atlassian quality measurement",
+      "query_id": "query-0189"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "update on Atlassian",
+      "query_id": "query-0190"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest postmortem about Quartz sign-in security from Leo Martin",
+      "query_id": "query-0191"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "emails from Nadia Said",
+      "query_id": "query-0192"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "messages about budget",
+      "query_id": "query-0193"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "budget from Eva Novak",
+      "query_id": "query-0194"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest OrionX budget",
+      "query_id": "query-0195"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "attachment about Cedar migration",
+      "query_id": "query-0196"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "discussion about Harbor deployment",
+      "query_id": "query-0197"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "update on Atlas",
+      "query_id": "query-0198"
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "deltas": {
+        "dcg_at_10": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_10": 0.0,
+        "precision_at_10": 0.0,
+        "recall_at_10": 0.0,
+        "recall_at_50": 0.0
+      },
+      "query": "latest update about Orion evaluation from Ben Clarke",
+      "query_id": "query-0199"
+    }
+  ],
+  "quality_acceptance": true
+}

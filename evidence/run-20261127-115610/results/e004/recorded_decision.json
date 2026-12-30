@@ -1,0 +1,8 @@
+{
+  "engine_verdict": "ADOPT_CANDIDATE",
+  "recorded_decision": "HOLD_COST_UNVERIFIED",
+  "component_verdicts": {},
+  "control_changed": false,
+  "cost_protocol": "No guaranteed idle machine; observed timing cannot authorize adoption.",
+  "silver_protocol": "E005 scenario gates remain audit-blocked. Optional v2 protection metrics for E007/E008 are unvalidated descriptive comparisons, not validated-label evidence."
+}

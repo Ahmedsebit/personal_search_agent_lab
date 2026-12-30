@@ -1,0 +1,25 @@
+experiment: E003
+arm: control
+output_dir: <EVIDENCE>\runs\e003
+gain_mode: auto
+data:
+  emails: datasets/synthetic/emails.jsonl
+  qrels: datasets/benchmarks/judgments.jsonl
+  annotations: docs/experiments/e003/e003-query-annotations.csv
+  field_map: {}
+control:
+  factory: packages.search.retrieval.e003_repository:build_control
+  normalizer: control
+  tokenizer: packages.search.retrieval.bm25:tokenize
+  k1: 1.5
+  b: 0.75
+params:
+  depth: 50
+  lambda: 0.3
+  routing: true
+  field_weights:
+    sender: 3.0
+    subject: 2.0
+    attachment_names: 2.0
+    recipients: 1.0
+    body: 1.0

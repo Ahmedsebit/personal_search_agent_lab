@@ -19,3 +19,6 @@ runs/
 data/benchmark_v2/
 data/benchmark_pt/
 data/benchmark_v3/
+
+# Frozen evidence for the papers is committed in full
+!evidence/**/runs/

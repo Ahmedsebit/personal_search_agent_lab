@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": [
+    "All seven original Word files are byte-for-byte unchanged.",
+    "Frozen corpus, queries, qrels, annotations and repository control are unchanged.",
+    "All 59 recorded experiment commands completed successfully.",
+    "Research runs are non-smoke and match their frozen annotation hashes and query sets.",
+    "All seven revised DOCX archives reopen and preserve the original table counts.",
+    "Paper A's E003 deltas, deduplicated sensitivity and intervals match the gate evidence.",
+    "Paper C's quality deltas and observed p95 values match the paired run files.",
+    "Paper F's clean/planted denominators and gate values match the raw diagnostic rows.",
+    "Paper G's v3 composition contains 155 gold queries and no unaudited silver.",
+    "All 324 silver-audit grades and 40 answer ratings remain genuinely blank."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resolved_fields": {
+    "doc_id": "id",
+    "sender": "sender",
+    "recipients": "recipients",
+    "cc": null,
+    "subject": "subject",
+    "body": "body",
+    "attachments": "attachment_names",
+    "timestamp": "sent_at"
+  },
+  "gate0": {
+    "G0-1_timestamps_parse": true,
+    "G0-2_sender_populated": true,
+    "G0-3_attachment_names_cover_relevant": true,
+    "G0-4_temporal_qrels_recency_consistent": true,
+    "G0-5_sender_qrels_consistent": true,
+    "G0-6_all_annotated_queries_have_qrels": true
+  },
+  "scope": {
+    "E003-F_runnable": true,
+    "E003-T_runnable": true,
+    "E003-FT_runnable": true
+  }
+}

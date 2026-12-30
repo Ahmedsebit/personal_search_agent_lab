@@ -1,0 +1,12 @@
+experiment: E005
+shared: <EVIDENCE>\configs\shared_e005.yaml
+output_dir: <EVIDENCE>\runs\e005
+depth: 50
+arms:
+  treatment:
+    base: frozen_control
+    stages:
+    - type: field_v2
+    - type: range_filter
+      reference_time: corpus_max
+      depth: 1000

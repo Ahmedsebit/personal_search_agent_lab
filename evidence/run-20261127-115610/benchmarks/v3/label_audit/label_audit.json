@@ -1,0 +1,28 @@
+{
+ "thresholds": {
+  "min_pairs_per_scenario": 30,
+  "kappa_overall": 0.6,
+  "kappa_scenario": 0.6,
+  "silver_precision_scenario": 0.8,
+  "llm_kappa_for_reuse": 0.7
+ },
+ "overall": {
+  "n": 0,
+  "kappa_binary": null,
+  "kappa_quadratic": null,
+  "weighted_agree": null,
+  "precision": null,
+  "recall": null,
+  "human_relevant_rate": null,
+  "LA-2": false
+ },
+ "scenarios": {},
+ "llm": {},
+ "validated_scenarios": [],
+ "sheet_manifest": {
+  "queries_v2_sha256": "f59d8a9006856332e86830abf59f9ebbfdc66d4e5f3e12874807c4ca7e625d45",
+  "annotations_path": "<EVIDENCE>\\benchmarks\\v3\\queries_v3_draft.csv",
+  "seed": 20261124,
+  "n_pairs": 134
+ }
+}

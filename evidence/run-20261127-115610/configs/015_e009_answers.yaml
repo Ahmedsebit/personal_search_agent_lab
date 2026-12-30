@@ -1,0 +1,5 @@
+experiment: E009
+shared: <EVIDENCE>\configs\shared_e009.yaml
+output_dir: <EVIDENCE>\runs\e009
+depth: 50
+arms: {}

@@ -1,0 +1,51 @@
+query_id,query,scenario,reference_time,cue_recipient,cue_subject,cue_date_range,operator,target,n_relevant,qrels_type
+v2-0000,subject: Falcon migration proposal,subject,2026-09-07T22:00:00+00:00,0,1,0,,Falcon migration proposal,4,silver
+v2-0001,subject: Nimbus authentication postmortem,subject,2026-09-07T22:00:00+00:00,0,1,0,,Nimbus authentication postmortem,2,silver
+v2-0002,subject: Atlas budget proposal,subject,2026-09-07T22:00:00+00:00,0,1,0,,Atlas budget proposal,3,silver
+v2-0003,subject: Orion privacy review,subject,2026-09-07T22:00:00+00:00,0,1,0,,Orion privacy review,5,silver
+v2-0004,subject: Nimbus incident decision,subject,2026-09-07T22:00:00+00:00,0,1,0,,Nimbus incident decision,5,silver
+v2-0005,subject: Atlassian design decision,subject,2026-09-07T22:00:00+00:00,0,1,0,,Atlassian design decision,5,silver
+v2-0006,subject: Atlas privacy update,subject,2026-09-07T22:00:00+00:00,0,1,0,,Atlas privacy update,6,silver
+v2-0007,subject: Falcon authentication review,subject,2026-09-07T22:00:00+00:00,0,1,0,,Falcon authentication review,5,silver
+v2-0008,subject: Falcone design proposal,subject,2026-09-07T22:00:00+00:00,0,1,0,,Falcone design proposal,8,silver
+v2-0009,subject: OrionX ranking decision,subject,2026-09-07T22:00:00+00:00,0,1,0,,OrionX ranking decision,3,silver
+v2-0010,subject: Atlas incident proposal,subject,2026-09-07T22:00:00+00:00,0,1,0,,Atlas incident proposal,3,silver
+v2-0011,subject: Atlas incident review,subject,2026-09-07T22:00:00+00:00,0,1,0,,Atlas incident review,5,silver
+v2-0012,subject: Falcone privacy update,subject,2026-09-07T22:00:00+00:00,0,1,0,,Falcone privacy update,4,silver
+v2-0013,subject: OrionX privacy proposal,subject,2026-09-07T22:00:00+00:00,0,1,0,,OrionX privacy proposal,2,silver
+v2-0014,subject: Nimbus deployment update,subject,2026-09-07T22:00:00+00:00,0,1,0,,Nimbus deployment update,7,silver
+v2-0015,subject: Falcon design review,subject,2026-09-07T22:00:00+00:00,0,1,0,,Falcon design review,6,silver
+v2-0016,subject: Atlassian migration proposal,subject,2026-09-07T22:00:00+00:00,0,1,0,,Atlassian migration proposal,4,silver
+v2-0017,subject: OrionX latency proposal,subject,2026-09-07T22:00:00+00:00,0,1,0,,OrionX latency proposal,4,silver
+v2-0018,subject: Falcone ranking postmortem,subject,2026-09-07T22:00:00+00:00,0,1,0,,Falcone ranking postmortem,3,silver
+v2-0019,subject: Quartz budget proposal,subject,2026-09-07T22:00:00+00:00,0,1,0,,Quartz budget proposal,3,silver
+v2-0020,subject: Atlas budget postmortem,subject,2026-09-07T22:00:00+00:00,0,1,0,,Atlas budget postmortem,7,silver
+v2-0021,subject: Nimbus deployment postmortem,subject,2026-09-07T22:00:00+00:00,0,1,0,,Nimbus deployment postmortem,3,silver
+v2-0022,subject: Falcon privacy review,subject,2026-09-07T22:00:00+00:00,0,1,0,,Falcon privacy review,3,silver
+v2-0023,subject: Harbor migration postmortem,subject,2026-09-07T22:00:00+00:00,0,1,0,,Harbor migration postmortem,5,silver
+v2-0024,subject: Cedar evaluation postmortem,subject,2026-09-07T22:00:00+00:00,0,1,0,,Cedar evaluation postmortem,4,silver
+v2-0025,ranking from last week,date_range,2026-09-07T22:00:00+00:00,0,0,1,last_week,ranking,7,silver
+v2-0026,migration last month,date_range,2026-09-07T22:00:00+00:00,0,0,1,last_month,migration,25,silver
+v2-0027,budget yesterday,date_range,2026-09-07T22:00:00+00:00,0,0,1,yesterday,budget,1,silver
+v2-0028,emails about authentication this month,date_range,2026-09-07T22:00:00+00:00,0,0,1,this_month,authentication,1,silver
+v2-0029,emails about ranking this month,date_range,2026-09-07T22:00:00+00:00,0,0,1,this_month,ranking,7,silver
+v2-0030,privacy from last week,date_range,2026-09-07T22:00:00+00:00,0,0,1,last_week,privacy,5,silver
+v2-0031,migration in April,date_range,2026-09-07T22:00:00+00:00,0,0,1,in_month,migration,16,silver
+v2-0032,authentication from last week,date_range,2026-09-07T22:00:00+00:00,0,0,1,last_week,authentication,3,silver
+v2-0033,authentication last month,date_range,2026-09-07T22:00:00+00:00,0,0,1,last_month,authentication,30,silver
+v2-0034,evaluation yesterday,date_range,2026-09-07T22:00:00+00:00,0,0,1,yesterday,evaluation,2,silver
+v2-0035,deployment last month,date_range,2026-09-07T22:00:00+00:00,0,0,1,last_month,deployment,21,silver
+v2-0036,emails about budget this month,date_range,2026-09-07T22:00:00+00:00,0,0,1,this_month,budget,8,silver
+v2-0037,budget last month,date_range,2026-09-07T22:00:00+00:00,0,0,1,last_month,budget,24,silver
+v2-0038,incident in March,date_range,2026-09-07T22:00:00+00:00,0,0,1,in_month,incident,35,silver
+v2-0039,incident from last week,date_range,2026-09-07T22:00:00+00:00,0,0,1,last_week,incident,6,silver
+v2-0040,emails about incident this month,date_range,2026-09-07T22:00:00+00:00,0,0,1,this_month,incident,5,silver
+v2-0041,privacy in January,date_range,2026-09-07T22:00:00+00:00,0,0,1,in_month,privacy,23,silver
+v2-0042,design last month,date_range,2026-09-07T22:00:00+00:00,0,0,1,last_month,design,22,silver
+v2-0043,latency from last week,date_range,2026-09-07T22:00:00+00:00,0,0,1,last_week,latency,7,silver
+v2-0044,privacy yesterday,date_range,2026-09-07T22:00:00+00:00,0,0,1,yesterday,privacy,1,silver
+v2-0045,latency last month,date_range,2026-09-07T22:00:00+00:00,0,0,1,last_month,latency,21,silver
+v2-0046,emails about latency this month,date_range,2026-09-07T22:00:00+00:00,0,0,1,this_month,latency,7,silver
+v2-0047,ranking in July,date_range,2026-09-07T22:00:00+00:00,0,0,1,in_month,ranking,30,silver
+v2-0048,emails about design this month,date_range,2026-09-07T22:00:00+00:00,0,0,1,this_month,design,2,silver
+v2-0049,ranking yesterday,date_range,2026-09-07T22:00:00+00:00,0,0,1,yesterday,ranking,2,silver

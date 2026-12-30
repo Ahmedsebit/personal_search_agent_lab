@@ -1,0 +1,156 @@
+query_id,query,scenario,qrels_type,source,source_query_id,dup_count,lexical_form,topic_term,temporal_explicit,temporal_operator,temporal_direction,field_sender_cue,field_recipient_cue,field_subject_cue,field_attachment_cue,e003_cohort,e002b_diagnostic,reference_time,n_relevant
+v3-0000,emails from Hana Okafor,person,gold,v1,query-0000,2,none,,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,70
+v3-0001,messages about incident,topic,gold,v1,query-0001,2,canonical,incident,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,204
+v3-0002,budget from Lina Chen,person_topic,gold,v1,query-0002,1,canonical,budget,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,9
+v3-0003,latest Atlas ranking,recency,gold,v1,query-0003,2,canonical,ranking,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,25
+v3-0004,attachment about OrionX ranking,attachment,gold,v1,query-0004,1,canonical,ranking,0,,,0,0,0,1,field_only,0,2026-09-07T22:00:00+00:00,6
+v3-0005,discussion about Cedar migration,thread,gold,v1,query-0005,1,canonical,migration,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,23
+v3-0006,decision on OrionX,status,gold,v1,query-0006,1,none,,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,37
+v3-0007,latest proposal about Quartz authentication from Leo Martin,mixed,gold,v1,query-0007,1,canonical,authentication,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0008,emails from Maya Patel,person,gold,v1,query-0008,1,none,,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,61
+v3-0009,messages about move-over,topic,gold,v1,query-0009,1,paraphrase,move-over,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,200
+v3-0010,architecture from O.H.,person_topic,gold,v1,query-0010,1,paraphrase,architecture,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,8
+v3-0011,latest Atlas move-over,recency,gold,v1,query-0011,1,paraphrase,move-over,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,16
+v3-0012,attachment about Orion move-over,attachment,gold,v1,query-0012,1,paraphrase,move-over,0,,,0,0,0,1,field_only,0,2026-09-07T22:00:00+00:00,5
+v3-0013,discussion about Cedar service disruption,thread,gold,v1,query-0013,1,paraphrase,service disruption,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,30
+v3-0014,review on OrionX,status,gold,v1,query-0014,2,none,,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,42
+v3-0015,latest review about Cedar rollout from Maya Patel,mixed,gold,v1,query-0015,1,paraphrase,rollout,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0016,messages about quality measurement,topic,gold,v1,query-0017,3,paraphrase,quality measurement,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,219
+v3-0017,response time from Grace Lee,person_topic,gold,v1,query-0018,1,paraphrase,response time,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,8
+v3-0018,latest Falcone service disruption,recency,gold,v1,query-0019,1,paraphrase,service disruption,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,22
+v3-0019,attachment about Cedar move-over,attachment,gold,v1,query-0020,14,paraphrase,move-over,0,,,0,0,0,1,field_only,0,2026-09-07T22:00:00+00:00,8
+v3-0020,discussion about Falcon service disruption,thread,gold,v1,query-0021,1,paraphrase,service disruption,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,17
+v3-0021,postmortem on OrionX,status,gold,v1,query-0022,1,none,,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,36
+v3-0022,latest review about Atlas spend plan from Lina Chen,mixed,gold,v1,query-0023,1,paraphrase,spend plan,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0023,emails from Aya Nasser,person,gold,v1,query-0024,2,none,,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,76
+v3-0024,messages about latency,topic,gold,v1,query-0025,3,canonical,latency,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,213
+v3-0025,design from Sam Reed,person_topic,gold,v1,query-0026,1,canonical,design,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,5
+v3-0026,latest Nimbus authentication,recency,gold,v1,query-0027,1,canonical,authentication,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,20
+v3-0027,attachment about Cedar migration,attachment,gold,v1,query-0028,7,canonical,migration,0,,,0,0,0,1,field_only,0,2026-09-07T22:00:00+00:00,8
+v3-0028,discussion about Atlas budget,thread,gold,v1,query-0029,1,canonical,budget,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,23
+v3-0029,proposal on Atlassian,status,gold,v1,query-0030,1,none,,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,50
+v3-0030,latest review about Quartz incident from Mateo Silva,mixed,gold,v1,query-0031,1,canonical,incident,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0031,messages about architecture,topic,gold,v1,query-0033,1,paraphrase,architecture,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,175
+v3-0032,rollout from Sam Reed,person_topic,gold,v1,query-0034,1,paraphrase,rollout,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,10
+v3-0033,latest Quartz service disruption,recency,gold,v1,query-0035,1,paraphrase,service disruption,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,15
+v3-0034,discussion about Nimbus architecture,thread,gold,v1,query-0037,1,paraphrase,architecture,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,17
+v3-0035,decision on Cedar,status,gold,v1,query-0038,2,none,,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,32
+v3-0036,latest proposal about Atlas response time from Lina Chen,mixed,gold,v1,query-0039,1,paraphrase,response time,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0037,emails from Grace Lee,person,gold,v1,query-0040,1,none,,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,72
+v3-0038,messages about rollout,topic,gold,v1,query-0041,2,paraphrase,rollout,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,195
+v3-0039,data protection from Lina Chen,person_topic,gold,v1,query-0042,1,paraphrase,data protection,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,8
+v3-0040,latest Falcon service disruption,recency,gold,v1,query-0043,2,paraphrase,service disruption,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,17
+v3-0041,discussion about Quartz data protection,thread,gold,v1,query-0045,1,paraphrase,data protection,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,25
+v3-0042,postmortem on Harbor,status,gold,v1,query-0046,1,none,,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,36
+v3-0043,latest update about Harbor service disruption from Grace Lee,mixed,gold,v1,query-0047,1,paraphrase,service disruption,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0044,emails from Jon Bell,person,gold,v1,query-0048,1,none,,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,52
+v3-0045,latency from Grace Lee,person_topic,gold,v1,query-0050,1,canonical,latency,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,8
+v3-0046,latest Falcone privacy,recency,gold,v1,query-0051,1,canonical,privacy,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,16
+v3-0047,attachment about Cedar authentication,attachment,gold,v1,query-0052,1,canonical,authentication,0,,,0,0,0,1,field_only,0,2026-09-07T22:00:00+00:00,7
+v3-0048,discussion about Falcon latency,thread,gold,v1,query-0053,1,canonical,latency,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,24
+v3-0049,review on Quartz,status,gold,v1,query-0054,3,none,,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,48
+v3-0050,latest proposal about Atlassian deployment from Aya Nasser,mixed,gold,v1,query-0055,1,canonical,deployment,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0051,emails from Fatima Ali,person,gold,v1,query-0056,1,none,,0,,,1,0,0,0,field_only,1,2026-09-07T22:00:00+00:00,64
+v3-0052,messages about result ordering,topic,gold,v1,query-0057,3,paraphrase,result ordering,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,219
+v3-0053,move-over from OH,person_topic,gold,v1,query-0058,1,paraphrase,move-over,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,12
+v3-0054,latest Falcone architecture,recency,gold,v1,query-0059,1,paraphrase,architecture,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,21
+v3-0055,discussion about Orion spend plan,thread,gold,v1,query-0061,1,paraphrase,spend plan,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,19
+v3-0056,postmortem on Falcon,status,gold,v1,query-0062,1,none,,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,46
+v3-0057,latest update about OrionX response time from Amina Yusuf,mixed,gold,v1,query-0063,1,paraphrase,response time,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0058,emails from Noah Williams,person,gold,v1,query-0064,1,none,,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,83
+v3-0059,rollout from Zuri Kamau,person_topic,gold,v1,query-0066,1,paraphrase,rollout,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,7
+v3-0060,discussion about Harbor spend plan,thread,gold,v1,query-0069,1,paraphrase,spend plan,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,27
+v3-0061,postmortem on Quartz,status,gold,v1,query-0070,1,none,,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,43
+v3-0062,latest decision about Nimbus service disruption from Ibrahim Noor,mixed,gold,v1,query-0071,1,paraphrase,service disruption,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0063,emails from Priya Shah,person,gold,v1,query-0072,2,none,,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,72
+v3-0064,messages about deployment,topic,gold,v1,query-0073,1,canonical,deployment,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,195
+v3-0065,deployment from Maya Patel,person_topic,gold,v1,query-0074,1,canonical,deployment,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,6
+v3-0066,discussion about Harbor ranking,thread,gold,v1,query-0077,1,canonical,ranking,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,20
+v3-0067,update on Cedar,status,gold,v1,query-0078,1,none,,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,37
+v3-0068,latest update about Falcone deployment from Fatima Ali,mixed,gold,v1,query-0079,1,canonical,deployment,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0069,emails from OH,person,gold,v1,query-0080,2,none,,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,72
+v3-0070,messages about spend plan,topic,gold,v1,query-0081,3,paraphrase,spend plan,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,224
+v3-0071,response time from Amina Yusuf,person_topic,gold,v1,query-0082,1,paraphrase,response time,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,9
+v3-0072,latest Nimbus quality measurement,recency,gold,v1,query-0083,1,paraphrase,quality measurement,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,26
+v3-0073,discussion about Falcon response time,thread,gold,v1,query-0085,1,paraphrase,response time,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,24
+v3-0074,latest update about OrionX rollout from Chen Wei,mixed,gold,v1,query-0087,1,paraphrase,rollout,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0075,sign-in security from Chen Wei,person_topic,gold,v1,query-0090,1,paraphrase,sign-in security,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,5
+v3-0076,latest Falcon result ordering,recency,gold,v1,query-0091,1,paraphrase,result ordering,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,30
+v3-0077,discussion about Nimbus sign-in security,thread,gold,v1,query-0093,1,paraphrase,sign-in security,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,20
+v3-0078,update on Atlas,status,gold,v1,query-0094,2,none,,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,52
+v3-0079,latest decision about Quartz spend plan from Ben Clarke,mixed,gold,v1,query-0095,1,paraphrase,spend plan,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0080,emails from Alice Moreno,person,gold,v1,query-0096,1,none,,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,53
+v3-0081,budget from Daniel Kim,person_topic,gold,v1,query-0098,2,canonical,budget,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,11
+v3-0082,latest Atlassian evaluation,recency,gold,v1,query-0099,1,canonical,evaluation,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,23
+v3-0083,discussion about Orion latency,thread,gold,v1,query-0101,1,canonical,latency,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,19
+v3-0084,latest proposal about Atlassian incident from Hana Okafor,mixed,gold,v1,query-0103,1,canonical,incident,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0085,emails from Sam Reed,person,gold,v1,query-0104,1,none,,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,76
+v3-0086,messages about service disruption,topic,gold,v1,query-0105,1,paraphrase,service disruption,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,204
+v3-0087,architecture from Tariq Aziz,person_topic,gold,v1,query-0106,1,paraphrase,architecture,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,2
+v3-0088,latest Atlassian quality measurement,recency,gold,v1,query-0107,1,paraphrase,quality measurement,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,23
+v3-0089,attachment about Falcon rollout,attachment,gold,v1,query-0108,1,paraphrase,rollout,0,,,0,0,0,1,field_only,0,2026-09-07T22:00:00+00:00,6
+v3-0090,discussion about Quartz spend plan,thread,gold,v1,query-0109,1,paraphrase,spend plan,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,16
+v3-0091,latest update about Cedar data protection from Aya Nasser,mixed,gold,v1,query-0111,1,paraphrase,data protection,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0092,emails from Amina Yusuf,person,gold,v1,query-0112,2,none,,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,80
+v3-0093,messages about data protection,topic,gold,v1,query-0113,1,paraphrase,data protection,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,184
+v3-0094,service disruption from Leo Martin,person_topic,gold,v1,query-0114,1,paraphrase,service disruption,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,8
+v3-0095,latest Orion move-over,recency,gold,v1,query-0115,1,paraphrase,move-over,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,23
+v3-0096,discussion about Quartz response time,thread,gold,v1,query-0117,1,paraphrase,response time,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,29
+v3-0097,review on Nimbus,status,gold,v1,query-0118,1,none,,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,35
+v3-0098,latest review about Atlas response time from Ethan Brown,mixed,gold,v1,query-0119,1,paraphrase,response time,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0099,latest Orion incident,recency,gold,v1,query-0123,1,canonical,incident,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,25
+v3-0100,discussion about Quartz ranking,thread,gold,v1,query-0125,1,canonical,ranking,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,18
+v3-0101,decision on Falcon,status,gold,v1,query-0126,1,none,,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,35
+v3-0102,latest update about Atlassian design from Sofia Rossi,mixed,gold,v1,query-0127,1,canonical,design,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0103,emails from Ben Clarke,person,gold,v1,query-0128,1,none,,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,64
+v3-0104,response time from Mateo Silva,person_topic,gold,v1,query-0130,1,paraphrase,response time,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,7
+v3-0105,latest Atlassian response time,recency,gold,v1,query-0131,1,paraphrase,response time,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,24
+v3-0106,discussion about Falcone response time,thread,gold,v1,query-0133,1,paraphrase,response time,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,22
+v3-0107,proposal on Falcon,status,gold,v1,query-0134,2,none,,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,53
+v3-0108,latest proposal about Cedar sign-in security from Grace Lee,mixed,gold,v1,query-0135,1,paraphrase,sign-in security,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0109,emails from Lina Chen,person,gold,v1,query-0136,1,none,,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,50
+v3-0110,rollout from Priya Shah,person_topic,gold,v1,query-0138,1,paraphrase,rollout,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,8
+v3-0111,latest Cedar result ordering,recency,gold,v1,query-0139,1,paraphrase,result ordering,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,14
+v3-0112,discussion about Nimbus response time,thread,gold,v1,query-0141,1,paraphrase,response time,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,20
+v3-0113,proposal on Nimbus,status,gold,v1,query-0142,1,none,,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,37
+v3-0114,latest review about Falcon response time from Chen Wei,mixed,gold,v1,query-0143,1,paraphrase,response time,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0115,emails from Omar Hussein,person,gold,v1,query-0144,1,none,,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,64
+v3-0116,messages about authentication,topic,gold,v1,query-0145,1,canonical,authentication,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,167
+v3-0117,budget from Mariam Musa,person_topic,gold,v1,query-0146,1,canonical,budget,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,11
+v3-0118,latest Falcon evaluation,recency,gold,v1,query-0147,1,canonical,evaluation,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,27
+v3-0119,discussion about Falcone latency,thread,gold,v1,query-0149,1,canonical,latency,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,22
+v3-0120,latest review about Atlas incident from Eva Novak,mixed,gold,v1,query-0151,1,canonical,incident,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0121,emails from Ali,person,gold,v1,query-0152,1,none,,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,66
+v3-0122,spend plan from Ally,person_topic,gold,v1,query-0154,1,paraphrase,spend plan,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,10
+v3-0123,latest Falcon response time,recency,gold,v1,query-0155,2,paraphrase,response time,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,24
+v3-0124,discussion about Quartz sign-in security,thread,gold,v1,query-0157,1,paraphrase,sign-in security,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,18
+v3-0125,postmortem on Atlassian,status,gold,v1,query-0158,1,none,,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,46
+v3-0126,latest review about Cedar result ordering from Ethan Brown,mixed,gold,v1,query-0159,1,paraphrase,result ordering,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0127,spend plan from Mariam Musa,person_topic,gold,v1,query-0162,1,paraphrase,spend plan,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,11
+v3-0128,latest Falcone rollout,recency,gold,v1,query-0163,1,paraphrase,rollout,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,22
+v3-0129,discussion about Atlas move-over,thread,gold,v1,query-0165,1,paraphrase,move-over,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,16
+v3-0130,latest review about Nimbus response time from Zuri Kamau,mixed,gold,v1,query-0167,1,paraphrase,response time,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0131,emails from Alice Morgan,person,gold,v1,query-0168,1,none,,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,66
+v3-0132,messages about evaluation,topic,gold,v1,query-0169,1,canonical,evaluation,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,219
+v3-0133,budget from Sam Reed,person_topic,gold,v1,query-0170,1,canonical,budget,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,16
+v3-0134,latest Falcon authentication,recency,gold,v1,query-0171,1,canonical,authentication,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,18
+v3-0135,discussion about Atlassian deployment,thread,gold,v1,query-0173,1,canonical,deployment,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,29
+v3-0136,decision on Falcone,status,gold,v1,query-0174,1,none,,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,41
+v3-0137,latest proposal about Falcone design from Ethan Brown,mixed,gold,v1,query-0175,1,canonical,design,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0138,emails from Eva Novak,person,gold,v1,query-0176,1,none,,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,69
+v3-0139,messages about sign-in security,topic,gold,v1,query-0177,1,paraphrase,sign-in security,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,167
+v3-0140,sign-in security from Hana Okafor,person_topic,gold,v1,query-0178,1,paraphrase,sign-in security,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,7
+v3-0141,discussion about Atlassian architecture,thread,gold,v1,query-0181,1,paraphrase,architecture,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,24
+v3-0142,proposal on Cedar,status,gold,v1,query-0182,1,none,,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,48
+v3-0143,latest decision about Falcon rollout from Ally,mixed,gold,v1,query-0183,1,paraphrase,rollout,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0144,emails from Nadia Said,person,gold,v1,query-0184,2,none,,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,79
+v3-0145,rollout from Fatima Ali,person_topic,gold,v1,query-0186,1,paraphrase,rollout,0,,,1,0,0,0,field_only,1,2026-09-07T22:00:00+00:00,8
+v3-0146,latest Harbor architecture,recency,gold,v1,query-0187,1,paraphrase,architecture,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,24
+v3-0147,discussion about Atlassian quality measurement,thread,gold,v1,query-0189,1,paraphrase,quality measurement,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,23
+v3-0148,update on Atlassian,status,gold,v1,query-0190,1,none,,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,38
+v3-0149,latest postmortem about Quartz sign-in security from Leo Martin,mixed,gold,v1,query-0191,1,paraphrase,sign-in security,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1
+v3-0150,messages about budget,topic,gold,v1,query-0193,1,canonical,budget,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,224
+v3-0151,budget from Eva Novak,person_topic,gold,v1,query-0194,1,canonical,budget,0,,,1,0,0,0,field_only,0,2026-09-07T22:00:00+00:00,7
+v3-0152,latest OrionX budget,recency,gold,v1,query-0195,1,canonical,budget,1,latest,newest,0,0,0,0,temporal_only,0,2026-09-07T22:00:00+00:00,24
+v3-0153,discussion about Harbor deployment,thread,gold,v1,query-0197,1,canonical,deployment,0,,,0,0,0,0,neither,0,2026-09-07T22:00:00+00:00,21
+v3-0154,latest update about Orion evaluation from Ben Clarke,mixed,gold,v1,query-0199,1,canonical,evaluation,1,latest,newest,1,0,0,0,field_and_temporal,0,2026-09-07T22:00:00+00:00,1

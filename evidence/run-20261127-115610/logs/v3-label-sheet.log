@@ -1,0 +1,2 @@
+134 pairs → <EVIDENCE>\benchmarks\v3\label_audit/label_sheet.csv  per scenario: {'attachment_file': 38, 'temporal_newest': 48, 'temporal_oldest': 48}
+Fill human_grade with 0 (not relevant), 1 (partly) or 2 (clearly relevant). Do not open label_key.jsonl while labelling.

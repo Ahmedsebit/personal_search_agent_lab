@@ -1,0 +1,536 @@
+{
+  "aggregate": {
+    "mrr": 0.6836596243382235,
+    "ndcg@10": 0.5956434337002834,
+    "precision@10": 0.4955,
+    "recall@10": 0.33572784440324677,
+    "recall@50": 0.6875812535763873
+  },
+  "latency": {
+    "p50_ms": 1.6195384999946327,
+    "p95_ms": 4.449731499971664
+  },
+  "scenario_breakdown": [
+    {
+      "scenario": "attachment",
+      "queries": 25,
+      "ndcg@10": 0.5101552940840083,
+      "recall@10": 0.5213333333333333,
+      "recall@50": 1.0,
+      "mrr": 0.68,
+      "latency_p50_ms": 1.557113999979265,
+      "latency_p95_ms": 2.2703810000166413
+    },
+    {
+      "scenario": "mixed",
+      "queries": 25,
+      "ndcg@10": 0.8904743802857166,
+      "recall@10": 0.96,
+      "recall@50": 1.0,
+      "mrr": 0.8693333333333334,
+      "latency_p50_ms": 3.0161969999653593,
+      "latency_p95_ms": 3.3283070000038606
+    },
+    {
+      "scenario": "person",
+      "queries": 25,
+      "ndcg@10": 0.88,
+      "recall@10": 0.12923513322905358,
+      "recall@50": 0.6461756661452678,
+      "mrr": 0.88,
+      "latency_p50_ms": 1.4102499999921747,
+      "latency_p95_ms": 1.8059150000340196
+    },
+    {
+      "scenario": "person_topic",
+      "queries": 25,
+      "ndcg@10": 0.43322188843837056,
+      "recall@10": 0.41579220779220777,
+      "recall@50": 0.7504718614718615,
+      "mrr": 0.525955266955267,
+      "latency_p50_ms": 1.6975670000078935,
+      "latency_p95_ms": 2.1817329999862523
+    },
+    {
+      "scenario": "recency",
+      "queries": 25,
+      "ndcg@10": 0.2434806310479041,
+      "recall@10": 0.19806643645262573,
+      "recall@50": 0.5074645478136527,
+      "mrr": 0.5547589058115374,
+      "latency_p50_ms": 1.3581540000018322,
+      "latency_p95_ms": 2.178737999997793
+    },
+    {
+      "scenario": "status",
+      "queries": 25,
+      "ndcg@10": 1.0,
+      "recall@10": 0.24034774817967752,
+      "recall@50": 0.9923947750362845,
+      "mrr": 1.0,
+      "latency_p50_ms": 1.721749000012096,
+      "latency_p95_ms": 2.2007999999686945
+    },
+    {
+      "scenario": "thread",
+      "queries": 25,
+      "ndcg@10": 0.44781527574626734,
+      "recall@10": 0.203433834858624,
+      "recall@50": 0.5160728712417723,
+      "mrr": 0.5992294886056496,
+      "latency_p50_ms": 3.963722999969832,
+      "latency_p95_ms": 49.27774899999804
+    },
+    {
+      "scenario": "topic",
+      "queries": 25,
+      "ndcg@10": 0.36,
+      "recall@10": 0.01761406138045189,
+      "recall@50": 0.08807030690225945,
+      "mrr": 0.36,
+      "latency_p50_ms": 0.999019000005319,
+      "latency_p95_ms": 8.516115999952945
+    }
+  ],
+  "worst_queries": [
+    {
+      "latency_ms": 0.999019000005319,
+      "metrics": {
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about move-over",
+      "query_id": "query-0009",
+      "ranked_ids": [],
+      "scenario": "topic",
+      "difficulty": "medium",
+      "failure": "Semantic paraphrase gap",
+      "positive_count": 200,
+      "top_relevance": []
+    },
+    {
+      "latency_ms": 1.0442139999895517,
+      "metrics": {
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "architecture from O.H.",
+      "query_id": "query-0010",
+      "ranked_ids": [],
+      "scenario": "person_topic",
+      "difficulty": "medium",
+      "failure": "Semantic paraphrase gap",
+      "positive_count": 8,
+      "top_relevance": []
+    },
+    {
+      "latency_ms": 0.9125779999976658,
+      "metrics": {
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about quality measurement",
+      "query_id": "query-0017",
+      "ranked_ids": [],
+      "scenario": "topic",
+      "difficulty": "hard",
+      "failure": "Semantic paraphrase gap",
+      "positive_count": 219,
+      "top_relevance": []
+    },
+    {
+      "latency_ms": 0.7888700000080462,
+      "metrics": {
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about architecture",
+      "query_id": "query-0033",
+      "ranked_ids": [],
+      "scenario": "topic",
+      "difficulty": "medium",
+      "failure": "Semantic paraphrase gap",
+      "positive_count": 175,
+      "top_relevance": []
+    },
+    {
+      "latency_ms": 0.7510500000194043,
+      "metrics": {
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about rollout",
+      "query_id": "query-0041",
+      "ranked_ids": [],
+      "scenario": "topic",
+      "difficulty": "hard",
+      "failure": "Semantic paraphrase gap",
+      "positive_count": 195,
+      "top_relevance": []
+    },
+    {
+      "latency_ms": 0.9467509999581125,
+      "metrics": {
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about result ordering",
+      "query_id": "query-0057",
+      "ranked_ids": [],
+      "scenario": "topic",
+      "difficulty": "medium",
+      "failure": "Semantic paraphrase gap",
+      "positive_count": 219,
+      "top_relevance": []
+    },
+    {
+      "latency_ms": 0.9642989999747442,
+      "metrics": {
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "move-over from OH",
+      "query_id": "query-0058",
+      "ranked_ids": [],
+      "scenario": "person_topic",
+      "difficulty": "medium",
+      "failure": "Semantic paraphrase gap",
+      "positive_count": 12,
+      "top_relevance": []
+    },
+    {
+      "latency_ms": 0.9801909999964664,
+      "metrics": {
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about quality measurement",
+      "query_id": "query-0065",
+      "ranked_ids": [],
+      "scenario": "topic",
+      "difficulty": "hard",
+      "failure": "Semantic paraphrase gap",
+      "positive_count": 219,
+      "top_relevance": []
+    },
+    {
+      "latency_ms": 0.835698000003049,
+      "metrics": {
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "emails from OH",
+      "query_id": "query-0080",
+      "ranked_ids": [],
+      "scenario": "person",
+      "difficulty": "medium",
+      "failure": "Alias or ambiguous identity",
+      "positive_count": 72,
+      "top_relevance": []
+    },
+    {
+      "latency_ms": 46.97339100005138,
+      "metrics": {
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about spend plan",
+      "query_id": "query-0081",
+      "ranked_ids": [],
+      "scenario": "topic",
+      "difficulty": "medium",
+      "failure": "Semantic paraphrase gap",
+      "positive_count": 224,
+      "top_relevance": []
+    },
+    {
+      "latency_ms": 0.9482650000336434,
+      "metrics": {
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about result ordering",
+      "query_id": "query-0089",
+      "ranked_ids": [],
+      "scenario": "topic",
+      "difficulty": "hard",
+      "failure": "Semantic paraphrase gap",
+      "positive_count": 219,
+      "top_relevance": []
+    },
+    {
+      "latency_ms": 0.9224030000041239,
+      "metrics": {
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about service disruption",
+      "query_id": "query-0105",
+      "ranked_ids": [],
+      "scenario": "topic",
+      "difficulty": "medium",
+      "failure": "Semantic paraphrase gap",
+      "positive_count": 204,
+      "top_relevance": []
+    },
+    {
+      "latency_ms": 0.9453659999962838,
+      "metrics": {
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about data protection",
+      "query_id": "query-0113",
+      "ranked_ids": [],
+      "scenario": "topic",
+      "difficulty": "hard",
+      "failure": "Semantic paraphrase gap",
+      "positive_count": 184,
+      "top_relevance": []
+    },
+    {
+      "latency_ms": 0.883462000047075,
+      "metrics": {
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about result ordering",
+      "query_id": "query-0129",
+      "ranked_ids": [],
+      "scenario": "topic",
+      "difficulty": "medium",
+      "failure": "Semantic paraphrase gap",
+      "positive_count": 219,
+      "top_relevance": []
+    },
+    {
+      "latency_ms": 0.9803020000163087,
+      "metrics": {
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about quality measurement",
+      "query_id": "query-0137",
+      "ranked_ids": [],
+      "scenario": "topic",
+      "difficulty": "hard",
+      "failure": "Semantic paraphrase gap",
+      "positive_count": 219,
+      "top_relevance": []
+    },
+    {
+      "latency_ms": 1.0773939999921822,
+      "metrics": {
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "emails from Ali",
+      "query_id": "query-0152",
+      "ranked_ids": [
+        "email-00234",
+        "email-00252",
+        "email-00401",
+        "email-00513",
+        "email-01139",
+        "email-01196",
+        "email-01203",
+        "email-01613",
+        "email-01660",
+        "email-01720",
+        "email-01864",
+        "email-00039",
+        "email-00100",
+        "email-00117",
+        "email-00161",
+        "email-00194",
+        "email-00287",
+        "email-00422",
+        "email-00524",
+        "email-00531",
+        "email-00593",
+        "email-00642",
+        "email-00765",
+        "email-00964",
+        "email-01070",
+        "email-01198",
+        "email-01389",
+        "email-01648",
+        "email-01727",
+        "email-01857",
+        "email-01889",
+        "email-01961",
+        "email-00008",
+        "email-00345",
+        "email-00671",
+        "email-00760",
+        "email-00841",
+        "email-00882",
+        "email-00920",
+        "email-00923",
+        "email-01078",
+        "email-01124",
+        "email-01423",
+        "email-01582",
+        "email-01617",
+        "email-01741",
+        "email-01744",
+        "email-01807",
+        "email-01815",
+        "email-01846"
+      ],
+      "scenario": "person",
+      "difficulty": "medium",
+      "failure": "Alias or ambiguous identity",
+      "positive_count": 66,
+      "top_relevance": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "latency_ms": 0.9024569999951382,
+      "metrics": {
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about spend plan",
+      "query_id": "query-0153",
+      "ranked_ids": [],
+      "scenario": "topic",
+      "difficulty": "medium",
+      "failure": "Semantic paraphrase gap",
+      "positive_count": 224,
+      "top_relevance": []
+    },
+    {
+      "latency_ms": 0.9175170000048638,
+      "metrics": {
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "spend plan from Ally",
+      "query_id": "query-0154",
+      "ranked_ids": [],
+      "scenario": "person_topic",
+      "difficulty": "medium",
+      "failure": "Semantic paraphrase gap",
+      "positive_count": 10,
+      "top_relevance": []
+    },
+    {
+      "latency_ms": 2.4205700000266006,
+      "metrics": {
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "emails from OH",
+      "query_id": "query-0160",
+      "ranked_ids": [],
+      "scenario": "person",
+      "difficulty": "hard",
+      "failure": "Alias or ambiguous identity",
+      "positive_count": 72,
+      "top_relevance": []
+    },
+    {
+      "latency_ms": 8.516115999952945,
+      "metrics": {
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about spend plan",
+      "query_id": "query-0161",
+      "ranked_ids": [],
+      "scenario": "topic",
+      "difficulty": "hard",
+      "failure": "Semantic paraphrase gap",
+      "positive_count": 224,
+      "top_relevance": []
+    }
+  ],
+  "failure_taxonomy": [
+    {
+      "category": "Semantic paraphrase gap",
+      "affected_queries": 69,
+      "mean_ndcg10": 0.14553146324433439
+    },
+    {
+      "category": "Temporal ordering not modeled",
+      "affected_queries": 25,
+      "mean_ndcg10": 0.2434806310479041
+    },
+    {
+      "category": "Alias or ambiguous identity",
+      "affected_queries": 3,
+      "mean_ndcg10": 0.0
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "E002b control": {
+    "n_families": 117,
+    "mean_abs_gap": 0.6638931908066082,
+    "mean_worst": 0.24410706396305207,
+    "mean_para": 0.24410706396305207,
+    "mean_overlap": 0.11360427534913524,
+    "inconsistent_share": 0.8803418803418803,
+    "mean_canonical": 0.9080002547696603
+  },
+  "E004": {
+    "n_families": 117,
+    "mean_abs_gap": 0.0,
+    "mean_worst": 0.9080002547696603,
+    "mean_para": 0.9080002547696603,
+    "mean_overlap": 1.0,
+    "inconsistent_share": 0,
+    "mean_canonical": 0.9080002547696603
+  },
+  "E006": {
+    "n_families": 117,
+    "mean_abs_gap": 0.15655728694992627,
+    "mean_worst": 0.6325820106289646,
+    "mean_para": 0.6508883542282121,
+    "mean_overlap": 0.494121607005627,
+    "inconsistent_share": 0.38461538461538464,
+    "mean_canonical": 0.7708329539796434
+  },
+  "E007": {
+    "n_families": 117,
+    "mean_abs_gap": 0.25569168536038656,
+    "mean_worst": 0.6204731990014979,
+    "mean_para": 0.6237668008732079,
+    "mean_overlap": 0.34621080306560975,
+    "inconsistent_share": 0.5726495726495726,
+    "mean_canonical": 0.8728712824901744
+  },
+  "E008": {
+    "n_families": 117,
+    "mean_abs_gap": 0.38456058832793255,
+    "mean_worst": 0.5080953396842528,
+    "mean_para": 0.5358556760738638,
+    "mean_overlap": 0.2565424888795533,
+    "inconsistent_share": 0.7435897435897436,
+    "mean_canonical": 0.8648955916225745
+  }
+}

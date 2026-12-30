@@ -1,0 +1,475 @@
+{
+  "aggregate_metrics": {
+    "dcg@10": 12.198573275075296,
+    "mrr": 0.6836596243382235,
+    "ndcg@10": 0.5956434337002834,
+    "precision@10": 0.4955,
+    "recall@10": 0.33572784440324677,
+    "recall@50": 0.6875812535763873
+  },
+  "difficulty_metrics": {
+    "easy": {
+      "dcg@10": 19.900303644551112,
+      "mrr": 1.0,
+      "ndcg@10": 0.9484380776753821,
+      "precision@10": 0.8375,
+      "recall@10": 0.5348548946965618,
+      "recall@50": 0.874049900938911
+    },
+    "hard": {
+      "dcg@10": 8.216130402003662,
+      "mrr": 0.5419435736047579,
+      "ndcg@10": 0.42043037825038554,
+      "precision@10": 0.31875,
+      "recall@10": 0.23622080470566145,
+      "recall@50": 0.6134189605996678
+    },
+    "medium": {
+      "dcg@10": 7.516569482486637,
+      "mrr": 0.46949275245219035,
+      "ndcg@10": 0.3739625146781951,
+      "precision@10": 0.2875,
+      "recall@10": 0.21121695252085257,
+      "recall@50": 0.5519663182702675
+    }
+  },
+  "failure_taxonomy": {
+    "broad intent or lexical candidate gap": {
+      "count": 20,
+      "mean_ndcg@10": 0.0,
+      "mean_recall@50": 0.01875
+    },
+    "hard-negative lexical competition or ordering failure": {
+      "count": 31,
+      "mean_ndcg@10": 0.20794496726436565,
+      "mean_recall@50": 0.9157031140902109
+    },
+    "structural field flattened into text": {
+      "count": 32,
+      "mean_ndcg@10": 0.1859145076799029,
+      "mean_recall@50": 0.6219319306576345
+    },
+    "temporal ordering not modeled": {
+      "count": 19,
+      "mean_ndcg@10": 0.08743887398452381,
+      "mean_recall@50": 0.35192703659691144
+    },
+    "unclassified lexical ranking failure": {
+      "count": 3,
+      "mean_ndcg@10": 0.0,
+      "mean_recall@50": 0.0
+    }
+  },
+  "latency": {
+    "p50_ms": 1.3477229999807605,
+    "p95_ms": 9.376286199983104
+  },
+  "scenario_metrics": {
+    "attachment": {
+      "dcg@10": 13.736724730207145,
+      "mrr": 0.68,
+      "ndcg@10": 0.5101552940840083,
+      "precision@10": 0.4,
+      "recall@10": 0.5213333333333333,
+      "recall@50": 1.0
+    },
+    "mixed": {
+      "dcg@10": 6.233320662000016,
+      "mrr": 0.8693333333333334,
+      "ndcg@10": 0.8904743802857166,
+      "precision@10": 0.09600000000000002,
+      "recall@10": 0.96,
+      "recall@50": 1.0
+    },
+    "person": {
+      "dcg@10": 11.994996652553231,
+      "mrr": 0.88,
+      "ndcg@10": 0.88,
+      "precision@10": 0.88,
+      "recall@10": 0.12923513322905358,
+      "recall@50": 0.6461756661452678
+    },
+    "person_topic": {
+      "dcg@10": 12.10170527797045,
+      "mrr": 0.525955266955267,
+      "ndcg@10": 0.43322188843837056,
+      "precision@10": 0.35600000000000004,
+      "recall@10": 0.41579220779220777,
+      "recall@50": 0.7504718614718615
+    },
+    "recency": {
+      "dcg@10": 2.5671524811287725,
+      "mrr": 0.5547589058115374,
+      "ndcg@10": 0.2434806310479041,
+      "precision@10": 0.43200000000000005,
+      "recall@10": 0.19806643645262573,
+      "recall@50": 0.5074645478136527
+    },
+    "status": {
+      "dcg@10": 31.804915366618417,
+      "mrr": 1.0,
+      "ndcg@10": 1.0,
+      "precision@10": 1.0,
+      "recall@10": 0.24034774817967752,
+      "recall@50": 0.9923947750362845
+    },
+    "thread": {
+      "dcg@10": 14.242726944988924,
+      "mrr": 0.5992294886056496,
+      "ndcg@10": 0.44781527574626734,
+      "precision@10": 0.44,
+      "recall@10": 0.203433834858624,
+      "recall@50": 0.5160728712417723
+    },
+    "topic": {
+      "dcg@10": 4.907044085135413,
+      "mrr": 0.36,
+      "ndcg@10": 0.36,
+      "precision@10": 0.36,
+      "recall@10": 0.01761406138045189,
+      "recall@50": 0.08807030690225945
+    }
+  },
+  "worst_queries": [
+    {
+      "difficulty": "medium",
+      "failure_labels": [
+        "broad intent or lexical candidate gap"
+      ],
+      "metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about move-over",
+      "query_id": "query-0009",
+      "scenario": "topic"
+    },
+    {
+      "difficulty": "medium",
+      "failure_labels": [
+        "broad intent or lexical candidate gap"
+      ],
+      "metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "architecture from O.H.",
+      "query_id": "query-0010",
+      "scenario": "person_topic"
+    },
+    {
+      "difficulty": "medium",
+      "failure_labels": [
+        "temporal ordering not modeled"
+      ],
+      "metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.05263157894736842,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.3125
+      },
+      "query": "latest Atlas move-over",
+      "query_id": "query-0011",
+      "scenario": "recency"
+    },
+    {
+      "difficulty": "hard",
+      "failure_labels": [
+        "broad intent or lexical candidate gap"
+      ],
+      "metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about quality measurement",
+      "query_id": "query-0017",
+      "scenario": "topic"
+    },
+    {
+      "difficulty": "medium",
+      "failure_labels": [
+        "broad intent or lexical candidate gap"
+      ],
+      "metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about architecture",
+      "query_id": "query-0033",
+      "scenario": "topic"
+    },
+    {
+      "difficulty": "medium",
+      "failure_labels": [
+        "temporal ordering not modeled"
+      ],
+      "metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.037037037037037035,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.2
+      },
+      "query": "latest Quartz service disruption",
+      "query_id": "query-0035",
+      "scenario": "recency"
+    },
+    {
+      "difficulty": "hard",
+      "failure_labels": [
+        "broad intent or lexical candidate gap"
+      ],
+      "metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about rollout",
+      "query_id": "query-0041",
+      "scenario": "topic"
+    },
+    {
+      "difficulty": "hard",
+      "failure_labels": [
+        "structural field flattened into text"
+      ],
+      "metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.09090909090909091,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.32
+      },
+      "query": "discussion about Quartz data protection",
+      "query_id": "query-0045",
+      "scenario": "thread"
+    },
+    {
+      "difficulty": "medium",
+      "failure_labels": [
+        "broad intent or lexical candidate gap"
+      ],
+      "metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about result ordering",
+      "query_id": "query-0057",
+      "scenario": "topic"
+    },
+    {
+      "difficulty": "medium",
+      "failure_labels": [
+        "broad intent or lexical candidate gap"
+      ],
+      "metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "move-over from OH",
+      "query_id": "query-0058",
+      "scenario": "person_topic"
+    },
+    {
+      "difficulty": "hard",
+      "failure_labels": [
+        "broad intent or lexical candidate gap"
+      ],
+      "metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about quality measurement",
+      "query_id": "query-0065",
+      "scenario": "topic"
+    },
+    {
+      "difficulty": "medium",
+      "failure_labels": [
+        "unclassified lexical ranking failure"
+      ],
+      "metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "emails from OH",
+      "query_id": "query-0080",
+      "scenario": "person"
+    },
+    {
+      "difficulty": "medium",
+      "failure_labels": [
+        "broad intent or lexical candidate gap"
+      ],
+      "metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about spend plan",
+      "query_id": "query-0081",
+      "scenario": "topic"
+    },
+    {
+      "difficulty": "medium",
+      "failure_labels": [
+        "hard-negative lexical competition or ordering failure"
+      ],
+      "metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.09090909090909091,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.6666666666666666
+      },
+      "query": "response time from Amina Yusuf",
+      "query_id": "query-0082",
+      "scenario": "person_topic"
+    },
+    {
+      "difficulty": "hard",
+      "failure_labels": [
+        "broad intent or lexical candidate gap"
+      ],
+      "metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about result ordering",
+      "query_id": "query-0089",
+      "scenario": "topic"
+    },
+    {
+      "difficulty": "hard",
+      "failure_labels": [
+        "hard-negative lexical competition or ordering failure"
+      ],
+      "metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.09090909090909091,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 1.0
+      },
+      "query": "sign-in security from Chen Wei",
+      "query_id": "query-0090",
+      "scenario": "person_topic"
+    },
+    {
+      "difficulty": "hard",
+      "failure_labels": [
+        "structural field flattened into text"
+      ],
+      "metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.07142857142857142,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.2
+      },
+      "query": "discussion about Nimbus sign-in security",
+      "query_id": "query-0093",
+      "scenario": "thread"
+    },
+    {
+      "difficulty": "medium",
+      "failure_labels": [
+        "broad intent or lexical candidate gap"
+      ],
+      "metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about service disruption",
+      "query_id": "query-0105",
+      "scenario": "topic"
+    },
+    {
+      "difficulty": "medium",
+      "failure_labels": [
+        "structural field flattened into text"
+      ],
+      "metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.0625,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.1875
+      },
+      "query": "discussion about Quartz spend plan",
+      "query_id": "query-0109",
+      "scenario": "thread"
+    },
+    {
+      "difficulty": "hard",
+      "failure_labels": [
+        "broad intent or lexical candidate gap"
+      ],
+      "metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "query": "messages about data protection",
+      "query_id": "query-0113",
+      "scenario": "topic"
+    }
+  ]
+}

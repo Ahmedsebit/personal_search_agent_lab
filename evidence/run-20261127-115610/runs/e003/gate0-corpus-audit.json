@@ -1,0 +1,960 @@
+{
+  "resolved_fields": {
+    "doc_id": "id",
+    "sender": "sender",
+    "recipients": "recipients",
+    "cc": null,
+    "subject": "subject",
+    "body": "body",
+    "attachments": "attachment_names",
+    "timestamp": "sent_at"
+  },
+  "n_docs": 2000,
+  "n_queries_annotated": 200,
+  "n_queries_with_qrels": 200,
+  "thresholds": {
+    "timestamp_parse_rate": 1.0,
+    "sender_populated_rate": 0.99,
+    "attachment_relevant_coverage": 0.9,
+    "temporal_qrels_consistency": 0.8,
+    "sender_qrels_consistency": 0.9
+  },
+  "field_population": {
+    "sender": {
+      "present_field": "sender",
+      "populated_rate": 1.0,
+      "mean_tokens": 2
+    },
+    "recipients": {
+      "present_field": "recipients",
+      "populated_rate": 1.0,
+      "mean_tokens": 4.05
+    },
+    "cc": {
+      "present_field": null,
+      "populated_rate": 0.0,
+      "mean_tokens": 0
+    },
+    "subject": {
+      "present_field": "subject",
+      "populated_rate": 1.0,
+      "mean_tokens": 3
+    },
+    "body": {
+      "present_field": "body",
+      "populated_rate": 1.0,
+      "mean_tokens": 22
+    },
+    "attachments": {
+      "present_field": "attachment_names",
+      "populated_rate": 0.232,
+      "mean_tokens": 1
+    },
+    "timestamp": {
+      "present_field": "sent_at",
+      "populated_rate": 1.0,
+      "mean_tokens": 1
+    }
+  },
+  "timestamp": {
+    "parse_rate": 1.0,
+    "min": "2026-01-01T00:00:00+00:00",
+    "max": "2026-09-07T22:00:00+00:00",
+    "distinct_values": 2000,
+    "duplicate_rate": 0.0
+  },
+  "temporal_qrels": {
+    "queries": 50,
+    "multi_relevant_eligible": 25,
+    "single_relevant": 25,
+    "newest_has_top_grade_rate": 1.0,
+    "graded_share": 1.0,
+    "per_query": [
+      {
+        "query_id": "query-0003",
+        "n_relevant": 25,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.7692
+      },
+      {
+        "query_id": "query-0007",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0011",
+        "n_relevant": 16,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.6471
+      },
+      {
+        "query_id": "query-0015",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0019",
+        "n_relevant": 22,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.7391
+      },
+      {
+        "query_id": "query-0023",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0027",
+        "n_relevant": 20,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.7143
+      },
+      {
+        "query_id": "query-0031",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0035",
+        "n_relevant": 15,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.625
+      },
+      {
+        "query_id": "query-0039",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0043",
+        "n_relevant": 17,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.6667
+      },
+      {
+        "query_id": "query-0047",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0051",
+        "n_relevant": 16,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.6471
+      },
+      {
+        "query_id": "query-0055",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0059",
+        "n_relevant": 21,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.7273
+      },
+      {
+        "query_id": "query-0063",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0067",
+        "n_relevant": 17,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.6667
+      },
+      {
+        "query_id": "query-0071",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0075",
+        "n_relevant": 25,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.7692
+      },
+      {
+        "query_id": "query-0079",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0083",
+        "n_relevant": 26,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.7778
+      },
+      {
+        "query_id": "query-0087",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0091",
+        "n_relevant": 30,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.8065
+      },
+      {
+        "query_id": "query-0095",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0099",
+        "n_relevant": 23,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.75
+      },
+      {
+        "query_id": "query-0103",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0107",
+        "n_relevant": 23,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.75
+      },
+      {
+        "query_id": "query-0111",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0115",
+        "n_relevant": 23,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.75
+      },
+      {
+        "query_id": "query-0119",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0123",
+        "n_relevant": 25,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.7692
+      },
+      {
+        "query_id": "query-0127",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0131",
+        "n_relevant": 24,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.76
+      },
+      {
+        "query_id": "query-0135",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0139",
+        "n_relevant": 14,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.6
+      },
+      {
+        "query_id": "query-0143",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0147",
+        "n_relevant": 27,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.7857
+      },
+      {
+        "query_id": "query-0151",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0155",
+        "n_relevant": 24,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.76
+      },
+      {
+        "query_id": "query-0159",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0163",
+        "n_relevant": 22,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.7391
+      },
+      {
+        "query_id": "query-0167",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0171",
+        "n_relevant": 18,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.6842
+      },
+      {
+        "query_id": "query-0175",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0179",
+        "n_relevant": 24,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.76
+      },
+      {
+        "query_id": "query-0183",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0187",
+        "n_relevant": 24,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.76
+      },
+      {
+        "query_id": "query-0191",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      },
+      {
+        "query_id": "query-0195",
+        "n_relevant": 24,
+        "graded": true,
+        "newest_has_top_grade": true,
+        "recency_grade_rho": -0.76
+      },
+      {
+        "query_id": "query-0199",
+        "n_relevant": 1,
+        "kind": "single_relevant"
+      }
+    ]
+  },
+  "sender_qrels": {
+    "relevant_docs_checked": 1734,
+    "sender_match_rate": 1.0,
+    "per_query": [
+      {
+        "query_id": "query-0000",
+        "name": "Hana Okafor",
+        "relevant": 70,
+        "sender_match": 70
+      },
+      {
+        "query_id": "query-0002",
+        "name": "Lina Chen",
+        "relevant": 9,
+        "sender_match": 9
+      },
+      {
+        "query_id": "query-0007",
+        "name": "Leo Martin",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0008",
+        "name": "Maya Patel",
+        "relevant": 61,
+        "sender_match": 61
+      },
+      {
+        "query_id": "query-0015",
+        "name": "Maya Patel",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0016",
+        "name": "Hana Okafor",
+        "relevant": 70,
+        "sender_match": 70
+      },
+      {
+        "query_id": "query-0018",
+        "name": "Grace Lee",
+        "relevant": 8,
+        "sender_match": 8
+      },
+      {
+        "query_id": "query-0023",
+        "name": "Lina Chen",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0024",
+        "name": "Aya Nasser",
+        "relevant": 76,
+        "sender_match": 76
+      },
+      {
+        "query_id": "query-0026",
+        "name": "Sam Reed",
+        "relevant": 5,
+        "sender_match": 5
+      },
+      {
+        "query_id": "query-0031",
+        "name": "Mateo Silva",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0032",
+        "name": "Aya Nasser",
+        "relevant": 76,
+        "sender_match": 76
+      },
+      {
+        "query_id": "query-0034",
+        "name": "Sam Reed",
+        "relevant": 10,
+        "sender_match": 10
+      },
+      {
+        "query_id": "query-0039",
+        "name": "Lina Chen",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0040",
+        "name": "Grace Lee",
+        "relevant": 72,
+        "sender_match": 72
+      },
+      {
+        "query_id": "query-0042",
+        "name": "Lina Chen",
+        "relevant": 8,
+        "sender_match": 8
+      },
+      {
+        "query_id": "query-0047",
+        "name": "Grace Lee",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0048",
+        "name": "Jon Bell",
+        "relevant": 52,
+        "sender_match": 52
+      },
+      {
+        "query_id": "query-0050",
+        "name": "Grace Lee",
+        "relevant": 8,
+        "sender_match": 8
+      },
+      {
+        "query_id": "query-0055",
+        "name": "Aya Nasser",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0056",
+        "name": "Fatima Ali",
+        "relevant": 64,
+        "sender_match": 64
+      },
+      {
+        "query_id": "query-0063",
+        "name": "Amina Yusuf",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0064",
+        "name": "Noah Williams",
+        "relevant": 83,
+        "sender_match": 83
+      },
+      {
+        "query_id": "query-0066",
+        "name": "Zuri Kamau",
+        "relevant": 7,
+        "sender_match": 7
+      },
+      {
+        "query_id": "query-0071",
+        "name": "Ibrahim Noor",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0072",
+        "name": "Priya Shah",
+        "relevant": 72,
+        "sender_match": 72
+      },
+      {
+        "query_id": "query-0074",
+        "name": "Maya Patel",
+        "relevant": 6,
+        "sender_match": 6
+      },
+      {
+        "query_id": "query-0079",
+        "name": "Fatima Ali",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0082",
+        "name": "Amina Yusuf",
+        "relevant": 9,
+        "sender_match": 9
+      },
+      {
+        "query_id": "query-0087",
+        "name": "Chen Wei",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0088",
+        "name": "Priya Shah",
+        "relevant": 72,
+        "sender_match": 72
+      },
+      {
+        "query_id": "query-0090",
+        "name": "Chen Wei",
+        "relevant": 5,
+        "sender_match": 5
+      },
+      {
+        "query_id": "query-0095",
+        "name": "Ben Clarke",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0096",
+        "name": "Alice Moreno",
+        "relevant": 53,
+        "sender_match": 53
+      },
+      {
+        "query_id": "query-0098",
+        "name": "Daniel Kim",
+        "relevant": 11,
+        "sender_match": 11
+      },
+      {
+        "query_id": "query-0103",
+        "name": "Hana Okafor",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0104",
+        "name": "Sam Reed",
+        "relevant": 76,
+        "sender_match": 76
+      },
+      {
+        "query_id": "query-0106",
+        "name": "Tariq Aziz",
+        "relevant": 2,
+        "sender_match": 2
+      },
+      {
+        "query_id": "query-0111",
+        "name": "Aya Nasser",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0112",
+        "name": "Amina Yusuf",
+        "relevant": 80,
+        "sender_match": 80
+      },
+      {
+        "query_id": "query-0114",
+        "name": "Leo Martin",
+        "relevant": 8,
+        "sender_match": 8
+      },
+      {
+        "query_id": "query-0119",
+        "name": "Ethan Brown",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0120",
+        "name": "Amina Yusuf",
+        "relevant": 80,
+        "sender_match": 80
+      },
+      {
+        "query_id": "query-0122",
+        "name": "Daniel Kim",
+        "relevant": 11,
+        "sender_match": 11
+      },
+      {
+        "query_id": "query-0127",
+        "name": "Sofia Rossi",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0128",
+        "name": "Ben Clarke",
+        "relevant": 64,
+        "sender_match": 64
+      },
+      {
+        "query_id": "query-0130",
+        "name": "Mateo Silva",
+        "relevant": 7,
+        "sender_match": 7
+      },
+      {
+        "query_id": "query-0135",
+        "name": "Grace Lee",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0136",
+        "name": "Lina Chen",
+        "relevant": 50,
+        "sender_match": 50
+      },
+      {
+        "query_id": "query-0138",
+        "name": "Priya Shah",
+        "relevant": 8,
+        "sender_match": 8
+      },
+      {
+        "query_id": "query-0143",
+        "name": "Chen Wei",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0144",
+        "name": "Omar Hussein",
+        "relevant": 64,
+        "sender_match": 64
+      },
+      {
+        "query_id": "query-0146",
+        "name": "Mariam Musa",
+        "relevant": 11,
+        "sender_match": 11
+      },
+      {
+        "query_id": "query-0151",
+        "name": "Eva Novak",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0159",
+        "name": "Ethan Brown",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0162",
+        "name": "Mariam Musa",
+        "relevant": 11,
+        "sender_match": 11
+      },
+      {
+        "query_id": "query-0167",
+        "name": "Zuri Kamau",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0168",
+        "name": "Alice Morgan",
+        "relevant": 66,
+        "sender_match": 66
+      },
+      {
+        "query_id": "query-0170",
+        "name": "Sam Reed",
+        "relevant": 16,
+        "sender_match": 16
+      },
+      {
+        "query_id": "query-0175",
+        "name": "Ethan Brown",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0176",
+        "name": "Eva Novak",
+        "relevant": 69,
+        "sender_match": 69
+      },
+      {
+        "query_id": "query-0178",
+        "name": "Hana Okafor",
+        "relevant": 7,
+        "sender_match": 7
+      },
+      {
+        "query_id": "query-0184",
+        "name": "Nadia Said",
+        "relevant": 79,
+        "sender_match": 79
+      },
+      {
+        "query_id": "query-0186",
+        "name": "Fatima Ali",
+        "relevant": 8,
+        "sender_match": 8
+      },
+      {
+        "query_id": "query-0191",
+        "name": "Leo Martin",
+        "relevant": 1,
+        "sender_match": 1
+      },
+      {
+        "query_id": "query-0192",
+        "name": "Nadia Said",
+        "relevant": 79,
+        "sender_match": 79
+      },
+      {
+        "query_id": "query-0194",
+        "name": "Eva Novak",
+        "relevant": 7,
+        "sender_match": 7
+      },
+      {
+        "query_id": "query-0199",
+        "name": "Ben Clarke",
+        "relevant": 1,
+        "sender_match": 1
+      }
+    ]
+  },
+  "attachment_qrels": {
+    "relevant_docs_checked": 192,
+    "with_attachment_rate": 1.0,
+    "topic_term_in_name_rate": 0.359375,
+    "per_query": [
+      {
+        "query_id": "query-0004",
+        "relevant": 6,
+        "with_attachment": 6,
+        "topic_term_in_attachment_name": 6
+      },
+      {
+        "query_id": "query-0012",
+        "relevant": 5,
+        "with_attachment": 5,
+        "topic_term_in_attachment_name": 0
+      },
+      {
+        "query_id": "query-0020",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 0
+      },
+      {
+        "query_id": "query-0028",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 8
+      },
+      {
+        "query_id": "query-0036",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 0
+      },
+      {
+        "query_id": "query-0044",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 0
+      },
+      {
+        "query_id": "query-0052",
+        "relevant": 7,
+        "with_attachment": 7,
+        "topic_term_in_attachment_name": 7
+      },
+      {
+        "query_id": "query-0060",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 0
+      },
+      {
+        "query_id": "query-0068",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 0
+      },
+      {
+        "query_id": "query-0076",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 8
+      },
+      {
+        "query_id": "query-0084",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 0
+      },
+      {
+        "query_id": "query-0092",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 0
+      },
+      {
+        "query_id": "query-0100",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 8
+      },
+      {
+        "query_id": "query-0108",
+        "relevant": 6,
+        "with_attachment": 6,
+        "topic_term_in_attachment_name": 0
+      },
+      {
+        "query_id": "query-0116",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 0
+      },
+      {
+        "query_id": "query-0124",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 8
+      },
+      {
+        "query_id": "query-0132",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 0
+      },
+      {
+        "query_id": "query-0140",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 0
+      },
+      {
+        "query_id": "query-0148",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 8
+      },
+      {
+        "query_id": "query-0156",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 0
+      },
+      {
+        "query_id": "query-0164",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 0
+      },
+      {
+        "query_id": "query-0172",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 8
+      },
+      {
+        "query_id": "query-0180",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 0
+      },
+      {
+        "query_id": "query-0188",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 0
+      },
+      {
+        "query_id": "query-0196",
+        "relevant": 8,
+        "with_attachment": 8,
+        "topic_term_in_attachment_name": 8
+      }
+    ]
+  },
+  "gate0": {
+    "G0-1_timestamps_parse": true,
+    "G0-2_sender_populated": true,
+    "G0-3_attachment_names_cover_relevant": true,
+    "G0-4_temporal_qrels_recency_consistent": true,
+    "G0-5_sender_qrels_consistent": true,
+    "G0-6_all_annotated_queries_have_qrels": true
+  },
+  "gate0_scope": {
+    "E003-F_runnable": true,
+    "E003-T_runnable": true,
+    "E003-FT_runnable": true
+  },
+  "gate0_pass": true
+}

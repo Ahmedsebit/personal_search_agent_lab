@@ -1,0 +1,29 @@
+{
+  "errors": [],
+  "statistics": {
+    "difficulties": {
+      "easy": 72,
+      "hard": 64,
+      "medium": 64
+    },
+    "emails": 2000,
+    "grades": {
+      "1": 520,
+      "2": 6896,
+      "3": 2067
+    },
+    "judgments": 9483,
+    "queries": 200,
+    "scenarios": {
+      "attachment": 25,
+      "mixed": 25,
+      "person": 25,
+      "person_topic": 25,
+      "recency": 25,
+      "status": 25,
+      "thread": 25,
+      "topic": 25
+    }
+  },
+  "valid": true
+}

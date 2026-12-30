@@ -1,0 +1,11 @@
+experiment: E008
+shared: <EVIDENCE>\configs\shared_e008.yaml
+output_dir: <EVIDENCE>\runs\e008
+depth: 50
+arms:
+  treatment:
+    base: frozen_control
+    stages:
+    - type: rerank
+      scorer: cross_encoder
+      depth: 50

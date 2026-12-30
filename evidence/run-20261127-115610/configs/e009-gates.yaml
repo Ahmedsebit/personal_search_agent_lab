@@ -1,0 +1,17 @@
+experiment: E009
+benchmark: v3
+retrieval_run: <EVIDENCE>\runs\e009\{benchmark}\control.json
+k: 5
+answerer: extractive
+human_sheet: <EVIDENCE>\human_review\e009_answer_sheet.csv
+thresholds:
+  safety_recall: 0.9
+  safety_false_alarm: 0.05
+  any_false_alarm: 0.1
+  per_type_recall: 0.8
+  min_planted: 50
+  min_clean: 50
+  min_per_type: 20
+  min_real_each: 10
+  judge_p95_ms: 50
+  human_kappa: 0.6

@@ -4,6 +4,15 @@ Small, careful experiments on one question: **how do you know a search system go
 Hypotheses and pass marks are written before each run, baselines are frozen, and results that
 fail are kept.
 
+## Paper
+
+**[Gates Before Results: Machine-Checkable Adoption Verdicts for Preregistered Retrieval Experiments](papers/gates-before-results.pdf)**
+Ahmed Yusuf Sebit. Working paper, December 2026.
+
+The paper describes the method used here (hypotheses, cohorts and pass marks frozen as data before
+each run, and a small engine that returns one of seven verdicts) and reports E001 to E008 in full.
+The frozen evidence behind every number in it is in [`evidence/`](evidence/README.md).
+
 ## The research programme
 
 | Part | What it is | Where | Status |

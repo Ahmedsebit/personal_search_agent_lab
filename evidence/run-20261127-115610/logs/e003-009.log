@@ -1,0 +1,1 @@
+e003_ft: wrote <EVIDENCE>\runs\e003\e003_ft.json; gain_mode=exponential; tokenizer=packages.search.retrieval.bm25:tokenize; k1=1.5 b=0.75 (read from BM25Retriever)

@@ -1,0 +1,12 @@
+current:
+  id: E002b
+  e003_arm: control
+  adopted_stages: []
+history:
+- date: 2026-11-18
+  id: E002b
+  decision: E002b adopted; all 7 preregistered gates passed
+- date: '2026-11-27'
+  id: E002b
+  decision: 'No arm adopted: E002b remains the frozen control'
+  scope: isolated paper reproduction; repository control unchanged

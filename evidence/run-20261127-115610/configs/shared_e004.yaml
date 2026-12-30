@@ -1,0 +1,28 @@
+data:
+  emails: <LAB>\datasets\synthetic\emails.jsonl
+  field_map: {}
+control:
+  factory: packages.search.retrieval.e003_repository:build_control
+  normalizer: control
+  tokenizer: packages.search.retrieval.bm25:tokenize
+  k1: 1.5
+  b: 0.75
+gain_mode: exponential
+frozen_control: <EVIDENCE>\configs\frozen_before_e004.yaml
+cache_dir: <EVIDENCE>\model_cache
+benchmarks:
+  v1:
+    annotations: <LAB>\docs\experiments\e003\e003-query-annotations.csv
+    qrels: <LAB>\datasets\benchmarks\judgments.jsonl
+  v2:
+    annotations: <EVIDENCE>\benchmarks\v2\queries_v2.csv
+    qrels: <EVIDENCE>\benchmarks\v2\qrels_v2.jsonl
+    annotations_sha256: ee390b5e7cc6ecc1d95eff4d4279a10d51b2f6f9edf5058add0e1d9a834780f8
+  pt:
+    annotations: <EVIDENCE>\benchmarks\pt\queries_pt.csv
+    qrels: <EVIDENCE>\benchmarks\pt\qrels_pt.jsonl
+    annotations_sha256: b1b251bf04fb92c444e708d097aa4eca6cfa8484ac2db4d8ccfed2ed46dd9a5f
+  v3:
+    annotations: <EVIDENCE>\benchmarks\v3\queries_v3.csv
+    qrels: <EVIDENCE>\benchmarks\v3\qrels_v3.jsonl
+    annotations_sha256: null

@@ -1,0 +1,10 @@
+experiment: E006
+shared: <EVIDENCE>\configs\shared_e006.yaml
+output_dir: <EVIDENCE>\runs\e006
+depth: 50
+arms:
+  treatment:
+    base: frozen_control
+    stages:
+    - type: dense
+      encoder: sentence_transformer

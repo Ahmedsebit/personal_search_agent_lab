@@ -1,0 +1,2 @@
+190 pairs → <EVIDENCE>\benchmarks\v2\label_audit/label_sheet.csv  per scenario: {'date_range': 112, 'subject': 78}
+Fill human_grade with 0 (not relevant), 1 (partly) or 2 (clearly relevant). Do not open label_key.jsonl while labelling.

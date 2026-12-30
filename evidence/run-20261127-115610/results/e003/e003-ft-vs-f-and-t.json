@@ -1,0 +1,73 @@
+{
+ "interaction": {
+  "all": {
+   "I": -0.0014996905303147415,
+   "label": "additive"
+  },
+  "field_only": {
+   "I": 0.0,
+   "label": "additive"
+  },
+  "temporal_only": {
+   "I": 0.025229538080417807,
+   "label": "synergy"
+  },
+  "field_and_temporal": {
+   "I": -0.037227062322935725,
+   "label": "interference"
+  },
+  "neither": {
+   "I": 0.0,
+   "label": "additive"
+  },
+  "attachment": {
+   "I": 0.0,
+   "label": "additive"
+  },
+  "person_all": {
+   "I": 0.0,
+   "label": "additive"
+  },
+  "person": {
+   "I": 0.0,
+   "label": "additive"
+  },
+  "temporal_all": {
+   "I": -0.005998762121258966,
+   "label": "additive"
+  },
+  "non_temporal": {
+   "I": 0.0,
+   "label": "additive"
+  },
+  "sub_f_ordering": {
+   "I": 0.0,
+   "label": "additive"
+  },
+  "sub_t_ordering": {
+   "I": -0.059611903085200646,
+   "label": "interference"
+  },
+  "sub_paraphrase_recall_limited": {
+   "I": 0.006761553201967557,
+   "label": "additive"
+  },
+  "e002b_diagnostic": {
+   "I": 0.0,
+   "label": "additive"
+  }
+ },
+ "FT-B": {
+  "field_only_FT_vs_F": [
+   0.6989321056228764,
+   0.6989321056228764
+  ],
+  "temporal_only_FT_vs_T": [
+   0.38256479609446775,
+   0.3805099691544092
+  ],
+  "pass": true,
+  "improvement_gate": false,
+  "status": "PASS"
+ }
+}

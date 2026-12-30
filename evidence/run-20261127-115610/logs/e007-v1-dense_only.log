@@ -1,0 +1,2 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+E007 dense_only [v1] -> <EVIDENCE>\runs\e007\v1\dense_only.json (control = E002b)

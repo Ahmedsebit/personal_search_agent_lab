@@ -1,0 +1,6815 @@
+{
+  "acceptance_gates": {
+    "none_ndcg10_within_0.01": true,
+    "none_recall50_within_0.01": true,
+    "quality_acceptance_pass": true,
+    "targeted_ndcg10_non_regression": true,
+    "targeted_recall50_strictly_improves": true
+  },
+  "aggregate_deltas": {
+    "dcg@10": 0.12840728159860149,
+    "mrr": 0.02357449494949493,
+    "ndcg@10": 0.01097443202402082,
+    "precision@10": 0.004500000000000004,
+    "recall@10": 0.00560227272727265,
+    "recall@50": 0.012716540404040244
+  },
+  "cohort_summary": {
+    "alias": {
+      "mean_deltas": {
+        "dcg@10": 2.568145631972032,
+        "mrr": 0.471489898989899,
+        "ndcg@10": 0.21948864048041525,
+        "precision@10": 0.09,
+        "recall@10": 0.11204545454545455,
+        "recall@50": 0.2543308080808081
+      },
+      "outcomes": {
+        "improved": 7,
+        "regressed": 2,
+        "unchanged": 1
+      },
+      "query_count": 10
+    },
+    "hyphenation": {
+      "mean_deltas": {
+        "dcg@10": 0.10536049848239341,
+        "mrr": 0.005555555555555555,
+        "ndcg@10": 0.003312711172719452,
+        "precision@10": 0.005,
+        "recall@10": 0.004166666666666667,
+        "recall@50": 0.025
+      },
+      "outcomes": {
+        "improved": 1,
+        "unchanged": 19
+      },
+      "query_count": 20
+    },
+    "initials": {
+      "mean_deltas": {
+        "dcg@10": 2.2082541375001012,
+        "mrr": 0.125,
+        "ndcg@10": 0.07979453856244817,
+        "precision@10": 0.1,
+        "recall@10": 0.125,
+        "recall@50": 0.125
+      },
+      "outcomes": {
+        "improved": 1
+      },
+      "query_count": 1
+    },
+    "multiple": {
+      "mean_deltas": {
+        "dcg@10": 2.1577320535739846,
+        "mrr": 0.11805555555555555,
+        "ndcg@10": 0.0730243810084186,
+        "precision@10": 0.1,
+        "recall@10": 0.10416666666666666,
+        "recall@50": 0.3125
+      },
+      "outcomes": {
+        "improved": 2
+      },
+      "query_count": 2
+    },
+    "none": {
+      "mean_deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcomes": {
+        "unchanged": 171
+      },
+      "query_count": 171
+    },
+    "targeted": {
+      "mean_deltas": {
+        "dcg@10": 0.8855674593007006,
+        "mrr": 0.16258272378962035,
+        "ndcg@10": 0.07568573809669492,
+        "precision@10": 0.03103448275862069,
+        "recall@10": 0.038636363636363635,
+        "recall@50": 0.08770027864855451
+      },
+      "outcomes": {
+        "improved": 7,
+        "regressed": 2,
+        "unchanged": 20
+      },
+      "query_count": 29
+    }
+  },
+  "control": "e001-bm25-baseline",
+  "latency_deltas_ms": {
+    "p50_ms": 0.02210005186498165,
+    "p95_ms": -0.23055513156578655
+  },
+  "per_query": [
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.14285714285714285,
+        "recall@50": 0.7142857142857143
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Hana Okafor",
+      "query_id": "query-0000",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.14285714285714285,
+        "recall@50": 0.7142857142857143
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.049019607843137254,
+        "recall@50": 0.24509803921568626
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about incident",
+      "query_id": "query-0001",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.049019607843137254,
+        "recall@50": 0.24509803921568626
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 29.781461582393202,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.9,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "budget from Lina Chen",
+      "query_id": "query-0002",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 29.781461582393202,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.9,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.680802460736478,
+        "mrr": 1.0,
+        "ndcg@10": 0.6336382474372052,
+        "precision@10": 1.0,
+        "recall@10": 0.4,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Atlas ranking",
+      "query_id": "query-0003",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 6.680802460736478,
+        "mrr": 1.0,
+        "ndcg@10": 0.6336382474372052,
+        "precision@10": 1.0,
+        "recall@10": 0.4,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 23.1326641419119,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.6,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about OrionX ranking",
+      "query_id": "query-0004",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 23.1326641419119,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.6,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.43478260869565216,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Cedar migration",
+      "query_id": "query-0005",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.43478260869565216,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.2702702702702703,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "decision on OrionX",
+      "query_id": "query-0006",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.2702702702702703,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest proposal about Quartz authentication from Leo Martin",
+      "query_id": "query-0007",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.16393442622950818,
+        "recall@50": 0.819672131147541
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Maya Patel",
+      "query_id": "query-0008",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.16393442622950818,
+        "recall@50": 0.819672131147541
+      }
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about move-over",
+      "query_id": "query-0009",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      }
+    },
+    {
+      "cohorts": [
+        "alias",
+        "initials",
+        "targeted",
+        "multiple"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 2.2082541375001012,
+        "mrr": 0.125,
+        "ndcg@10": 0.07979453856244817,
+        "precision@10": 0.1,
+        "recall@10": 0.125,
+        "recall@50": 0.125
+      },
+      "outcome": "improved",
+      "query": "architecture from O.H.",
+      "query_id": "query-0010",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 2.2082541375001012,
+        "mrr": 0.125,
+        "ndcg@10": 0.07979453856244817,
+        "precision@10": 0.1,
+        "recall@10": 0.125,
+        "recall@50": 0.125
+      }
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.05263157894736842,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.3125
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Atlas move-over",
+      "query_id": "query-0011",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.05263157894736842,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.3125
+      }
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 4.4165082750002025,
+        "mrr": 0.5,
+        "ndcg@10": 0.21398626473452756,
+        "precision@10": 0.1,
+        "recall@10": 0.2,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Orion move-over",
+      "query_id": "query-0012",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 4.4165082750002025,
+        "mrr": 0.5,
+        "ndcg@10": 0.21398626473452756,
+        "precision@10": 0.1,
+        "recall@10": 0.2,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 3.5,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.1100458831490401,
+        "precision@10": 0.1,
+        "recall@10": 0.03333333333333333,
+        "recall@50": 0.2
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Cedar service disruption",
+      "query_id": "query-0013",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 3.5,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.1100458831490401,
+        "precision@10": 0.1,
+        "recall@10": 0.03333333333333333,
+        "recall@50": 0.2
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.23809523809523808,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "review on OrionX",
+      "query_id": "query-0014",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.23809523809523808,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest review about Cedar rollout from Maya Patel",
+      "query_id": "query-0015",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.14285714285714285,
+        "recall@50": 0.7142857142857143
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Hana Okafor",
+      "query_id": "query-0016",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.14285714285714285,
+        "recall@50": 0.7142857142857143
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about quality measurement",
+      "query_id": "query-0017",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 0.2529427027676571,
+        "precision@10": 0.1,
+        "recall@10": 0.125,
+        "recall@50": 0.625
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "response time from Grace Lee",
+      "query_id": "query-0018",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 0.2529427027676571,
+        "precision@10": 0.1,
+        "recall@10": 0.125,
+        "recall@50": 0.625
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.3562071871080222,
+        "mrr": 0.16666666666666666,
+        "ndcg@10": 0.03378433939487898,
+        "precision@10": 0.1,
+        "recall@10": 0.045454545454545456,
+        "recall@50": 0.2727272727272727
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Falcone service disruption",
+      "query_id": "query-0019",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 0.3562071871080222,
+        "mrr": 0.16666666666666666,
+        "ndcg@10": 0.03378433939487898,
+        "precision@10": 0.1,
+        "recall@10": 0.045454545454545456,
+        "recall@50": 0.2727272727272727
+      }
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0020",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 3.5,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.1100458831490401,
+        "precision@10": 0.1,
+        "recall@10": 0.058823529411764705,
+        "recall@50": 0.23529411764705882
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Falcon service disruption",
+      "query_id": "query-0021",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 3.5,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.1100458831490401,
+        "precision@10": 0.1,
+        "recall@10": 0.058823529411764705,
+        "recall@50": 0.23529411764705882
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.2777777777777778,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "postmortem on OrionX",
+      "query_id": "query-0022",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.2777777777777778,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest review about Atlas spend plan from Lina Chen",
+      "query_id": "query-0023",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.13157894736842105,
+        "recall@50": 0.6578947368421053
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Aya Nasser",
+      "query_id": "query-0024",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.13157894736842105,
+        "recall@50": 0.6578947368421053
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.046948356807511735,
+        "recall@50": 0.2347417840375587
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about latency",
+      "query_id": "query-0025",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.046948356807511735,
+        "recall@50": 0.2347417840375587
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 20.639213832155747,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.5,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "design from Sam Reed",
+      "query_id": "query-0026",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 20.639213832155747,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.5,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.3497393120722325,
+        "mrr": 1.0,
+        "ndcg@10": 0.6022386851026633,
+        "precision@10": 1.0,
+        "recall@10": 0.5,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Nimbus authentication",
+      "query_id": "query-0027",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 6.3497393120722325,
+        "mrr": 1.0,
+        "ndcg@10": 0.6022386851026633,
+        "precision@10": 1.0,
+        "recall@10": 0.5,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 27.674251612745337,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.8,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar migration",
+      "query_id": "query-0028",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 27.674251612745337,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.8,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.43478260869565216,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Atlas budget",
+      "query_id": "query-0029",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.43478260869565216,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.2,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "proposal on Atlassian",
+      "query_id": "query-0030",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.2,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest review about Quartz incident from Mateo Silva",
+      "query_id": "query-0031",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.13157894736842105,
+        "recall@50": 0.6578947368421053
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Aya Nasser",
+      "query_id": "query-0032",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.13157894736842105,
+        "recall@50": 0.6578947368421053
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about architecture",
+      "query_id": "query-0033",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.9165082750002025,
+        "mrr": 0.5,
+        "ndcg@10": 0.24890832702259463,
+        "precision@10": 0.2,
+        "recall@10": 0.2,
+        "recall@50": 0.6
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "rollout from Sam Reed",
+      "query_id": "query-0034",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 7.9165082750002025,
+        "mrr": 0.5,
+        "ndcg@10": 0.24890832702259463,
+        "precision@10": 0.2,
+        "recall@10": 0.2,
+        "recall@50": 0.6
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.037037037037037035,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.2
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Quartz service disruption",
+      "query_id": "query-0035",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.037037037037037035,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.2
+      }
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0036",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 9.118212722256459,
+        "mrr": 0.5,
+        "ndcg@10": 0.2866919347890072,
+        "precision@10": 0.3,
+        "recall@10": 0.17647058823529413,
+        "recall@50": 0.35294117647058826
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Nimbus architecture",
+      "query_id": "query-0037",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 9.118212722256459,
+        "mrr": 0.5,
+        "ndcg@10": 0.2866919347890072,
+        "precision@10": 0.3,
+        "recall@10": 0.17647058823529413,
+        "recall@50": 0.35294117647058826
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.3125,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "decision on Cedar",
+      "query_id": "query-0038",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.3125,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest proposal about Atlas response time from Lina Chen",
+      "query_id": "query-0039",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.1388888888888889,
+        "recall@50": 0.6944444444444444
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Grace Lee",
+      "query_id": "query-0040",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.1388888888888889,
+        "recall@50": 0.6944444444444444
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about rollout",
+      "query_id": "query-0041",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 2.493450309756155,
+        "mrr": 0.16666666666666666,
+        "ndcg@10": 0.09010000865236768,
+        "precision@10": 0.1,
+        "recall@10": 0.125,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "data protection from Lina Chen",
+      "query_id": "query-0042",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 2.493450309756155,
+        "mrr": 0.16666666666666666,
+        "ndcg@10": 0.09010000865236768,
+        "precision@10": 0.1,
+        "recall@10": 0.125,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.5,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.047422315744339055,
+        "precision@10": 0.1,
+        "recall@10": 0.058823529411764705,
+        "recall@50": 0.23529411764705882
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Falcon service disruption",
+      "query_id": "query-0043",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 0.5,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.047422315744339055,
+        "precision@10": 0.1,
+        "recall@10": 0.058823529411764705,
+        "recall@50": 0.23529411764705882
+      }
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0044",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.09090909090909091,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.32
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Quartz data protection",
+      "query_id": "query-0045",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.09090909090909091,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.32
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.2777777777777778,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "postmortem on Harbor",
+      "query_id": "query-0046",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.2777777777777778,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 4.4165082750002025,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest update about Harbor service disruption from Grace Lee",
+      "query_id": "query-0047",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 4.4165082750002025,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.19230769230769232,
+        "recall@50": 0.9615384615384616
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Jon Bell",
+      "query_id": "query-0048",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.19230769230769232,
+        "recall@50": 0.9615384615384616
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.046948356807511735,
+        "recall@50": 0.2347417840375587
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about latency",
+      "query_id": "query-0049",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.046948356807511735,
+        "recall@50": 0.2347417840375587
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 27.674251612745337,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.8,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latency from Grace Lee",
+      "query_id": "query-0050",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 27.674251612745337,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.8,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 4.543559338088346,
+        "mrr": 1.0,
+        "ndcg@10": 0.4309322110679314,
+        "precision@10": 1.0,
+        "recall@10": 0.625,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Falcone privacy",
+      "query_id": "query-0051",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 4.543559338088346,
+        "mrr": 1.0,
+        "ndcg@10": 0.4309322110679314,
+        "precision@10": 1.0,
+        "recall@10": 0.625,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 25.465997475245235,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.7,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar authentication",
+      "query_id": "query-0052",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 25.465997475245235,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.7,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.4166666666666667,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Falcon latency",
+      "query_id": "query-0053",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.4166666666666667,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.20833333333333334,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "review on Quartz",
+      "query_id": "query-0054",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.20833333333333334,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest proposal about Atlassian deployment from Aya Nasser",
+      "query_id": "query-0055",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "alias",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.15625,
+        "recall@50": 0.78125
+      },
+      "deltas": {
+        "dcg@10": -8.737888753550664,
+        "mrr": 0.0,
+        "ndcg@10": -0.6410457898283652,
+        "precision@10": -0.8,
+        "recall@10": -0.125,
+        "recall@50": -0.1875
+      },
+      "outcome": "regressed",
+      "query": "emails from Fatima Ali",
+      "query_id": "query-0056",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 4.892789260714372,
+        "mrr": 1.0,
+        "ndcg@10": 0.3589542101716347,
+        "precision@10": 0.2,
+        "recall@10": 0.03125,
+        "recall@50": 0.59375
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about result ordering",
+      "query_id": "query-0057",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      }
+    },
+    {
+      "cohorts": [
+        "alias",
+        "hyphenation",
+        "targeted",
+        "multiple"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 2.1072099696478683,
+        "mrr": 0.1111111111111111,
+        "ndcg@10": 0.06625422345438904,
+        "precision@10": 0.1,
+        "recall@10": 0.08333333333333333,
+        "recall@50": 0.5
+      },
+      "outcome": "improved",
+      "query": "move-over from OH",
+      "query_id": "query-0058",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 2.1072099696478683,
+        "mrr": 0.1111111111111111,
+        "ndcg@10": 0.06625422345438904,
+        "precision@10": 0.1,
+        "recall@10": 0.08333333333333333,
+        "recall@50": 0.5
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.43067655807339306,
+        "mrr": 0.25,
+        "ndcg@10": 0.040847359441283246,
+        "precision@10": 0.1,
+        "recall@10": 0.047619047619047616,
+        "recall@50": 0.09523809523809523
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Falcone architecture",
+      "query_id": "query-0059",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 0.43067655807339306,
+        "mrr": 0.25,
+        "ndcg@10": 0.040847359441283246,
+        "precision@10": 0.1,
+        "recall@10": 0.047619047619047616,
+        "recall@50": 0.09523809523809523
+      }
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0060",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 0.2200917662980802,
+        "precision@10": 0.1,
+        "recall@10": 0.05263157894736842,
+        "recall@50": 0.15789473684210525
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Orion spend plan",
+      "query_id": "query-0061",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 0.2200917662980802,
+        "precision@10": 0.1,
+        "recall@10": 0.05263157894736842,
+        "recall@50": 0.15789473684210525
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.21739130434782608,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "postmortem on Falcon",
+      "query_id": "query-0062",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.21739130434782608,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 3.5,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.5,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest update about OrionX response time from Amina Yusuf",
+      "query_id": "query-0063",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 3.5,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.5,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.12048192771084337,
+        "recall@50": 0.6024096385542169
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Noah Williams",
+      "query_id": "query-0064",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.12048192771084337,
+        "recall@50": 0.6024096385542169
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about quality measurement",
+      "query_id": "query-0065",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 3.5,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.13743816645714543,
+        "precision@10": 0.1,
+        "recall@10": 0.14285714285714285,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "rollout from Zuri Kamau",
+      "query_id": "query-0066",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 3.5,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.13743816645714543,
+        "precision@10": 0.1,
+        "recall@10": 0.14285714285714285,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.5,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.047422315744339055,
+        "precision@10": 0.1,
+        "recall@10": 0.058823529411764705,
+        "recall@50": 0.23529411764705882
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Falcon service disruption",
+      "query_id": "query-0067",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 0.5,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.047422315744339055,
+        "precision@10": 0.1,
+        "recall@10": 0.058823529411764705,
+        "recall@50": 0.23529411764705882
+      }
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0068",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 4.4165082750002025,
+        "mrr": 0.5,
+        "ndcg@10": 0.13886244387355454,
+        "precision@10": 0.1,
+        "recall@10": 0.037037037037037035,
+        "recall@50": 0.18518518518518517
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Harbor spend plan",
+      "query_id": "query-0069",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 4.4165082750002025,
+        "mrr": 0.5,
+        "ndcg@10": 0.13886244387355454,
+        "precision@10": 0.1,
+        "recall@10": 0.037037037037037035,
+        "recall@50": 0.18518518518518517
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.23255813953488372,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "postmortem on Quartz",
+      "query_id": "query-0070",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.23255813953488372,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 4.4165082750002025,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest decision about Nimbus service disruption from Ibrahim Noor",
+      "query_id": "query-0071",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 4.4165082750002025,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.1388888888888889,
+        "recall@50": 0.6944444444444444
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Priya Shah",
+      "query_id": "query-0072",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.1388888888888889,
+        "recall@50": 0.6944444444444444
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.05128205128205128,
+        "recall@50": 0.2564102564102564
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about deployment",
+      "query_id": "query-0073",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.05128205128205128,
+        "recall@50": 0.2564102564102564
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 23.1326641419119,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.6,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "deployment from Maya Patel",
+      "query_id": "query-0074",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 23.1326641419119,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.6,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.680802460736478,
+        "mrr": 1.0,
+        "ndcg@10": 0.6336382474372052,
+        "precision@10": 1.0,
+        "recall@10": 0.4,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Atlas ranking",
+      "query_id": "query-0075",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 6.680802460736478,
+        "mrr": 1.0,
+        "ndcg@10": 0.6336382474372052,
+        "precision@10": 1.0,
+        "recall@10": 0.4,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 27.674251612745337,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.8,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar migration",
+      "query_id": "query-0076",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 27.674251612745337,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.8,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.5,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Harbor ranking",
+      "query_id": "query-0077",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.5,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.2702702702702703,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "update on Cedar",
+      "query_id": "query-0078",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.2702702702702703,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "alias",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest update about Falcone deployment from Fatima Ali",
+      "query_id": "query-0079",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "alias",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 8.855678082915748,
+        "mrr": 1.0,
+        "ndcg@10": 0.6496872770120412,
+        "precision@10": 0.6,
+        "recall@10": 0.08333333333333333,
+        "recall@50": 0.4722222222222222
+      },
+      "outcome": "improved",
+      "query": "emails from OH",
+      "query_id": "query-0080",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 8.855678082915748,
+        "mrr": 1.0,
+        "ndcg@10": 0.6496872770120412,
+        "precision@10": 0.6,
+        "recall@10": 0.08333333333333333,
+        "recall@50": 0.4722222222222222
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about spend plan",
+      "query_id": "query-0081",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.09090909090909091,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.6666666666666666
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "response time from Amina Yusuf",
+      "query_id": "query-0082",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.09090909090909091,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.6666666666666666
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.3333333333333333,
+        "mrr": 0.14285714285714285,
+        "ndcg@10": 0.0316148771628927,
+        "precision@10": 0.1,
+        "recall@10": 0.038461538461538464,
+        "recall@50": 0.19230769230769232
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Nimbus quality measurement",
+      "query_id": "query-0083",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 0.3333333333333333,
+        "mrr": 0.14285714285714285,
+        "ndcg@10": 0.0316148771628927,
+        "precision@10": 0.1,
+        "recall@10": 0.038461538461538464,
+        "recall@50": 0.19230769230769232
+      }
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0084",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 2.493450309756155,
+        "mrr": 0.16666666666666666,
+        "ndcg@10": 0.07839826897867534,
+        "precision@10": 0.1,
+        "recall@10": 0.041666666666666664,
+        "recall@50": 0.2916666666666667
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Falcon response time",
+      "query_id": "query-0085",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 2.493450309756155,
+        "mrr": 0.16666666666666666,
+        "ndcg@10": 0.07839826897867534,
+        "precision@10": 0.1,
+        "recall@10": 0.041666666666666664,
+        "recall@50": 0.2916666666666667
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.3125,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "decision on Cedar",
+      "query_id": "query-0086",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.3125,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 3.5,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.5,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest update about OrionX rollout from Chen Wei",
+      "query_id": "query-0087",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 3.5,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.5,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.1388888888888889,
+        "recall@50": 0.6944444444444444
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Priya Shah",
+      "query_id": "query-0088",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.1388888888888889,
+        "recall@50": 0.6944444444444444
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about result ordering",
+      "query_id": "query-0089",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.09090909090909091,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "sign-in security from Chen Wei",
+      "query_id": "query-0090",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.09090909090909091,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.3333333333333333,
+        "mrr": 0.14285714285714285,
+        "ndcg@10": 0.0316148771628927,
+        "precision@10": 0.1,
+        "recall@10": 0.03333333333333333,
+        "recall@50": 0.2
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Falcon result ordering",
+      "query_id": "query-0091",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 0.3333333333333333,
+        "mrr": 0.14285714285714285,
+        "ndcg@10": 0.0316148771628927,
+        "precision@10": 0.1,
+        "recall@10": 0.03333333333333333,
+        "recall@50": 0.2
+      }
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0092",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.07142857142857142,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.2
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Nimbus sign-in security",
+      "query_id": "query-0093",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.07142857142857142,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.2
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.19230769230769232,
+        "recall@50": 0.9615384615384616
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "update on Atlas",
+      "query_id": "query-0094",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.19230769230769232,
+        "recall@50": 0.9615384615384616
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest decision about Quartz spend plan from Ben Clarke",
+      "query_id": "query-0095",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.18867924528301888,
+        "recall@50": 0.9433962264150944
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Alice Moreno",
+      "query_id": "query-0096",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.18867924528301888,
+        "recall@50": 0.9433962264150944
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.046948356807511735,
+        "recall@50": 0.2347417840375587
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about latency",
+      "query_id": "query-0097",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.046948356807511735,
+        "recall@50": 0.2347417840375587
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.9090909090909091,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "budget from Daniel Kim",
+      "query_id": "query-0098",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.9090909090909091,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.277948295995673,
+        "mrr": 1.0,
+        "ndcg@10": 0.5954296926386843,
+        "precision@10": 1.0,
+        "recall@10": 0.43478260869565216,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Atlassian evaluation",
+      "query_id": "query-0099",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 6.277948295995673,
+        "mrr": 1.0,
+        "ndcg@10": 0.5954296926386843,
+        "precision@10": 1.0,
+        "recall@10": 0.43478260869565216,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 27.674251612745337,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.8,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar migration",
+      "query_id": "query-0100",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 27.674251612745337,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.8,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.5263157894736842,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Orion latency",
+      "query_id": "query-0101",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.5263157894736842,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.20833333333333334,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "review on Quartz",
+      "query_id": "query-0102",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.20833333333333334,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest proposal about Atlassian incident from Hana Okafor",
+      "query_id": "query-0103",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.13157894736842105,
+        "recall@50": 0.6578947368421053
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Sam Reed",
+      "query_id": "query-0104",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.13157894736842105,
+        "recall@50": 0.6578947368421053
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about service disruption",
+      "query_id": "query-0105",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 2.2082541375001012,
+        "mrr": 0.125,
+        "ndcg@10": 0.19342640361727081,
+        "precision@10": 0.1,
+        "recall@10": 0.5,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "architecture from Tariq Aziz",
+      "query_id": "query-0106",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 2.2082541375001012,
+        "mrr": 0.125,
+        "ndcg@10": 0.19342640361727081,
+        "precision@10": 0.1,
+        "recall@10": 0.5,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 1.6045297031036165,
+        "mrr": 1.0,
+        "ndcg@10": 0.15218102840350062,
+        "precision@10": 0.3,
+        "recall@10": 0.13043478260869565,
+        "recall@50": 0.17391304347826086
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Atlassian quality measurement",
+      "query_id": "query-0107",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 1.6045297031036165,
+        "mrr": 1.0,
+        "ndcg@10": 0.15218102840350062,
+        "precision@10": 0.3,
+        "recall@10": 0.13043478260869565,
+        "recall@50": 0.17391304347826086
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.523718244648071,
+        "mrr": 0.5,
+        "ndcg@10": 0.28201326940239274,
+        "precision@10": 0.2,
+        "recall@10": 0.3333333333333333,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Falcon rollout",
+      "query_id": "query-0108",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 6.523718244648071,
+        "mrr": 0.5,
+        "ndcg@10": 0.28201326940239274,
+        "precision@10": 0.2,
+        "recall@10": 0.3333333333333333,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.0625,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.1875
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Quartz spend plan",
+      "query_id": "query-0109",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.0625,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.1875
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.20833333333333334,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "review on Quartz",
+      "query_id": "query-0110",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.20833333333333334,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest update about Cedar data protection from Aya Nasser",
+      "query_id": "query-0111",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.125,
+        "recall@50": 0.625
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Amina Yusuf",
+      "query_id": "query-0112",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.125,
+        "recall@50": 0.625
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about data protection",
+      "query_id": "query-0113",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 9.107209969647869,
+        "mrr": 1.0,
+        "ndcg@10": 0.32908604348504067,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 0.75
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "service disruption from Leo Martin",
+      "query_id": "query-0114",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 9.107209969647869,
+        "mrr": 1.0,
+        "ndcg@10": 0.32908604348504067,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 0.75
+      }
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.6309297535714575,
+        "mrr": 0.5,
+        "ndcg@10": 0.059840299972727384,
+        "precision@10": 0.1,
+        "recall@10": 0.043478260869565216,
+        "recall@50": 0.21739130434782608
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Orion move-over",
+      "query_id": "query-0115",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 0.6309297535714575,
+        "mrr": 0.5,
+        "ndcg@10": 0.059840299972727384,
+        "precision@10": 0.1,
+        "recall@10": 0.043478260869565216,
+        "recall@50": 0.21739130434782608
+      }
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0116",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 9.017168554404225,
+        "mrr": 0.5,
+        "ndcg@10": 0.2835149363066189,
+        "precision@10": 0.3,
+        "recall@10": 0.10344827586206896,
+        "recall@50": 0.20689655172413793
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Quartz response time",
+      "query_id": "query-0117",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 9.017168554404225,
+        "mrr": 0.5,
+        "ndcg@10": 0.2835149363066189,
+        "precision@10": 0.3,
+        "recall@10": 0.10344827586206896,
+        "recall@50": 0.20689655172413793
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.2857142857142857,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "review on Nimbus",
+      "query_id": "query-0118",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.2857142857142857,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest review about Atlas response time from Ethan Brown",
+      "query_id": "query-0119",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.125,
+        "recall@50": 0.625
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Amina Yusuf",
+      "query_id": "query-0120",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.125,
+        "recall@50": 0.625
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.049019607843137254,
+        "recall@50": 0.24509803921568626
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about incident",
+      "query_id": "query-0121",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.049019607843137254,
+        "recall@50": 0.24509803921568626
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.9090909090909091,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "budget from Daniel Kim",
+      "query_id": "query-0122",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.9090909090909091,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.680802460736478,
+        "mrr": 1.0,
+        "ndcg@10": 0.6336382474372052,
+        "precision@10": 1.0,
+        "recall@10": 0.4,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Orion incident",
+      "query_id": "query-0123",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 6.680802460736478,
+        "mrr": 1.0,
+        "ndcg@10": 0.6336382474372052,
+        "precision@10": 1.0,
+        "recall@10": 0.4,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 27.674251612745337,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.8,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar migration",
+      "query_id": "query-0124",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 27.674251612745337,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.8,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.5555555555555556,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Quartz ranking",
+      "query_id": "query-0125",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.5555555555555556,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.2857142857142857,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "decision on Falcon",
+      "query_id": "query-0126",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.2857142857142857,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest update about Atlassian design from Sofia Rossi",
+      "query_id": "query-0127",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.15625,
+        "recall@50": 0.78125
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Ben Clarke",
+      "query_id": "query-0128",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.15625,
+        "recall@50": 0.78125
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about result ordering",
+      "query_id": "query-0129",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 2.023453784225215,
+        "mrr": 0.1,
+        "ndcg@10": 0.0794570794327674,
+        "precision@10": 0.1,
+        "recall@10": 0.14285714285714285,
+        "recall@50": 0.5714285714285714
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "response time from Mateo Silva",
+      "query_id": "query-0130",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 2.023453784225215,
+        "mrr": 0.1,
+        "ndcg@10": 0.0794570794327674,
+        "precision@10": 0.1,
+        "recall@10": 0.14285714285714285,
+        "recall@50": 0.5714285714285714
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.5,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.047422315744339055,
+        "precision@10": 0.1,
+        "recall@10": 0.041666666666666664,
+        "recall@50": 0.125
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Atlassian response time",
+      "query_id": "query-0131",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 0.5,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.047422315744339055,
+        "precision@10": 0.1,
+        "recall@10": 0.041666666666666664,
+        "recall@50": 0.125
+      }
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0132",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.058823529411764705,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.13636363636363635
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Falcone response time",
+      "query_id": "query-0133",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.058823529411764705,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.13636363636363635
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.18867924528301888,
+        "recall@50": 0.9433962264150944
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "proposal on Falcon",
+      "query_id": "query-0134",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.18867924528301888,
+        "recall@50": 0.9433962264150944
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest proposal about Cedar sign-in security from Grace Lee",
+      "query_id": "query-0135",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.2,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Lina Chen",
+      "query_id": "query-0136",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.2,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about quality measurement",
+      "query_id": "query-0137",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.07142857142857142,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.375
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "rollout from Priya Shah",
+      "query_id": "query-0138",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.07142857142857142,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.375
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.671672063893751,
+        "mrr": 0.16666666666666666,
+        "ndcg@10": 0.06370448938124268,
+        "precision@10": 0.2,
+        "recall@10": 0.14285714285714285,
+        "recall@50": 0.14285714285714285
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Cedar result ordering",
+      "query_id": "query-0139",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 0.671672063893751,
+        "mrr": 0.16666666666666666,
+        "ndcg@10": 0.06370448938124268,
+        "precision@10": 0.2,
+        "recall@10": 0.14285714285714285,
+        "recall@50": 0.14285714285714285
+      }
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0140",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 4.130663753873083,
+        "mrr": 0.1111111111111111,
+        "ndcg@10": 0.12987501165334076,
+        "precision@10": 0.2,
+        "recall@10": 0.1,
+        "recall@50": 0.4
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Nimbus response time",
+      "query_id": "query-0141",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 4.130663753873083,
+        "mrr": 0.1111111111111111,
+        "ndcg@10": 0.12987501165334076,
+        "precision@10": 0.2,
+        "recall@10": 0.1,
+        "recall@50": 0.4
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.2702702702702703,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "proposal on Nimbus",
+      "query_id": "query-0142",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.2702702702702703,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest review about Falcon response time from Chen Wei",
+      "query_id": "query-0143",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.15625,
+        "recall@50": 0.78125
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Omar Hussein",
+      "query_id": "query-0144",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.15625,
+        "recall@50": 0.78125
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.059880239520958084,
+        "recall@50": 0.2994011976047904
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about authentication",
+      "query_id": "query-0145",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.059880239520958084,
+        "recall@50": 0.2994011976047904
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.9090909090909091,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "budget from Mariam Musa",
+      "query_id": "query-0146",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.9090909090909091,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.127618686528704,
+        "mrr": 1.0,
+        "ndcg@10": 0.6760163677156309,
+        "precision@10": 1.0,
+        "recall@10": 0.37037037037037035,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Falcon evaluation",
+      "query_id": "query-0147",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 7.127618686528704,
+        "mrr": 1.0,
+        "ndcg@10": 0.6760163677156309,
+        "precision@10": 1.0,
+        "recall@10": 0.37037037037037035,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 27.674251612745337,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.8,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar migration",
+      "query_id": "query-0148",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 27.674251612745337,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.8,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.45454545454545453,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Falcone latency",
+      "query_id": "query-0149",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.45454545454545453,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.23809523809523808,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "review on OrionX",
+      "query_id": "query-0150",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.23809523809523808,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest review about Atlas incident from Eva Novak",
+      "query_id": "query-0151",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "alias",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 6.392789260714372,
+        "mrr": 1.0,
+        "ndcg@10": 0.46900009332067477,
+        "precision@10": 0.3,
+        "recall@10": 0.045454545454545456,
+        "recall@50": 0.6363636363636364
+      },
+      "outcome": "improved",
+      "query": "emails from Ali",
+      "query_id": "query-0152",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 6.392789260714372,
+        "mrr": 1.0,
+        "ndcg@10": 0.46900009332067477,
+        "precision@10": 0.3,
+        "recall@10": 0.045454545454545456,
+        "recall@50": 0.6363636363636364
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about spend plan",
+      "query_id": "query-0153",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      }
+    },
+    {
+      "cohorts": [
+        "alias",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 9.023453784225214,
+        "mrr": 1.0,
+        "ndcg@10": 0.28371255449703187,
+        "precision@10": 0.2,
+        "recall@10": 0.2,
+        "recall@50": 0.9
+      },
+      "outcome": "improved",
+      "query": "spend plan from Ally",
+      "query_id": "query-0154",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 9.023453784225214,
+        "mrr": 1.0,
+        "ndcg@10": 0.28371255449703187,
+        "precision@10": 0.2,
+        "recall@10": 0.2,
+        "recall@50": 0.9
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.3562071871080222,
+        "mrr": 0.16666666666666666,
+        "ndcg@10": 0.03378433939487898,
+        "precision@10": 0.1,
+        "recall@10": 0.041666666666666664,
+        "recall@50": 0.2916666666666667
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Falcon response time",
+      "query_id": "query-0155",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 0.3562071871080222,
+        "mrr": 0.16666666666666666,
+        "ndcg@10": 0.03378433939487898,
+        "precision@10": 0.1,
+        "recall@10": 0.041666666666666664,
+        "recall@50": 0.2916666666666667
+      }
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0156",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 12.708254137500102,
+        "mrr": 1.0,
+        "ndcg@10": 0.3995688713838976,
+        "precision@10": 0.3,
+        "recall@10": 0.16666666666666666,
+        "recall@50": 0.3333333333333333
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Quartz sign-in security",
+      "query_id": "query-0157",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 12.708254137500102,
+        "mrr": 1.0,
+        "ndcg@10": 0.3995688713838976,
+        "precision@10": 0.3,
+        "recall@10": 0.16666666666666666,
+        "recall@50": 0.3333333333333333
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.21739130434782608,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "postmortem on Atlassian",
+      "query_id": "query-0158",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.21739130434782608,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest review about Cedar result ordering from Ethan Brown",
+      "query_id": "query-0159",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "alias",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 8.855678082915748,
+        "mrr": 1.0,
+        "ndcg@10": 0.6496872770120412,
+        "precision@10": 0.6,
+        "recall@10": 0.08333333333333333,
+        "recall@50": 0.4722222222222222
+      },
+      "outcome": "improved",
+      "query": "emails from OH",
+      "query_id": "query-0160",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 8.855678082915748,
+        "mrr": 1.0,
+        "ndcg@10": 0.6496872770120412,
+        "precision@10": 0.6,
+        "recall@10": 0.08333333333333333,
+        "recall@50": 0.4722222222222222
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about spend plan",
+      "query_id": "query-0161",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 4.356787117558548,
+        "mrr": 0.14285714285714285,
+        "ndcg@10": 0.13698471029831177,
+        "precision@10": 0.2,
+        "recall@10": 0.18181818181818182,
+        "recall@50": 0.7272727272727273
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "spend plan from Mariam Musa",
+      "query_id": "query-0162",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 4.356787117558548,
+        "mrr": 0.14285714285714285,
+        "ndcg@10": 0.13698471029831177,
+        "precision@10": 0.2,
+        "recall@10": 0.18181818181818182,
+        "recall@50": 0.7272727272727273
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.07692307692307693,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.4090909090909091
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Falcone rollout",
+      "query_id": "query-0163",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.07692307692307693,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.4090909090909091
+      }
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0164",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.05263157894736842,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.3125
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Atlas move-over",
+      "query_id": "query-0165",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.05263157894736842,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.3125
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.18867924528301888,
+        "recall@50": 0.9433962264150944
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "proposal on Falcon",
+      "query_id": "query-0166",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.18867924528301888,
+        "recall@50": 0.9433962264150944
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest review about Nimbus response time from Zuri Kamau",
+      "query_id": "query-0167",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.15151515151515152,
+        "recall@50": 0.7575757575757576
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Alice Morgan",
+      "query_id": "query-0168",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.15151515151515152,
+        "recall@50": 0.7575757575757576
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.045662100456621,
+        "recall@50": 0.228310502283105
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about evaluation",
+      "query_id": "query-0169",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.045662100456621,
+        "recall@50": 0.228310502283105
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.625,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "budget from Sam Reed",
+      "query_id": "query-0170",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.625,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.864676181495596,
+        "mrr": 1.0,
+        "ndcg@10": 0.6510776827230558,
+        "precision@10": 1.0,
+        "recall@10": 0.5555555555555556,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Falcon authentication",
+      "query_id": "query-0171",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 6.864676181495596,
+        "mrr": 1.0,
+        "ndcg@10": 0.6510776827230558,
+        "precision@10": 1.0,
+        "recall@10": 0.5555555555555556,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 27.674251612745337,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.8,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar migration",
+      "query_id": "query-0172",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 27.674251612745337,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.8,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.3448275862068966,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Atlassian deployment",
+      "query_id": "query-0173",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.3448275862068966,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.24390243902439024,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "decision on Falcone",
+      "query_id": "query-0174",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.24390243902439024,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest proposal about Falcone design from Ethan Brown",
+      "query_id": "query-0175",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.14492753623188406,
+        "recall@50": 0.7246376811594203
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Eva Novak",
+      "query_id": "query-0176",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.14492753623188406,
+        "recall@50": 0.7246376811594203
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about sign-in security",
+      "query_id": "query-0177",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.027777777777777776,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.5714285714285714
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "sign-in security from Hana Okafor",
+      "query_id": "query-0178",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.027777777777777776,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.5714285714285714
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.3562071871080222,
+        "mrr": 0.16666666666666666,
+        "ndcg@10": 0.03378433939487898,
+        "precision@10": 0.1,
+        "recall@10": 0.041666666666666664,
+        "recall@50": 0.2916666666666667
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Falcon response time",
+      "query_id": "query-0179",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 0.3562071871080222,
+        "mrr": 0.16666666666666666,
+        "ndcg@10": 0.03378433939487898,
+        "precision@10": 0.1,
+        "recall@10": 0.041666666666666664,
+        "recall@50": 0.2916666666666667
+      }
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0180",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 2.7079696506417914,
+        "mrr": 0.2,
+        "ndcg@10": 0.085143117641621,
+        "precision@10": 0.1,
+        "recall@10": 0.041666666666666664,
+        "recall@50": 0.20833333333333334
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Atlassian architecture",
+      "query_id": "query-0181",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 2.7079696506417914,
+        "mrr": 0.2,
+        "ndcg@10": 0.085143117641621,
+        "precision@10": 0.1,
+        "recall@10": 0.041666666666666664,
+        "recall@50": 0.20833333333333334
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.20833333333333334,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "proposal on Cedar",
+      "query_id": "query-0182",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.20833333333333334,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "alias",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.06666666666666667,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 7.0,
+        "mrr": 0.9333333333333333,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 0.0
+      },
+      "outcome": "improved",
+      "query": "latest decision about Falcon rollout from Ally",
+      "query_id": "query-0183",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.12658227848101267,
+        "recall@50": 0.6329113924050633
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Nadia Said",
+      "query_id": "query-0184",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.12658227848101267,
+        "recall@50": 0.6329113924050633
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "deltas": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about rollout",
+      "query_id": "query-0185",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      }
+    },
+    {
+      "cohorts": [
+        "alias",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 10.023718244648071,
+        "mrr": 0.5,
+        "ndcg@10": 0.3622037692261084,
+        "precision@10": 0.3,
+        "recall@10": 0.375,
+        "recall@50": 0.875
+      },
+      "deltas": {
+        "dcg@10": -10.023718244648071,
+        "mrr": -0.45454545454545453,
+        "ndcg@10": -0.3622037692261084,
+        "precision@10": -0.3,
+        "recall@10": -0.375,
+        "recall@50": -0.375
+      },
+      "outcome": "regressed",
+      "query": "rollout from Fatima Ali",
+      "query_id": "query-0186",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 0.0,
+        "mrr": 0.045454545454545456,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.5
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 1.8562071871080221,
+        "mrr": 1.0,
+        "ndcg@10": 0.17605128662789615,
+        "precision@10": 0.3,
+        "recall@10": 0.125,
+        "recall@50": 0.2916666666666667
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest Harbor architecture",
+      "query_id": "query-0187",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 1.8562071871080221,
+        "mrr": 1.0,
+        "ndcg@10": 0.17605128662789615,
+        "precision@10": 0.3,
+        "recall@10": 0.125,
+        "recall@50": 0.2916666666666667
+      }
+    },
+    {
+      "cohorts": [
+        "hyphenation",
+        "targeted"
+      ],
+      "control_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar move-over",
+      "query_id": "query-0188",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 6.439962059225417,
+        "mrr": 0.5,
+        "ndcg@10": 0.23270591556880627,
+        "precision@10": 0.2,
+        "recall@10": 0.25,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 11.231707921725317,
+        "mrr": 1.0,
+        "ndcg@10": 0.3531437764338092,
+        "precision@10": 0.3,
+        "recall@10": 0.13043478260869565,
+        "recall@50": 0.17391304347826086
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Atlassian quality measurement",
+      "query_id": "query-0189",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 11.231707921725317,
+        "mrr": 1.0,
+        "ndcg@10": 0.3531437764338092,
+        "precision@10": 0.3,
+        "recall@10": 0.13043478260869565,
+        "recall@50": 0.17391304347826086
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.2631578947368421,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "update on Atlassian",
+      "query_id": "query-0190",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.2631578947368421,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest postmortem about Quartz sign-in security from Leo Martin",
+      "query_id": "query-0191",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.12658227848101267,
+        "recall@50": 0.6329113924050633
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "emails from Nadia Said",
+      "query_id": "query-0192",
+      "scenario": "person",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.12658227848101267,
+        "recall@50": 0.6329113924050633
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.044642857142857144,
+        "recall@50": 0.22321428571428573
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "messages about budget",
+      "query_id": "query-0193",
+      "scenario": "topic",
+      "treatment_metrics": {
+        "dcg@10": 13.630678014265037,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.044642857142857144,
+        "recall@50": 0.22321428571428573
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 25.465997475245235,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.7,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "budget from Eva Novak",
+      "query_id": "query-0194",
+      "scenario": "person_topic",
+      "treatment_metrics": {
+        "dcg@10": 25.465997475245235,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.7,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 4.543559338088346,
+        "mrr": 1.0,
+        "ndcg@10": 0.4309322110679314,
+        "precision@10": 1.0,
+        "recall@10": 0.4166666666666667,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest OrionX budget",
+      "query_id": "query-0195",
+      "scenario": "recency",
+      "treatment_metrics": {
+        "dcg@10": 4.543559338088346,
+        "mrr": 1.0,
+        "ndcg@10": 0.4309322110679314,
+        "precision@10": 1.0,
+        "recall@10": 0.4166666666666667,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 27.674251612745337,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.8,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "attachment about Cedar migration",
+      "query_id": "query-0196",
+      "scenario": "attachment",
+      "treatment_metrics": {
+        "dcg@10": 27.674251612745337,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.8,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.47619047619047616,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "discussion about Harbor deployment",
+      "query_id": "query-0197",
+      "scenario": "thread",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.47619047619047616,
+        "recall@50": 1.0
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.19230769230769232,
+        "recall@50": 0.9615384615384616
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "update on Atlas",
+      "query_id": "query-0198",
+      "scenario": "status",
+      "treatment_metrics": {
+        "dcg@10": 31.804915366618417,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 1.0,
+        "recall@10": 0.19230769230769232,
+        "recall@50": 0.9615384615384616
+      }
+    },
+    {
+      "cohorts": [
+        "none"
+      ],
+      "control_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      },
+      "deltas": {
+        "dcg@10": 0.0,
+        "mrr": 0.0,
+        "ndcg@10": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "recall@50": 0.0
+      },
+      "outcome": "unchanged",
+      "query": "latest update about Orion evaluation from Ben Clarke",
+      "query_id": "query-0199",
+      "scenario": "mixed",
+      "treatment_metrics": {
+        "dcg@10": 7.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "recall@50": 1.0
+      }
+    }
+  ],
+  "scenario_delta_summary": {
+    "attachment": {
+      "dcg@10": 0.0,
+      "mrr": 0.0,
+      "ndcg@10": 0.0,
+      "precision@10": 0.0,
+      "recall@10": 0.0,
+      "recall@50": 0.0
+    },
+    "mixed": {
+      "dcg@10": 0.28,
+      "mrr": 0.037333333333333336,
+      "ndcg@10": 0.04,
+      "precision@10": 0.004,
+      "recall@10": 0.04,
+      "recall@50": 0.0
+    },
+    "person": {
+      "dcg@10": 0.6146502669198082,
+      "mrr": 0.12,
+      "ndcg@10": 0.04509315430065568,
+      "precision@10": 0.027999999999999997,
+      "recall@10": 0.0034848484848484847,
+      "recall@50": 0.05573232323232323
+    },
+    "person_topic": {
+      "dcg@10": 0.13260798586900452,
+      "mrr": 0.03126262626262626,
+      "ndcg@10": 0.0027023018915104265,
+      "precision@10": 0.004000000000000001,
+      "recall@10": 0.0013333333333333335,
+      "recall@50": 0.046
+    },
+    "recency": {
+      "dcg@10": 0.0,
+      "mrr": 0.0,
+      "ndcg@10": 0.0,
+      "precision@10": 0.0,
+      "recall@10": 0.0,
+      "recall@50": 0.0
+    },
+    "status": {
+      "dcg@10": 0.0,
+      "mrr": 0.0,
+      "ndcg@10": 0.0,
+      "precision@10": 0.0,
+      "recall@10": 0.0,
+      "recall@50": 0.0
+    },
+    "thread": {
+      "dcg@10": 0.0,
+      "mrr": 0.0,
+      "ndcg@10": 0.0,
+      "precision@10": 0.0,
+      "recall@10": 0.0,
+      "recall@50": 0.0
+    },
+    "topic": {
+      "dcg@10": 0.0,
+      "mrr": 0.0,
+      "ndcg@10": 0.0,
+      "precision@10": 0.0,
+      "recall@10": 0.0,
+      "recall@50": 0.0
+    }
+  },
+  "treatment": "e002-query-normalized-bm25"
+}

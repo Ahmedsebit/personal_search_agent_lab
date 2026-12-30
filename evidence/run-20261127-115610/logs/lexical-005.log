@@ -1,0 +1,7 @@
+Wrote <EVIDENCE>\lexical\e002-query-normalized-bm25.json and <EVIDENCE>\lexical\e002-query-normalized-bm25.md
+precision@10: 0.5000
+recall@10: 0.3413
+recall@50: 0.7003
+mrr: 0.7072
+dcg@10: 12.3270
+ndcg@10: 0.6066

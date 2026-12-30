@@ -1,0 +1,23 @@
+experiment: E004
+shared: <EVIDENCE>\configs\shared_e004.yaml
+output_dir: <EVIDENCE>\runs\aa2
+depth: 50
+arms:
+  treatment:
+    base: frozen_control
+    stages:
+    - type: synonym_expansion
+      bidirectional: true
+      mode: append
+  exploratory_forward_only:
+    base: frozen_control
+    stages:
+    - type: synonym_expansion
+      bidirectional: false
+      mode: append
+  exploratory_replace:
+    base: frozen_control
+    stages:
+    - type: synonym_expansion
+      bidirectional: false
+      mode: replace

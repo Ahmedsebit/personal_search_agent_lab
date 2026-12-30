@@ -1,0 +1,260 @@
+{
+ "experiment": "E006",
+ "benchmarks": {
+  "v1": {
+   "D-A": {
+    "id": "D-A",
+    "hypothesis": "H1 dense bridges paraphrase (ranking)",
+    "cohort": "paraphrase",
+    "metric": "ndcg@10",
+    "kind": "gt0",
+    "n": 96,
+    "improvement_gate": true,
+    "control": "control",
+    "treatment": "treatment",
+    "component": null,
+    "informational": false,
+    "cost_gate": false,
+    "delta": 0.28960827967623837,
+    "delta_dedup": 0.33732131906845186,
+    "ci95": [
+     0.19884557747225243,
+     0.3776612116881169
+    ],
+    "n_unique": 74,
+    "improved": 60,
+    "regressed": 24,
+    "passed": true,
+    "fragile": false,
+    "status": "PASS"
+   },
+   "D-B": {
+    "id": "D-B",
+    "hypothesis": "H2 dense recovers missed documents",
+    "cohort": "recall_limited_paraphrase",
+    "metric": "recall@50",
+    "kind": "gt0",
+    "n": 60,
+    "improvement_gate": true,
+    "control": "control",
+    "treatment": "treatment",
+    "component": null,
+    "informational": false,
+    "cost_gate": false,
+    "delta": 0.33865662999420987,
+    "delta_dedup": 0.3601034690300336,
+    "ci95": [
+     0.2578372191174403,
+     0.4173933719914413
+    ],
+    "n_unique": 51,
+    "improved": 52,
+    "regressed": 4,
+    "passed": true,
+    "fragile": false,
+    "status": "PASS"
+   },
+   "D-C": {
+    "id": "D-C",
+    "hypothesis": "H3 dense alone not worse overall",
+    "cohort": "all",
+    "metric": "ndcg@10",
+    "kind": "guard",
+    "n": 200,
+    "improvement_gate": false,
+    "control": "control",
+    "treatment": "treatment",
+    "component": null,
+    "informational": false,
+    "cost_gate": false,
+    "delta": 0.047610353603893596,
+    "delta_dedup": 0.09608028646210579,
+    "ci95": [
+     -0.012300497119226206,
+     0.10857937070626963
+    ],
+    "n_unique": 155,
+    "improved": 60,
+    "regressed": 70,
+    "passed": true,
+    "fragile": false,
+    "status": "PASS"
+   },
+   "D-D": {
+    "id": "D-D",
+    "hypothesis": "H4 dense alone not worse on people",
+    "cohort": "person_all",
+    "metric": "ndcg@10",
+    "kind": "guard",
+    "n": 50,
+    "improvement_gate": false,
+    "control": "control",
+    "treatment": "treatment",
+    "component": null,
+    "informational": false,
+    "cost_gate": false,
+    "delta": -0.05846661947423517,
+    "delta_dedup": -0.02860955971151495,
+    "ci95": [
+     -0.1491511609349429,
+     0.03328743728984075
+    ],
+    "n_unique": 43,
+    "improved": 9,
+    "regressed": 23,
+    "passed": false,
+    "fragile": false,
+    "status": "FAIL"
+   },
+   "D-E": {
+    "id": "D-E",
+    "hypothesis": "E002b wins retained",
+    "cohort": "e002b_diagnostic",
+    "metric": "ndcg@10",
+    "kind": "per_query_retain",
+    "n": 2,
+    "improvement_gate": false,
+    "control": "control",
+    "treatment": "treatment",
+    "component": null,
+    "informational": false,
+    "cost_gate": false,
+    "rows": [
+     {
+      "query_id": "query-0056",
+      "control": 1.0,
+      "treatment": 1.0
+     },
+     {
+      "query_id": "query-0186",
+      "control": 0.3622037692261084,
+      "treatment": 0.0
+     }
+    ],
+    "passed": false,
+    "status": "FAIL"
+   },
+   "C-1": {
+    "id": "C-1",
+    "hypothesis": "U2 latency within budget",
+    "cohort": "all",
+    "metric": "ndcg@10",
+    "kind": "latency_budget",
+    "n": 200,
+    "improvement_gate": false,
+    "control": "control",
+    "treatment": "treatment",
+    "component": null,
+    "informational": false,
+    "cost_gate": true,
+    "control_ms": 10.314984968863428,
+    "treatment_ms": 20.75490503339097,
+    "added_ms": 10.439920064527541,
+    "checks": {
+     "max_ms": true
+    },
+    "passed": true,
+    "status": "PASS"
+   },
+   "C-2": {
+    "id": "C-2",
+    "hypothesis": "U2 quality gain worth the added time",
+    "cohort": "all",
+    "metric": "ndcg@10",
+    "kind": "gain_per_latency",
+    "n": 200,
+    "improvement_gate": false,
+    "control": "control",
+    "treatment": "treatment",
+    "component": null,
+    "informational": false,
+    "cost_gate": true,
+    "added_p50_ms": 14.056149986572564,
+    "gain": 0.047610353603893596,
+    "gain_per_100ms": 0.3387154636893772,
+    "passed": true,
+    "status": "PASS"
+   }
+  },
+  "pt": {
+   "P-A": {
+    "id": "P-A",
+    "hypothesis": "U1 dense narrows the wording gap",
+    "cohort": "all",
+    "metric": "ndcg@10",
+    "kind": "family_gt0",
+    "n": 234,
+    "improvement_gate": true,
+    "control": "control",
+    "treatment": "treatment",
+    "component": null,
+    "informational": false,
+    "cost_gate": false,
+    "stat": "abs_gap",
+    "n_families": 117,
+    "delta": 0.507335903856682,
+    "ci95": [
+     0.44316721252396474,
+     0.5709931479228422
+    ],
+    "improved": 97,
+    "regressed": 7,
+    "passed": true,
+    "status": "PASS"
+   },
+   "P-B": {
+    "id": "P-B",
+    "hypothesis": "U1 dense raises the worst wording",
+    "cohort": "all",
+    "metric": "ndcg@10",
+    "kind": "family_gt0",
+    "n": 234,
+    "improvement_gate": true,
+    "control": "control",
+    "treatment": "treatment",
+    "component": null,
+    "informational": false,
+    "cost_gate": false,
+    "stat": "worst",
+    "n_families": 117,
+    "delta": 0.38847494666591253,
+    "ci95": [
+     0.3149287204728762,
+     0.4609616683274304
+    ],
+    "improved": 88,
+    "regressed": 17,
+    "passed": true,
+    "status": "PASS"
+   },
+   "P-C": {
+    "id": "P-C",
+    "hypothesis": "U1 top-10 agreement across wordings (descriptive)",
+    "cohort": "all",
+    "metric": "ndcg@10",
+    "kind": "family_gt0",
+    "n": 234,
+    "improvement_gate": true,
+    "control": "control",
+    "treatment": "treatment",
+    "component": null,
+    "informational": true,
+    "cost_gate": false,
+    "stat": "overlap",
+    "n_families": 117,
+    "delta": 0.38051733165649176,
+    "ci95": [
+     0.3283816661406564,
+     0.435367275329171
+    ],
+    "improved": 110,
+    "regressed": 4,
+    "passed": true,
+    "status": "PASS"
+   }
+  }
+ },
+ "verdict": "NOT_ADOPTED_GUARDRAIL_FAILURE",
+ "component_verdicts": {},
+ "smoke": false
+}

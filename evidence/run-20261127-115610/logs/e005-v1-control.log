@@ -1,0 +1,2 @@
+E005 control [v1] -> <EVIDENCE>\runs\e005\v1\control.json (control = E002b)
+control parity vs frozen E002b: PASS (0 mismatches)

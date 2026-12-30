@@ -1,0 +1,11 @@
+{
+  "engine_verdict": "NOT_EVALUABLE",
+  "recorded_decision": "NOT_EVALUABLE",
+  "component_verdicts": {
+    "field_v2": "NOT_EVALUABLE",
+    "range_filter": "NOT_EVALUABLE"
+  },
+  "control_changed": false,
+  "cost_protocol": "No guaranteed idle machine; observed timing cannot authorize adoption.",
+  "silver_protocol": "E005 scenario gates remain audit-blocked. Optional v2 protection metrics for E007/E008 are unvalidated descriptive comparisons, not validated-label evidence."
+}
